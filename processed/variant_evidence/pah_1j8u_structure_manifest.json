@@ -1,0 +1,52 @@
+{
+  "structure_id": "1J8U",
+  "structure_title": "Catalytic Domain of Human Phenylalanine Hydroxylase Fe(II) in Complex with Tetrahydrobiopterin",
+  "resolution_angstrom": 1.5,
+  "structure_url": "https://www.rcsb.org/structure/1J8U",
+  "uniprot_accession": "P00439",
+  "uniprot_url": "https://rest.uniprot.org/uniprotkb/P00439.json",
+  "uniprot_domain_annotations": [
+    {
+      "name": "ACT domain (UniProt)",
+      "start": 36,
+      "end": 114
+    }
+  ],
+  "structure_domain": {
+    "name": "Catalytic domain (PDB 1J8U)",
+    "start": 118,
+    "end": 424
+  },
+  "chain": "A",
+  "assembly": "RCSB biological assembly 1; dimer",
+  "residue_count": 307,
+  "position_start": 118,
+  "position_end": 424,
+  "sasa_method": "Biopython Shrake-Rupley, 1.4 A probe, 960 points per atom, assembly-level; normalized to residue-specific maximum ASA",
+  "ppml_alleles_minimum_n5": 45,
+  "ppml_alleles_with_structure": 40,
+  "distance_vs_severity": {
+    "n": 40,
+    "rho": -0.19920206721779238,
+    "p_value": 0.21783341307504034,
+    "ci95": [
+      -0.49539681680651665,
+      0.1269254197309502
+    ]
+  },
+  "relative_sasa_vs_severity": {
+    "n": 40,
+    "rho": -0.20013595653439675,
+    "p_value": 0.21563944670908652,
+    "ci95": [
+      -0.5270558853106737,
+      0.14481688540096488
+    ]
+  },
+  "files": {
+    "assembly_mmcif": "pah_1j8u_assembly1.cif",
+    "viewer_pdb": "pah_1j8u_assembly1.pdb",
+    "residue_features": "pah_1j8u_residue_features.csv",
+    "ppml_structural_join": "pah_1j8u_ppml_structural_join.csv"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "matrix": "BLOSUM62",
+  "matrix_source": "Biopython Bio.Align.substitution_matrices",
+  "clinvar_variants": 1729,
+  "parseable_missense_variants": 789,
+  "phenotype_test_available": false,
+  "phenotype_test_reason": "ClinVar phenotypes do not contain patient-level cPKU/mPKU/MHP labels or residual activity in the supplied table.",
+  "mouse_link": {
+    "mouse_mutation": "Pah-enu2 Phe263Ser",
+    "matching_human_position": 263,
+    "matching_human_variants": [
+      "p.Phe263Leu",
+      "p.Phe263Ser",
+      "p.Phe263Leu"
+    ],
+    "human_phe263ser_blosum62_score": -2.0
+  }
+}

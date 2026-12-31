@@ -1,0 +1,28 @@
+{
+  "complete_donors": 117,
+  "available_measured_genes": 205,
+  "organs": [
+    "liver",
+    "brain",
+    "gut"
+  ],
+  "permutations": 1000,
+  "min_median_tpm": 1.0,
+  "min_abs_correlation": 0.2,
+  "kept_coupling_edges": 64,
+  "covariates": [
+    "age",
+    "sex",
+    "ischemic_time",
+    "RIN",
+    "death_circumstance",
+    "sequencing_batch"
+  ],
+  "multiple_testing": "Benjamini-Hochberg across all gene-organ-pair tests",
+  "blood_metabolites": [
+    "Phe",
+    "Tyr",
+    "Trp"
+  ],
+  "interpretation": "Healthy GTEx cross-organ coupling only. It is not a causal flow network and does not establish PKU patient biology."
+}

@@ -1,0 +1,61 @@
+node_id,node_type,name,organ
+organ::liver,organ,liver,
+organ::brain,organ,brain,
+organ::gut,organ,gut,
+organ::kidney,organ,kidney,
+gene::liver::TAT,gene,TAT,liver
+gene::liver::HGD,gene,HGD,liver
+gene::liver::FAH,gene,FAH,liver
+gene::liver::GSTZ1,gene,GSTZ1,liver
+gene::liver::QDPR,gene,QDPR,liver
+gene::liver::GCH1,gene,GCH1,liver
+gene::liver::DHFR,gene,DHFR,liver
+gene::liver::PCBD1,gene,PCBD1,liver
+gene::liver::PAH,gene,PAH,liver
+gene::liver::SPR,gene,SPR,liver
+gene::liver::PTS,gene,PTS,liver
+gene::liver::HPD,gene,HPD,liver
+pathway::liver::Phe metabolism,pathway,Phe metabolism,liver
+pathway::liver::BH4 synthesis,pathway,BH4 synthesis,liver
+gene::brain::TPH1,gene,TPH1,brain
+gene::brain::SLC6A3,gene,SLC6A3,brain
+gene::brain::SLC6A4,gene,SLC6A4,brain
+gene::brain::MAOA,gene,MAOA,brain
+gene::brain::TPH2,gene,TPH2,brain
+gene::brain::MAOB,gene,MAOB,brain
+gene::brain::COMT,gene,COMT,brain
+gene::brain::DBH,gene,DBH,brain
+gene::brain::TH,gene,TH,brain
+gene::brain::DDC,gene,DDC,brain
+pathway::brain::Tryptophan metabolism,pathway,Tryptophan metabolism,brain
+pathway::brain::Serotonin/dopamine,pathway,Serotonin/dopamine,brain
+gene::gut::SLC43A2,gene,SLC43A2,gut
+gene::gut::SLC3A2,gene,SLC3A2,gut
+gene::gut::SLC7A5,gene,SLC7A5,gut
+gene::gut::SLC16A10,gene,SLC16A10,gut
+gene::gut::SLC7A8,gene,SLC7A8,gut
+pathway::gut::Phe metabolism,pathway,Phe metabolism,gut
+pathway::gut::Gut-bacteria Phe handling,pathway,Gut-bacteria Phe handling,gut
+gene::kidney::SLC43A2,gene,SLC43A2,kidney
+gene::kidney::GSTZ1,gene,GSTZ1,kidney
+gene::kidney::HGD,gene,HGD,kidney
+gene::kidney::TAT,gene,TAT,kidney
+gene::kidney::FAH,gene,FAH,kidney
+gene::kidney::SLC16A10,gene,SLC16A10,kidney
+gene::kidney::SLC7A5,gene,SLC7A5,kidney
+gene::kidney::SLC3A2,gene,SLC3A2,kidney
+gene::kidney::HPD,gene,HPD,kidney
+pathway::kidney::Tyr catabolism,pathway,Tyr catabolism,kidney
+pathway::kidney::Urinary metabolite clearance,pathway,Urinary metabolite clearance,kidney
+genus::Blautia,genus,Blautia,gut
+genus::Granulicatella,genus,Granulicatella,gut
+genus::Rothia,genus,Rothia,gut
+genus::Dethiosulfatibacter,genus,Dethiosulfatibacter,gut
+genus::cc_115,genus,cc_115,gut
+genus::Scardovia,genus,Scardovia,gut
+genus::Stenotrophomonas,genus,Stenotrophomonas,gut
+genus::Eggerthella,genus,Eggerthella,gut
+genus::Collinsella,genus,Collinsella,gut
+genus::Anaerostipes,genus,Anaerostipes,gut
+genus::Sulfurimonas,genus,Sulfurimonas,gut
+genus::Gemmata,genus,Gemmata,gut

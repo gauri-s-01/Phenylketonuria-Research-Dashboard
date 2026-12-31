@@ -1,0 +1,646 @@
+allele_pair,CPKU,MHP,MPKU,n_total,n_classes,status
+c.728G>A | c.728G>A | p.R243Q,51,0,10,61,2,conflicting observed severities
+c.611A>G | p.Y204C | c.728G>A,35,1,4,40,3,conflicting observed severities
+c.158G>A | c.728G>A,2,25,4,31,3,conflicting observed severities
+c.443G>A | c.728G>A,20,0,1,21,2,conflicting observed severities
+c.721C>T | p.R241C | c.728G>A,4,8,8,20,3,conflicting observed severities
+c.1197A>T | p.V399V | c.728G>A,17,1,2,20,3,conflicting observed severities
+c.728G>A | cDNA encoded,7,1,12,20,3,conflicting observed severities
+c.611A>G | p.Y204C | c.721C>T,3,3,12,18,3,conflicting observed severities
+c.1238G>C | p.R413P | c.728G>A,17,0,1,18,2,conflicting observed severities
+c.331C>T | c.611A>G,11,0,4,15,2,conflicting observed severities
+c.331C>T | c.728G>A,12,0,2,14,2,conflicting observed severities
+c.1197A>T | p.V399V | c.611A>G,9,0,5,14,2,conflicting observed severities
+c.443G>A | c.611A>G,11,1,0,12,2,conflicting observed severities
+c.728G>A | p.R243Q | c.782G>A,9,0,3,12,2,conflicting observed severities
+c.1068C>A | c.728G>A,11,0,0,11,1,one observed severity
+c.1068C>A | c.1197A>T,11,0,0,11,1,one observed severity
+c.158G>A | c.611A>G,1,9,1,11,3,conflicting observed severities
+c.1197A>T | c.1197A>T | p.V399V,10,0,1,11,2,conflicting observed severities
+c.1197A>T | p.V399V | c.158G>A,2,7,1,10,3,conflicting observed severities
+c.1301C>A | p.A434D | c.728G>A,5,0,5,10,2,conflicting observed severities
+c.728G>A | p.R243Q | c.740G>T,7,0,3,10,2,conflicting observed severities
+c.721C>T | c.721C>T | p.R241C,0,8,1,9,2,conflicting observed severities
+c.1238G>C | p.R413P | c.158G>A,1,6,2,9,3,conflicting observed severities
+c.1197A>T | p.V399V | c.443G>A,8,0,1,9,2,conflicting observed severities
+c.611A>G | c.611A>G | p.Y204C,9,0,0,9,1,one observed severity
+c.526C>T | c.728G>A,9,0,0,9,1,one observed severity
+c.158G>A | c.331C>T,0,8,0,8,1,one observed severity
+c.1238G>C | p.R413P | c.611A>G,7,1,0,8,2,conflicting observed severities
+c.1068C>A | c.158G>A,1,6,0,7,2,conflicting observed severities
+c.1068C>A | c.1238G>C,6,1,0,7,2,conflicting observed severities
+c.1197A>T | p.V399V | c.721C>T,2,2,3,7,3,conflicting observed severities
+c.1301C>A | p.A434D | c.721C>T,0,3,4,7,2,conflicting observed severities
+c.158G>A | c.721C>T,0,6,1,7,2,conflicting observed severities
+c.158G>A | cDNA encoded,0,7,0,7,1,one observed severity
+c.611A>G | cDNA encoded,4,0,2,6,2,conflicting observed severities
+c.611A>G | p.Y204C | c.740G>T,5,0,1,6,2,conflicting observed severities
+c.1238G>C | c.1238G>C | p.R413P,6,0,0,6,1,one observed severity
+c.158G>A | c.844T>A,2,1,3,6,3,conflicting observed severities
+c.320A>G | p.H107R | c.728G>A,0,3,2,5,2,conflicting observed severities
+c.331C>T | cDNA encoded,2,0,3,5,2,conflicting observed severities
+c.1197A>T | p.V399V | c.1301C>A,2,1,2,5,3,conflicting observed severities
+c.158G>A | c.782G>A,0,4,1,5,2,conflicting observed severities
+c.1197A>T | p.V399V | c.331C>T,5,0,0,5,1,one observed severity
+c.194T>C | c.728G>A,3,0,2,5,2,conflicting observed severities
+c.1174T>A | p.F392I | c.728G>A,0,5,0,5,1,one observed severity
+c.482T>C | p.F161S | c.728G>A,4,0,1,5,2,conflicting observed severities
+c.331C>T | c.526C>T,5,0,0,5,1,one observed severity
+c.1197A>T | p.V399V | c.1238G>C,5,0,0,5,1,one observed severity
+c.498C>G | c.728G>A,4,0,1,5,2,conflicting observed severities
+c.1068C>A | c.331C>T,5,0,0,5,1,one observed severity
+c.1197A>T | p.V399V | c.740G>T,3,0,2,5,2,conflicting observed severities
+c.1208C>T | p.A403V | c.728G>A,0,4,1,5,2,conflicting observed severities
+c.1301C>A | p.A434D | c.158G>A,0,5,0,5,1,one observed severity
+c.1197A>T | p.V399V | cDNA encoded,4,0,1,5,2,conflicting observed severities
+c.158G>A | c.194T>C,0,5,0,5,1,one observed severity
+c.1068C>A | c.443G>A,3,0,1,4,2,conflicting observed severities
+c.721C>T | p.R241C | c.782G>A,1,2,1,4,3,conflicting observed severities
+c.1068C>A | cDNA encoded,2,0,2,4,2,conflicting observed severities
+c.721C>T | p.R241C | c.740G>T,0,3,1,4,2,conflicting observed severities
+c.694C>T | c.728G>A,3,0,1,4,2,conflicting observed severities
+c.1068C>A | c.1174T>A,1,3,0,4,2,conflicting observed severities
+c.1068C>A | c.1301C>A,2,0,2,4,2,conflicting observed severities
+c.1068C>A | c.611A>G,4,0,0,4,1,one observed severity
+c.728G>A | p.R243Q | c.844T>A,4,0,0,4,1,one observed severity
+c.728G>A | p.R243Q | c.739G>C,0,0,4,4,1,one observed severity
+c.1223G>A | p.R408Q | c.1238G>C,2,0,2,4,2,conflicting observed severities
+c.1199G>C | p.R400T | c.728G>A,4,0,0,4,1,one observed severity
+c.1197A>T | p.V399V | c.1321T>A,0,3,1,4,2,conflicting observed severities
+c.331C>T | c.721C>T,0,2,2,4,2,conflicting observed severities
+c.1197A>T | p.V399V | c.526C>T,4,0,0,4,1,one observed severity
+c.301G>A | p.D101N | c.728G>A,0,4,0,4,1,one observed severity
+c.1197A>T | p.V399V | c.320A>G,0,4,0,4,1,one observed severity
+c.1197A>T | p.V399V | c.1223G>A,1,0,3,4,2,conflicting observed severities
+c.1238G>C | p.R413P | c.721C>T,1,0,3,4,2,conflicting observed severities
+c.688G>A | p.V230I | c.728G>A,0,3,1,4,2,conflicting observed severities
+c.1238G>C | p.R413P | c.782G>A,3,0,0,3,1,one observed severity
+c.331C>T | c.331C>T,3,0,0,3,1,one observed severity
+c.1197A>T | p.V399V | c.482T>C,3,0,0,3,1,one observed severity
+c.443G>A | c.505C>T,0,3,0,3,1,one observed severity
+c.443G>A | c.740G>T,1,1,1,3,3,conflicting observed severities
+c.1197A>T | p.V399V | c.498C>G,3,0,0,3,1,one observed severity
+c.158G>A | c.443G>A,0,3,0,3,1,one observed severity
+c.728G>A | p.R243Q | c.977G>A,3,0,0,3,1,one observed severity
+cDNA encoded | cDNA encoded,3,0,0,3,1,one observed severity
+c.1068C>A | c.721C>T,1,0,2,3,2,conflicting observed severities
+c.724C>T | p.L242F | c.728G>A,1,0,2,3,2,conflicting observed severities
+c.740G>T | cDNA encoded,0,1,2,3,2,conflicting observed severities
+c.721C>T | cDNA encoded,0,0,3,3,1,one observed severity
+c.611A>G | p.Y204C | c.782G>A,2,0,1,3,2,conflicting observed severities
+c.498C>G | c.611A>G,3,0,0,3,1,one observed severity
+c.526C>T | c.721C>T,1,0,2,3,2,conflicting observed severities
+c.1256A>G | p.Q419R | c.728G>A,0,3,0,3,1,one observed severity
+c.1238G>C | p.R413P | c.331C>T,3,0,0,3,1,one observed severity
+c.1238G>C | p.R413P | c.526C>T,3,0,0,3,1,one observed severity
+c.1238G>C | p.R413P | c.740G>T,3,0,0,3,1,one observed severity
+c.1045T>G | p.S349A | c.728G>A,1,0,2,3,2,conflicting observed severities
+c.1252A>C | p.T418P | c.728G>A,1,1,1,3,3,conflicting observed severities
+c.443G>A | c.721C>T,0,0,3,3,1,one observed severity
+c.158G>A | c.694C>T,0,2,1,3,2,conflicting observed severities
+c.158G>A | c.498C>G,0,3,0,3,1,one observed severity
+c.1174T>A | p.F392I | c.1197A>T,0,3,0,3,1,one observed severity
+c.444G>C | c.728G>A,3,0,0,3,1,one observed severity
+c.498C>G | c.721C>T,0,1,1,2,2,conflicting observed severities
+c.505C>T | p.R169C | c.611A>G,0,2,0,2,1,one observed severity
+c.671T>C | p.I224T | c.721C>T,0,1,1,2,2,conflicting observed severities
+c.611A>G | p.Y204C | c.827T>A,0,2,0,2,1,one observed severity
+c.1123C>G | p.Q375E | c.728G>A,0,2,0,2,1,one observed severity
+c.526C>T | c.617A>G,2,0,0,2,1,one observed severity
+c.1068C>A | c.1068C>A,2,0,0,2,1,one observed severity
+c.1068C>A | c.1162G>A,2,0,0,2,1,one observed severity
+c.728G>A | p.R243Q | c.770G>T,2,0,0,2,1,one observed severity
+c.1068C>A | c.1223G>A,0,0,2,2,1,one observed severity
+c.1068C>A | c.1252A>C,0,1,1,2,2,conflicting observed severities
+c.1068C>A | c.1321T>A,0,0,2,2,1,one observed severity
+c.1068C>A | c.844T>A,2,0,0,2,1,one observed severity
+c.1068C>A | c.782G>A,1,0,1,2,2,conflicting observed severities
+c.721C>T | p.R241C | c.739G>C,0,2,0,2,1,one observed severity
+c.1068C>A | c.740G>T,2,0,0,2,1,one observed severity
+c.721C>T | p.R241C | c.827T>A,0,2,0,2,1,one observed severity
+c.728G>A | p.R243Q | c.754C>T,2,0,0,2,1,one observed severity
+c.728G>A | cDNA encoded | p.R241P,2,0,0,2,1,one observed severity
+c.722G>A | p.R241H | c.728G>A,2,0,0,2,1,one observed severity
+c.1068C>A | c.724C>T,2,0,0,2,1,one observed severity
+c.1068C>A | c.473G>A,1,0,1,2,2,conflicting observed severities
+c.1194A>G | p.K398K | c.1238G>C,1,1,0,2,2,conflicting observed severities
+c.194T>C | c.611A>G,2,0,0,2,1,one observed severity
+c.320A>G | p.H107R | c.721C>T,1,1,0,2,2,conflicting observed severities
+c.320A>G | p.H107R | c.443G>A,1,1,0,2,2,conflicting observed severities
+c.1701A>T | c.443G>A,2,0,0,2,1,one observed severity
+c.1701A>T | c.611A>G,1,1,0,2,2,conflicting observed severities
+c.170T>C | c.728G>A,1,0,1,2,2,conflicting observed severities
+c.1197A>T | p.V399V | c.1256A>G,0,2,0,2,1,one observed severity
+c.194T>C | c.320A>G,0,2,0,2,1,one observed severity
+c.331C>T | c.838G>A,2,0,0,2,1,one observed severity
+c.331C>T | c.782G>A,2,0,0,2,1,one observed severity
+c.331C>T | c.498C>G,2,0,0,2,1,one observed severity
+c.1174T>A | p.F392I | c.740G>T,0,2,0,2,1,one observed severity
+c.1174T>A | p.F392I | c.782G>A,0,2,0,2,1,one observed severity
+c.443G>A | cDNA encoded,1,0,1,2,2,conflicting observed severities
+c.443G>T | p.G148V | c.611A>G,1,0,1,2,2,conflicting observed severities
+c.355A>T | c.728G>A,2,0,0,2,1,one observed severity
+c.440C>T | cDNA encoded,0,2,0,2,1,one observed severity
+c.1162G>A | p.V388M | c.728G>A,1,1,0,2,2,conflicting observed severities
+c.494C>A | p.A165D | c.764T>C,2,0,0,2,1,one observed severity
+c.472C>T | cDNA encoded,0,0,2,2,1,one observed severity
+c.473G>A | p.R158Q | c.611A>G,2,0,0,2,1,one observed severity
+c.331C>T | c.740G>T,1,0,1,2,2,conflicting observed severities
+c.331C>T | c.971T>A,2,0,0,2,1,one observed severity
+c.331C>T | c.722G>A,0,0,2,2,1,one observed severity
+c.1174T>A | p.F392I | c.158G>A,0,2,0,2,1,one observed severity
+c.1174T>A | p.F392I | c.443G>A,0,2,0,2,1,one observed severity
+c.1197A>T | p.V399V | c.971T>A,2,0,0,2,1,one observed severity
+c.1321T>A | c.728G>A,0,0,2,2,1,one observed severity
+c.1321T>A | cDNA encoded,0,1,1,2,2,conflicting observed severities
+c.158G>A | c.158G>A,0,2,0,2,1,one observed severity
+c.158G>A | c.617A>G,0,2,0,2,1,one observed severity
+c.1252A>C | p.T418P | c.331C>T,0,0,2,2,1,one observed severity
+c.1256A>C | p.Q419R | c.728G>A,1,0,1,2,2,conflicting observed severities
+c.1256A>G | p.Q419R | c.331C>T,0,2,0,2,1,one observed severity
+c.1199G>A | p.R400K | c.728G>A,2,0,0,2,1,one observed severity
+c.1301C>A | p.A434D | c.844T>A,0,1,1,2,2,conflicting observed severities
+c.1301C>A | p.A434D | c.611A>G,1,0,1,2,2,conflicting observed severities
+c.1301C>A | p.A434D | c.482T>C,1,0,1,2,2,conflicting observed severities
+c.1301C>A | p.A434D | c.331C>T,1,1,0,2,2,conflicting observed severities
+c.1321T>A | c.721C>T,0,2,0,2,1,one observed severity
+c.1318A>C | cDNA encoded,2,0,0,2,1,one observed severity
+c.158G>A | c.308G>A,0,2,0,2,1,one observed severity
+c.1197A>T | p.V399V | c.844T>A,2,0,0,2,1,one observed severity
+c.1238G>C | p.R413P | c.764T>C,2,0,0,2,1,one observed severity
+c.1238G>C | p.R413P | c.964G>A,0,2,0,2,1,one observed severity
+c.1238G>C | p.R413P | c.844T>A,2,0,0,2,1,one observed severity
+c.1238G>C | p.R413P | c.827T>A,0,0,2,2,1,one observed severity
+c.1201T>C | c.611A>G,1,0,1,2,2,conflicting observed severities
+c.1208C>T | p.A403V | c.158G>A,0,2,0,2,1,one observed severity
+c.1208C>T | p.A403V | c.611A>G,1,1,0,2,2,conflicting observed severities
+c.1238G>C | p.R413P | c.443G>A,2,0,0,2,1,one observed severity
+c.1238G>C | p.R413P | c.482T>C,2,0,0,2,1,one observed severity
+c.1238G>C | p.R413P | c.212G>A,0,2,0,2,1,one observed severity
+c.1238G>C | p.R413P | c.194T>C,1,0,1,2,2,conflicting observed severities
+c.1238G>C | p.R413P | c.320A>G,1,0,1,2,2,conflicting observed severities
+c.1223G>A | p.R408Q | c.728G>A,0,0,2,2,1,one observed severity
+c.1238G>C | p.R413P | c.1301C>A,2,0,0,2,1,one observed severity
+c.1223G>A | p.R408Q | c.611A>G,1,0,1,2,2,conflicting observed severities
+c.1223G>A | p.R408Q | c.721C>T,0,1,1,2,2,conflicting observed severities
+c.1223G>A | p.R408Q | c.1252A>C,0,1,1,2,2,conflicting observed severities
+c.1208C>T | p.A403V | cDNA encoded,0,2,0,2,1,one observed severity
+c.782G>A | c.782G>A | p.R261Q,0,0,2,2,1,one observed severity
+c.1045T>G | p.S349A | c.611A>G,1,0,1,2,2,conflicting observed severities
+cDNA encoded | cDNA encoded | p.A342H,1,0,0,1,1,one observed severity
+c.1023G>C | p.K341N | c.1301C>A,0,0,1,1,1,one observed severity
+c.1023G>C | p.K341N | c.728G>A,1,0,0,1,1,one observed severity
+c.1031G>A | p.G344D | c.611A>G,0,1,0,1,1,one observed severity
+c.1033G>A | p.A345T | c.1162G>A,1,0,0,1,1,one observed severity
+c.1033G>A | p.A345T | c.611A>G,0,1,0,1,1,one observed severity
+c.1033G>A | p.A345T | c.721C>T,1,0,0,1,1,one observed severity
+c.1043T>G | p.L348R | c.827T>A,0,1,0,1,1,one observed severity
+c.1045T>G | p.S349A | c.1068C>A,1,0,0,1,1,one observed severity
+c.733G>A | p.V245M | c.920A>G,0,0,1,1,1,one observed severity
+c.728G>A | p.R243Q | cDNA encoded,0,0,1,1,1,one observed severity
+c.728G>A | p.R243Q | c.992T>C,0,0,1,1,1,one observed severity
+c.1068C>A | c.1330C>T,0,1,0,1,1,one observed severity
+c.1068C>A | c.1208C>T,0,1,0,1,1,one observed severity
+c.1067G>T | c.331C>T,1,0,0,1,1,one observed severity
+c.1066G>T | c.1197A>T,0,0,1,1,1,one observed severity
+c.1063C>T | c.721C>T,0,1,0,1,1,one observed severity
+c.1054G>C | p.G352R | c.728G>A,0,0,1,1,1,one observed severity
+c.1054G>C | p.G352R | c.721C>T,0,1,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.956A>T,0,1,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.940C>A,1,0,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.929C>G,0,1,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.907T>C,0,1,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.871G>A,0,0,1,1,1,one observed severity
+c.728G>A | p.R243Q | c.827T>A,0,1,0,1,1,one observed severity
+c.1223G>A | p.R408Q | c.158G>A,0,1,0,1,1,one observed severity
+c.1223G>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.1222C>T | p.R408W | c.975C>G,1,0,0,1,1,one observed severity
+c.1222C>T | p.R408W | c.838G>A,1,0,0,1,1,one observed severity
+c.1222C>T | p.R408W | c.755G>A,0,1,0,1,1,one observed severity
+c.1222C>T | p.R408W | c.728G>A,1,0,0,1,1,one observed severity
+c.1222C>T | p.R408W | c.721C>T,0,0,1,1,1,one observed severity
+c.1222C>T | p.R408W | c.331C>T,1,0,0,1,1,one observed severity
+c.1222C>T | p.R408W | c.158G>A,0,1,0,1,1,one observed severity
+c.121C>T | c.721C>T,0,1,0,1,1,one observed severity
+c.1219C>T | p.P407S | cDNA encoded,0,1,0,1,1,one observed severity
+c.1218T>C | c.611A>G,0,1,0,1,1,one observed severity
+c.844T>A | c.929C>T,1,0,0,1,1,one observed severity
+c.844G>A | cDNA encoded,1,0,0,1,1,one observed severity
+c.838G>A | p.E280K | c.975C>G,0,0,1,1,1,one observed severity
+c.827T>G | cDNA encoded,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.559T>A,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.473G>A,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.331C>T,0,0,1,1,1,one observed severity
+c.1208C>T | p.A403V | c.320A>G,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.1256A>G,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.1256A>C,0,0,1,1,1,one observed severity
+c.1203T>G | c.611A>G,1,0,0,1,1,one observed severity
+c.1201T>C | c.940C>A,0,1,0,1,1,one observed severity
+c.1201G>T | c.782G>A,0,0,1,1,1,one observed severity
+c.1238G>C | p.R413P | c.301G>A,0,1,0,1,1,one observed severity
+c.1238G>C | p.R413P | c.1262T>C,0,1,0,1,1,one observed severity
+c.1238G>C | p.R413P | c.1256A>C,1,0,0,1,1,one observed severity
+c.1238G>C | c.611A>G,1,0,0,1,1,one observed severity
+c.1223G>A | p.R408Q | cDNA encoded,0,0,1,1,1,one observed severity
+c.1223G>A | p.R408Q | c.940C>A,0,1,0,1,1,one observed severity
+c.1223G>A | p.R408Q | c.443G>A,0,1,0,1,1,one observed severity
+c.1252A>C | p.T418P | c.505C>A,0,1,0,1,1,one observed severity
+c.1252A>C | p.T418P | c.1318A>C,0,0,1,1,1,one observed severity
+c.1243G>A | p.D415N | c.782G>A,0,1,0,1,1,one observed severity
+c.1242C>A | c.977G>A,1,0,0,1,1,one observed severity
+c.1242C>A | c.721C>T,1,0,0,1,1,one observed severity
+c.1242C>A | c.331C>T,1,0,0,1,1,one observed severity
+c.1238G>C | p.R413P | cDNA encoded,0,1,0,1,1,one observed severity
+c.1238G>C | p.R413P | c.859C>G,0,0,1,1,1,one observed severity
+c.1238G>C | p.R413P | c.842C>G,1,0,0,1,1,one observed severity
+c.1238G>C | p.R413P | c.838G>A,0,0,1,1,1,one observed severity
+c.1238G>C | p.R413P | c.755G>A,1,0,0,1,1,one observed severity
+c.1238G>C | p.R413P | c.722G>A,0,0,1,1,1,one observed severity
+c.1238G>C | p.R413P | c.688G>A,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.755G>A,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.721C>T,0,1,0,1,1,one observed severity
+c.1208C>T | p.A403V | c.699C>A,0,0,1,1,1,one observed severity
+c.1262T>C | p.I421T | c.722G>A,0,1,0,1,1,one observed severity
+c.1262T>C | p.I421T | c.721C>T,0,1,0,1,1,one observed severity
+c.1262T>C | p.I421T | c.511G>A,0,1,0,1,1,one observed severity
+c.1256A>G | p.Q419R | cDNA encoded,0,1,0,1,1,one observed severity
+c.1256A>G | p.Q419R | c.740G>T,0,1,0,1,1,one observed severity
+c.1256A>G | p.Q419R | c.694C>T,0,1,0,1,1,one observed severity
+c.1256A>G | p.Q419R | c.443G>A,0,1,0,1,1,one observed severity
+c.1256A>G | p.Q419R | c.224A>G,0,1,0,1,1,one observed severity
+c.1256A>G | p.Q419R | c.170T>C,0,1,0,1,1,one observed severity
+c.1256A>C | p.Q419R | c.611A>G,1,0,0,1,1,one observed severity
+c.1256A>C | p.Q419R | c.559T>C,0,1,0,1,1,one observed severity
+c.1256A>C | p.Q419R | c.158G>A,0,1,0,1,1,one observed severity
+c.1252A>C | p.T418P | c.740G>T,0,1,0,1,1,one observed severity
+c.1252A>C | p.T418P | c.617A>G,0,0,1,1,1,one observed severity
+c.1252A>C | p.T418P | c.611A>G,0,0,1,1,1,one observed severity
+c.1252A>C | p.T418P | c.526C>T,0,0,1,1,1,one observed severity
+c.1201G>T | c.443G>A,1,0,0,1,1,one observed severity
+c.1200G>C | c.443G>A,1,0,0,1,1,one observed severity
+c.1200G>C | c.1238G>C,1,0,0,1,1,one observed severity
+c.1199G>C | p.R400T | c.920A>G,0,0,1,1,1,one observed severity
+c.1199G>C | p.R400T | c.782G>A,1,0,0,1,1,one observed severity
+c.1199G>C | p.R400T | c.721C>T,1,0,0,1,1,one observed severity
+c.1199G>C | p.R400T | c.671T>C,0,0,1,1,1,one observed severity
+c.1199G>C | p.R400T | c.650G>A,0,0,1,1,1,one observed severity
+c.1199G>C | p.R400T | c.611A>G,1,0,0,1,1,one observed severity
+c.1199G>C | p.R400T | c.444G>C,0,0,1,1,1,one observed severity
+c.1199G>C | p.R400T | c.443G>A,0,0,1,1,1,one observed severity
+c.1199G>C | p.R400T | c.1321T>A,0,0,1,1,1,one observed severity
+c.1199G>C | p.R400T | c.1256A>G,0,1,0,1,1,one observed severity
+c.1199G>C | c.1199G>C | p.R400T,1,0,0,1,1,one observed severity
+c.1285C>A | p.Q429K | c.611A>G,0,0,1,1,1,one observed severity
+c.127G>T | c.721C>T,0,0,1,1,1,one observed severity
+c.1317G>T | c.721C>T,1,0,0,1,1,one observed severity
+c.1306C>A | c.728G>A,0,1,0,1,1,one observed severity
+c.1303G>A | p.D435N | c.740G>T,0,1,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.965C>A,0,1,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.953T>C,0,0,1,1,1,one observed severity
+c.1301C>A | p.A434D | c.827T>A,0,1,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.782G>A,1,0,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.740G>T,0,1,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.727C>T,1,0,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.699C>G,0,0,1,1,1,one observed severity
+c.1301C>A | p.A434D | c.526C>T,0,1,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.444G>C,1,0,0,1,1,one observed severity
+c.1301C>A | p.A434D | c.443G>A,0,0,1,1,1,one observed severity
+c.1301C>A | c.170T>C,0,0,1,1,1,one observed severity
+c.1289T>C | p.L430P | c.971T>A,0,0,1,1,1,one observed severity
+c.1289T>C | p.L430P | c.728G>A,0,0,1,1,1,one observed severity
+c.136G>C | c.320A>G,0,1,0,1,1,one observed severity
+c.1330C>T | p.L444F | c.444G>C,0,0,1,1,1,one observed severity
+c.1321T>A | c.932T>C,0,0,1,1,1,one observed severity
+c.1321T>A | c.782G>A,0,1,0,1,1,one observed severity
+c.1321T>A | c.740G>T,0,1,0,1,1,one observed severity
+c.1321T>A | c.722G>A,0,0,1,1,1,one observed severity
+c.1321T>A | c.699C>G,0,1,0,1,1,one observed severity
+c.1321T>A | c.659A>C,0,1,0,1,1,one observed severity
+c.1321T>A | c.443G>A,0,1,0,1,1,one observed severity
+c.1321T>A | c.320A>G,0,0,1,1,1,one observed severity
+c.1321T>A | c.305T>C,0,1,0,1,1,one observed severity
+c.1321T>A | c.158G>A,0,1,0,1,1,one observed severity
+c.1320G>C | c.164T>G,1,0,0,1,1,one observed severity
+c.1318A>C | c.611A>G,0,0,1,1,1,one observed severity
+c.1318A>C | c.443G>A,1,0,0,1,1,one observed severity
+c.1318A>C | c.158G>A,0,1,0,1,1,one observed severity
+c.158G>A | c.462C>A,0,0,1,1,1,one observed severity
+c.158G>A | c.444A>G,0,1,0,1,1,one observed severity
+c.1199G>A | p.R400K | c.611A>G,0,1,0,1,1,one observed severity
+c.1199G>A | p.R400K | c.444G>C,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.965C>A,0,0,1,1,1,one observed severity
+c.1197A>T | p.V399V | c.940C>A,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.898G>T,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.838G>A,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.827T>G,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.782G>A,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.764T>C,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.727C>T,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.722G>A,0,0,1,1,1,one observed severity
+c.158G>A | c.173G>C,0,1,0,1,1,one observed severity
+c.158A>G | c.577A>C,0,1,0,1,1,one observed severity
+c.157C>T | c.473G>A,0,1,0,1,1,one observed severity
+c.158G>A | c.739G>C,0,0,1,1,1,one observed severity
+c.158G>A | c.727C>T,0,1,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.689T>C,0,1,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.688G>A,0,1,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.561G>A,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.512A>G,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.509A>G,0,0,1,1,1,one observed severity
+c.1197A>T | p.V399V | c.473G>A,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.472C>T,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.223G>C,0,1,0,1,1,one observed severity
+c.158G>A | c.724C>T,0,1,0,1,1,one observed severity
+c.158G>A | c.671T>C,0,1,0,1,1,one observed severity
+c.158G>A | c.526C>T,1,0,0,1,1,one observed severity
+c.158G>A | c.482T>C,0,1,0,1,1,one observed severity
+c.158G>A | c.473G>A,1,0,0,1,1,one observed severity
+c.158G>A | c.466G>C,0,1,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.1243G>T,0,0,1,1,1,one observed severity
+c.1197A>T | p.V399V | c.1208C>T,0,1,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.1199G>C,1,0,0,1,1,one observed severity
+c.1197A>T | c.1306C>A,0,1,0,1,1,one observed severity
+c.1194A>G | p.K398K | c.721C>T,0,1,0,1,1,one observed severity
+c.158G>A | c.940C>A,0,0,1,1,1,one observed severity
+c.158G>A | c.923T>C,0,1,0,1,1,one observed severity
+c.158G>A | c.920A>G,0,1,0,1,1,one observed severity
+c.158G>A | c.912G>C,0,1,0,1,1,one observed severity
+c.158G>A | c.833C>T,0,1,0,1,1,one observed severity
+c.158G>A | c.812A>G,0,1,0,1,1,one observed severity
+c.158G>A | c.766C>G,0,1,0,1,1,one observed severity
+c.158G>A | c.754C>T,0,0,1,1,1,one observed severity
+c.158G>A | c.754C>G,0,1,0,1,1,one observed severity
+c.158G>A | c.749C>T,0,1,0,1,1,one observed severity
+c.158G>A | c.740G>T,0,1,0,1,1,one observed severity
+c.208T>C | cDNA encoded,1,0,0,1,1,one observed severity
+c.208T>C | c.301G>A,0,1,0,1,1,one observed severity
+c.205C>A | c.728G>A,0,0,1,1,1,one observed severity
+c.200C>G | c.611A>G,0,0,1,1,1,one observed severity
+c.194T>G | c.510T>A,1,0,0,1,1,one observed severity
+c.194T>C | cDNA encoded,1,0,0,1,1,one observed severity
+c.194T>C | c.782G>A,1,0,0,1,1,one observed severity
+c.187T>C | c.728G>A,1,0,0,1,1,one observed severity
+c.183C>A | c.498C>G,0,1,0,1,1,one observed severity
+c.173G>C | c.728G>A,1,0,0,1,1,one observed severity
+c.168G>T | c.728G>A,1,0,0,1,1,one observed severity
+c.168G>T | c.611A>G,1,0,0,1,1,one observed severity
+c.158G>A | c.975C>G,0,1,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.173G>C,1,0,0,1,1,one observed severity
+c.1197A>T | p.V399V | c.1262T>C,0,0,1,1,1,one observed severity
+c.1197A>T | p.V399V | c.1256A>C,0,1,0,1,1,one observed severity
+c.320A>G | p.H107R | c.331C>T,0,0,1,1,1,one observed severity
+c.320A>G | cDNA encoded,0,1,0,1,1,one observed severity
+c.308G>A | p.G103D | c.611A>G,0,0,1,1,1,one observed severity
+c.308G>A | c.308G>A | p.G103D,0,1,0,1,1,one observed severity
+c.301G>A | p.D101N | c.799C>G,1,0,0,1,1,one observed severity
+c.301G>A | p.D101N | c.526C>T,0,1,0,1,1,one observed severity
+c.301G>A | p.D101N | c.472C>T,0,0,1,1,1,one observed severity
+c.301G>A | p.D101N | c.444G>C,0,1,0,1,1,one observed severity
+c.301G>A | p.D101N | c.331C>T,0,1,0,1,1,one observed severity
+c.301G>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.259C>T | c.317A>G,1,0,0,1,1,one observed severity
+c.251A>G | c.782G>A,0,1,0,1,1,one observed severity
+c.224A>G | c.611A>G,1,0,0,1,1,one observed severity
+c.223G>C | cDNA encoded,0,1,0,1,1,one observed severity
+c.211C>T | c.611A>G,0,1,0,1,1,one observed severity
+c.211C>T | c.498C>G,0,1,0,1,1,one observed severity
+c.1175T>A | p.F392Y | c.320A>G,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | cDNA encoded,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | c.755G>A,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | c.754C>T,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | c.611A>G,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | c.526C>T,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | c.498C>G,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | c.194T>G,0,1,0,1,1,one observed severity
+c.1174T>A | p.F392I | c.1256A>G,0,1,0,1,1,one observed severity
+c.331C>T | c.423G>A,1,0,0,1,1,one observed severity
+c.320A>G | p.H107R | cDNA encoded,0,1,0,1,1,one observed severity
+c.320A>G | p.H107R | c.838G>A,0,1,0,1,1,one observed severity
+c.320A>G | p.H107R | c.770G>T,0,0,1,1,1,one observed severity
+c.320A>G | p.H107R | c.740G>T,0,1,0,1,1,one observed severity
+c.320A>G | p.H107R | c.688G>A,0,1,0,1,1,one observed severity
+c.320A>G | p.H107R | c.611A>G,0,1,0,1,1,one observed severity
+c.442G>A | c.611A>G,1,0,0,1,1,one observed severity
+c.440C>T | p.P147L | c.694C>T,1,0,0,1,1,one observed severity
+c.3G>C | c.728G>A,1,0,0,1,1,one observed severity
+c.332G>A | p.R111Q | c.611A>G,0,1,0,1,1,one observed severity
+c.331C>T | c.977G>A,1,0,0,1,1,one observed severity
+c.331C>T | c.940C>A,0,1,0,1,1,one observed severity
+c.331C>T | c.928T>A,0,0,1,1,1,one observed severity
+c.331C>T | c.739G>C,1,0,0,1,1,one observed severity
+c.331C>T | c.727C>T,1,0,0,1,1,one observed severity
+c.331C>T | c.64T>C,1,0,0,1,1,one observed severity
+c.331C>T | c.548A>G,1,0,0,1,1,one observed severity
+c.331C>T | c.516G>T,1,0,0,1,1,one observed severity
+c.331C>T | c.511G>C,0,0,1,1,1,one observed severity
+c.331C>T | c.505C>T,0,1,0,1,1,one observed severity
+c.331C>T | c.443G>A,1,0,0,1,1,one observed severity
+c.1186A>G | p.K396Q | c.611A>G,0,1,0,1,1,one observed severity
+c.1162G>A | p.V388M | c.443G>A,0,0,1,1,1,one observed severity
+c.1162G>A | p.V388M | c.331C>T,1,0,0,1,1,one observed severity
+c.1162G>A | p.V388M | c.1200G>C,0,0,1,1,1,one observed severity
+c.1162G>A | c.722G>A,0,0,1,1,1,one observed severity
+c.1159T>G | p.Y387D | c.728G>A,1,0,0,1,1,one observed severity
+c.1159T>G | p.Y387D | c.611A>G,1,0,0,1,1,one observed severity
+c.1144T>A | p.F382I | c.728G>A,0,1,0,1,1,one observed severity
+c.1139C>T | p.T380M | c.755G>A,0,0,1,1,1,one observed severity
+c.1139C>T | p.T380M | c.739G>C,0,1,0,1,1,one observed severity
+c.1139C>T | p.T380M | c.728G>A,0,1,0,1,1,one observed severity
+c.1139C>T | p.T380M | c.721C>T,0,0,1,1,1,one observed severity
+c.1139C>T | p.T380M | c.611A>G,0,1,0,1,1,one observed severity
+c.1125A>C | p.Q375H | c.755G>A,0,1,0,1,1,one observed severity
+c.443G>A | c.526C>T,1,0,0,1,1,one observed severity
+c.443G>A | c.505C>A,0,1,0,1,1,one observed severity
+c.443G>A | c.443G>A,1,0,0,1,1,one observed severity
+c.462C>A | c.728G>A,1,0,0,1,1,one observed severity
+c.446T>C | p.F149S | c.971T>A,0,1,0,1,1,one observed severity
+c.444G>C | cDNA encoded,1,0,0,1,1,one observed severity
+c.443T>A | c.809G>T,1,0,0,1,1,one observed severity
+c.443T>A | c.611A>G,1,0,0,1,1,one observed severity
+c.443G>T | p.G148V | c.728G>A,1,0,0,1,1,one observed severity
+c.443G>A | c.844T>A,0,0,1,1,1,one observed severity
+c.443G>A | c.782G>A,0,0,1,1,1,one observed severity
+c.443G>A | c.770G>T,1,0,0,1,1,one observed severity
+c.443G>A | c.746T>A,1,0,0,1,1,one observed severity
+c.443G>A | c.708G>A,1,0,0,1,1,one observed severity
+c.443G>A | c.694C>T,1,0,0,1,1,one observed severity
+c.443G>A | c.659A>C,0,0,1,1,1,one observed severity
+c.443G>A | c.532G>A,0,0,1,1,1,one observed severity
+c.1172G>C | p.S391T | c.1197A>T,0,1,0,1,1,one observed severity
+c.1162G>A | p.V388M | c.443G>C,1,0,0,1,1,one observed severity
+c.482T>C | c.482T>C | p.F161S,1,0,0,1,1,one observed severity
+c.478C>T | c.728G>A,1,0,0,1,1,one observed severity
+c.478C>T | c.478C>T,1,0,0,1,1,one observed severity
+c.473G>A | p.R158Q | c.721C>T,0,0,1,1,1,one observed severity
+c.472C>T | p.R158W | cDNA encoded,1,0,0,1,1,one observed severity
+c.472C>T | p.R158W | c.844T>A,1,0,0,1,1,one observed severity
+c.472C>T | p.R158W | c.781C>T,1,0,0,1,1,one observed severity
+c.472C>T | p.R158W | c.728G>A,1,0,0,1,1,one observed severity
+c.472C>T | p.R158W | c.580C>G,1,0,0,1,1,one observed severity
+c.466G>C | p.R156P | c.611A>G,1,0,0,1,1,one observed severity
+c.466G>C | p.A156P | c.611A>G,1,0,0,1,1,one observed severity
+c.466G>C | p.A156P | c.498C>G,1,0,0,1,1,one observed severity
+c.464G>A | p.R155H | c.799C>G,0,1,0,1,1,one observed severity
+c.464G>A | p.R155H | c.782G>A,0,0,1,1,1,one observed severity
+c.462C>A | p.P147L | c.509A>G,1,0,0,1,1,one observed severity
+c.462C>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.505C>A | p.R169S | c.728G>A,0,0,1,1,1,one observed severity
+c.505C>A | p.R169S | c.611A>G,0,1,0,1,1,one observed severity
+c.505C>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.498C>G | c.788T>C,1,0,0,1,1,one observed severity
+c.498C>G | c.694C>T,1,0,0,1,1,one observed severity
+c.498C>G | c.498C>G,1,0,0,1,1,one observed severity
+c.494C>A | p.A165D | c.740G>T,1,0,0,1,1,one observed severity
+c.482T>C | p.F161S | c.977G>A,1,0,0,1,1,one observed severity
+c.482T>C | p.F161S | c.965C>A,0,1,0,1,1,one observed severity
+c.482T>C | p.F161S | c.782G>A,1,0,0,1,1,one observed severity
+c.482T>C | p.F161S | c.775G>A,1,0,0,1,1,one observed severity
+c.482T>C | p.F161S | c.740G>T,1,0,0,1,1,one observed severity
+c.482T>C | p.F161S | c.721C>T,0,0,1,1,1,one observed severity
+c.482T>C | p.F161S | c.611A>G,1,0,0,1,1,one observed severity
+c.482T>C | p.F161S | c.607T>A,0,0,1,1,1,one observed severity
+c.482T>C | p.F161S | c.526C>T,1,0,0,1,1,one observed severity
+c.526C>T | c.964G>A,0,1,0,1,1,one observed severity
+c.526C>T | c.782G>A,1,0,0,1,1,one observed severity
+c.526C>T | c.755G>A,1,0,0,1,1,one observed severity
+c.526C>T | c.740G>T,1,0,0,1,1,one observed severity
+c.526C>T | c.739G>C,0,0,1,1,1,one observed severity
+c.526C>T | c.526C>T,1,0,0,1,1,one observed severity
+c.511G>A | p.G171R | c.611A>G,1,0,0,1,1,one observed severity
+c.510G>A | c.975C>G,1,0,0,1,1,one observed severity
+c.510G>A | c.721C>T,1,0,0,1,1,one observed severity
+c.509A>G | p.H170R | c.728G>A,0,0,1,1,1,one observed severity
+c.506G>A | p.R169H | c.843G>A,0,1,0,1,1,one observed severity
+c.506G>A | p.R169H | c.782G>A,0,1,0,1,1,one observed severity
+c.505C>T | p.R169C | c.953T>C,0,1,0,1,1,one observed severity
+c.505C>T | p.R169C | c.782G>A,0,1,0,1,1,one observed severity
+c.505C>T | p.R169C | c.728G>A,0,1,0,1,1,one observed severity
+c.505C>A | p.R169S | c.740G>T,0,1,0,1,1,one observed severity
+c.530T>G | p.V177G | c.728G>A,1,0,0,1,1,one observed severity
+c.1125A>C | p.Q375H | c.526C>T,0,1,0,1,1,one observed severity
+c.1125A>C | p.Q375H | c.331C>T,0,1,0,1,1,one observed severity
+c.1123C>G | p.Q375E | c.727C>T,0,1,0,1,1,one observed severity
+c.1123C>G | p.Q375E | c.611A>G,1,0,0,1,1,one observed severity
+c.1123C>G | p.Q375E | c.443G>A,0,1,0,1,1,one observed severity
+c.1123C>G | p.Q375E | c.1222C>T,0,1,0,1,1,one observed severity
+c.1123C>G | p.Q375E | c.1197A>T,0,1,0,1,1,one observed severity
+c.1102G>A | p.E368K | c.910C>A,0,1,0,1,1,one observed severity
+c.1096C>T | p.P366S | c.727C>T,0,1,0,1,1,one observed severity
+c.1089G>T | p.K363N | c.443G>A,0,0,1,1,1,one observed severity
+c.1089G>T | p.K363N | c.1318A>G,0,1,0,1,1,one observed severity
+c.1084C>T | p.P362S | c.1238G>C,1,0,0,1,1,one observed severity
+c.1084C>A | p.P362T | c.331C>T,1,0,0,1,1,one observed severity
+c.1077G>A | c.611A>G,1,0,0,1,1,one observed severity
+c.1071C>A | cDNA encoded,1,0,0,1,1,one observed severity
+c.611A>G | p.Y204C | c.940C>A,1,0,0,1,1,one observed severity
+c.611A>G | p.Y204C | c.920A>G,0,0,1,1,1,one observed severity
+c.611A>G | p.Y204C | c.913G>A,1,0,0,1,1,one observed severity
+c.611A>G | p.Y204C | c.907T>C,0,0,1,1,1,one observed severity
+c.611A>G | p.Y204C | c.838G>A,0,0,1,1,1,one observed severity
+c.611A>G | p.Y204C | c.781C>T,1,0,0,1,1,one observed severity
+c.611A>G | p.Y204C | c.770G>T,1,0,0,1,1,one observed severity
+c.611A>G | p.Y204C | c.764T>C,0,0,1,1,1,one observed severity
+c.611A>G | p.Y204C | c.755G>A,0,0,1,1,1,one observed severity
+c.611A>G | p.Y204C | c.754C>T,0,0,1,1,1,one observed severity
+c.611A>G | p.Y204C | c.739G>C,0,1,0,1,1,one observed severity
+c.611A>G | p.Y204C | c.659A>C,1,0,0,1,1,one observed severity
+c.611A>G | p.Y204C | c.617A>G,1,0,0,1,1,one observed severity
+c.605C>T | cDNA encoded | p.R155V,1,0,0,1,1,one observed severity
+c.602A>G | p.H201R | c.739G>C,0,1,0,1,1,one observed severity
+c.560G>A | cDNA encoded,0,0,1,1,1,one observed severity
+c.708G>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.694C>T | c.740G>T,1,0,0,1,1,one observed severity
+c.694C>T | c.721C>T,0,1,0,1,1,one observed severity
+c.689T>C | p.V230A | c.965C>A,0,1,0,1,1,one observed severity
+c.689T>C | c.728G>A,0,1,0,1,1,one observed severity
+c.688G>A | p.V230I | c.844T>A,0,1,0,1,1,one observed severity
+c.688G>A | cDNA encoded,0,0,1,1,1,one observed severity
+c.687C>T | cDNA encoded,0,1,0,1,1,one observed severity
+c.682G>T | p.E228D | c.728G>A,0,0,1,1,1,one observed severity
+c.678C>G | p.L227V | c.728G>A,0,0,1,1,1,one observed severity
+c.671T>C | p.I224T | c.728G>A,0,0,1,1,1,one observed severity
+c.664G>T | p.D222Y | c.728G>A,0,1,0,1,1,one observed severity
+c.659A>C | p.H220P | c.728G>A,1,0,0,1,1,one observed severity
+c.650G>A | cDNA encoded,0,0,1,1,1,one observed severity
+c.621T>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.617A>G | p.Y206C | c.728G>A,0,1,0,1,1,one observed severity
+c.721C>T | p.R241C | c.824C>T,0,1,0,1,1,one observed severity
+c.721C>T | p.R241C | c.755G>A,0,0,1,1,1,one observed severity
+c.1069C>T | c.688G>A,0,1,0,1,1,one observed severity
+c.1069C>T | c.440C>T,0,0,1,1,1,one observed severity
+c.1068C>A | c.977G>A,1,0,0,1,1,one observed severity
+c.1068C>A | c.929C>T,1,0,0,1,1,one observed severity
+c.1068C>A | c.929C>G,0,1,0,1,1,one observed severity
+c.1068C>A | c.843G>A,1,0,0,1,1,one observed severity
+c.1068C>A | c.833C>T,1,0,0,1,1,one observed severity
+c.1068C>A | c.827T>A,0,0,1,1,1,one observed severity
+c.1068C>A | c.770G>T,0,0,1,1,1,one observed severity
+c.1068C>A | c.754C>T,1,0,0,1,1,one observed severity
+c.1068C>A | c.739G>C,1,0,0,1,1,one observed severity
+c.721C>T | p.R241C | c.722G>A,0,1,0,1,1,one observed severity
+c.721C>T | cDNA encoded | p.A342H,0,1,0,1,1,one observed severity
+c.715G>C | p.G239R | c.728G>A,1,0,0,1,1,one observed severity
+c.1068C>A | c.526C>T,1,0,0,1,1,one observed severity
+c.1068C>A | c.509A>G,0,0,1,1,1,one observed severity
+c.1068C>A | c.505C>T,0,1,0,1,1,one observed severity
+c.1068C>A | c.464G>A,0,1,0,1,1,one observed severity
+c.1068C>A | c.440C>T,1,0,0,1,1,one observed severity
+c.1068C>A | c.301G>A,0,0,1,1,1,one observed severity
+c.1068C>A | c.173G>C,0,0,1,1,1,one observed severity
+c.722G>A | p.R241C | c.728G>A,0,0,1,1,1,one observed severity
+c.722G>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.721C>T | p.R241C | c.971T>A,0,0,1,1,1,one observed severity
+c.721C>T | p.R241C | c.935G>A,0,0,1,1,1,one observed severity
+c.721C>T | p.R241C | c.929C>G,0,1,0,1,1,one observed severity
+c.721C>T | p.R241C | c.922C>T,0,1,0,1,1,one observed severity
+c.721C>T | p.R241C | c.920A>G,0,0,1,1,1,one observed severity
+c.721C>T | p.R241C | c.844T>A,0,0,1,1,1,one observed severity
+c.721C>T | p.R241C | c.838G>A,0,1,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.812A>G,1,0,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.805A>C,0,1,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.804C>A,1,0,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.794G>A,1,0,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.755G>C,1,0,0,1,1,one observed severity
+c.728G>A | p.R243Q | c.733G>A,0,0,1,1,1,one observed severity
+c.728G>A | cDNA encoded | p.R155V,1,0,0,1,1,one observed severity
+c.728G>A | c.728G>A,1,0,0,1,1,one observed severity
+c.727C>T | c.728G>A,1,0,0,1,1,one observed severity
+c.722G>A | p.R241H | c.965C>A,0,1,0,1,1,one observed severity
+c.722G>A | p.R241H | c.940C>A,0,1,0,1,1,one observed severity
+c.722G>A | p.R241H | c.833C>T,0,0,1,1,1,one observed severity
+c.722G>A | p.R241H | c.754C>T,1,0,0,1,1,one observed severity
+c.722G>A | p.R241H | c.740G>T,0,1,0,1,1,one observed severity
+c.1068C>A | c.688G>A,0,1,0,1,1,one observed severity
+c.1068C>A | c.559T>A,1,0,0,1,1,one observed severity
+c.1045T>G | p.S349A | c.158G>A,0,1,0,1,1,one observed severity
+c.1016C>T | p.S339F | c.611A>G,0,0,1,1,1,one observed severity
+c.977G>A | cDNA encoded | p.E181K,1,0,0,1,1,one observed severity
+c.920A>G | cDNA encoded | p.R241P,0,0,1,1,1,one observed severity
+c.755G>A | c.755G>A | p.R252Q,1,0,0,1,1,one observed severity
+c.754C>T | p.R252W | c.770G>T,0,1,0,1,1,one observed severity
+c.740G>T | p.G247V | c.940C>A,0,1,0,1,1,one observed severity
+c.740G>T | p.G247V | c.898G>T,0,1,0,1,1,one observed severity
+c.740G>T | p.G247V | c.844T>A,1,0,0,1,1,one observed severity
+c.740G>T | p.G247V | c.827T>G,0,0,1,1,1,one observed severity
+c.740G>T | p.G247V | c.782G>A,0,0,1,1,1,one observed severity
+c.740G>T | p.G247V | c.755G>A,1,0,0,1,1,one observed severity
+c.740G>T | c.740G>T | p.G247V,1,0,0,1,1,one observed severity
+c.739G>C | p.G247R | c.971T>A,1,0,0,1,1,one observed severity
+c.739G>C | p.G247R | c.842C>T,1,0,0,1,1,one observed severity
+c.739G>C | p.G247R | c.764T>C,0,0,1,1,1,one observed severity
+c.827T>A | cDNA encoded | p.A342H,0,1,0,1,1,one observed severity
+c.809G>A | cDNA encoded,0,1,0,1,1,one observed severity
+c.782G>A | p.R261Q | c.977G>A,1,0,0,1,1,one observed severity
+c.782G>A | p.R261Q | c.971T>A,0,0,1,1,1,one observed severity
+c.782G>A | p.R261Q | c.826A>G,0,0,1,1,1,one observed severity
+c.770G>T | p.G257V | c.926C>A,1,0,0,1,1,one observed severity
+c.770G>T | cDNA encoded,1,0,0,1,1,one observed severity
+c.764T>C | p.L255S | c.770G>T,0,1,0,1,1,one observed severity
+c.755G>A | p.R252Q | c.845A>G,1,0,0,1,1,one observed severity
+c.755G>A | p.R252Q | c.809G>T,0,0,1,1,1,one observed severity
+c.755G>A | cDNA encoded,0,0,1,1,1,one observed severity
+c.1054G>C | c.1238G>C,0,0,1,1,1,one observed severity
+c.1045T>G | p.S349A | c.992T>C,0,1,0,1,1,one observed severity
+c.1045T>G | p.S349A | c.721C>T,0,1,0,1,1,one observed severity
+c.1045T>G | p.S349A | c.443G>T,0,0,1,1,1,one observed severity
+c.1045T>G | p.S349A | c.194T>C,1,0,0,1,1,one observed severity

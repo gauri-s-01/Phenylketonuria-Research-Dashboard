@@ -1,0 +1,138 @@
+source,target,edge_type,layer,sign
+organ::liver,gene::liver::TAT,intraorgan,1,+
+organ::liver,gene::liver::HGD,intraorgan,1,+
+organ::liver,gene::liver::FAH,intraorgan,1,+
+organ::liver,gene::liver::GSTZ1,intraorgan,1,+
+organ::liver,gene::liver::QDPR,intraorgan,1,+
+organ::liver,gene::liver::GCH1,intraorgan,1,+
+organ::liver,gene::liver::DHFR,intraorgan,1,+
+organ::liver,gene::liver::PCBD1,intraorgan,1,+
+organ::liver,gene::liver::PAH,intraorgan,1,+
+organ::liver,gene::liver::SPR,intraorgan,1,+
+organ::liver,gene::liver::PTS,intraorgan,1,+
+organ::liver,gene::liver::HPD,intraorgan,1,+
+organ::liver,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::TAT,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::HGD,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::FAH,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::GSTZ1,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::QDPR,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::GCH1,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::DHFR,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::PCBD1,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::PAH,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::SPR,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::PTS,pathway::liver::Phe metabolism,intraorgan,1,+
+gene::liver::HPD,pathway::liver::Phe metabolism,intraorgan,1,+
+organ::liver,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::TAT,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::HGD,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::FAH,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::GSTZ1,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::QDPR,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::GCH1,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::DHFR,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::PCBD1,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::PAH,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::SPR,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::PTS,pathway::liver::BH4 synthesis,intraorgan,1,+
+gene::liver::HPD,pathway::liver::BH4 synthesis,intraorgan,1,+
+organ::brain,gene::brain::TPH1,intraorgan,1,+
+organ::brain,gene::brain::SLC6A3,intraorgan,1,+
+organ::brain,gene::brain::SLC6A4,intraorgan,1,+
+organ::brain,gene::brain::MAOA,intraorgan,1,+
+organ::brain,gene::brain::TPH2,intraorgan,1,+
+organ::brain,gene::brain::MAOB,intraorgan,1,+
+organ::brain,gene::brain::COMT,intraorgan,1,+
+organ::brain,gene::brain::DBH,intraorgan,1,+
+organ::brain,gene::brain::TH,intraorgan,1,+
+organ::brain,gene::brain::DDC,intraorgan,1,+
+organ::brain,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::TPH1,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::SLC6A3,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::SLC6A4,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::MAOA,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::TPH2,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::MAOB,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::COMT,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::DBH,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::TH,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+gene::brain::DDC,pathway::brain::Tryptophan metabolism,intraorgan,1,+
+organ::brain,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::TPH1,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::SLC6A3,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::SLC6A4,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::MAOA,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::TPH2,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::MAOB,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::COMT,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::DBH,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::TH,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+gene::brain::DDC,pathway::brain::Serotonin/dopamine,intraorgan,1,+
+organ::gut,gene::gut::SLC43A2,intraorgan,1,+
+organ::gut,gene::gut::SLC3A2,intraorgan,1,+
+organ::gut,gene::gut::SLC7A5,intraorgan,1,+
+organ::gut,gene::gut::SLC16A10,intraorgan,1,+
+organ::gut,gene::gut::SLC7A8,intraorgan,1,+
+organ::gut,pathway::gut::Phe metabolism,intraorgan,1,+
+gene::gut::SLC43A2,pathway::gut::Phe metabolism,intraorgan,1,+
+gene::gut::SLC3A2,pathway::gut::Phe metabolism,intraorgan,1,+
+gene::gut::SLC7A5,pathway::gut::Phe metabolism,intraorgan,1,+
+gene::gut::SLC16A10,pathway::gut::Phe metabolism,intraorgan,1,+
+gene::gut::SLC7A8,pathway::gut::Phe metabolism,intraorgan,1,+
+organ::gut,pathway::gut::Gut-bacteria Phe handling,intraorgan,1,+
+gene::gut::SLC43A2,pathway::gut::Gut-bacteria Phe handling,intraorgan,1,+
+gene::gut::SLC3A2,pathway::gut::Gut-bacteria Phe handling,intraorgan,1,+
+gene::gut::SLC7A5,pathway::gut::Gut-bacteria Phe handling,intraorgan,1,+
+gene::gut::SLC16A10,pathway::gut::Gut-bacteria Phe handling,intraorgan,1,+
+gene::gut::SLC7A8,pathway::gut::Gut-bacteria Phe handling,intraorgan,1,+
+organ::kidney,gene::kidney::SLC43A2,intraorgan,1,+
+organ::kidney,gene::kidney::GSTZ1,intraorgan,1,+
+organ::kidney,gene::kidney::HGD,intraorgan,1,+
+organ::kidney,gene::kidney::TAT,intraorgan,1,+
+organ::kidney,gene::kidney::FAH,intraorgan,1,+
+organ::kidney,gene::kidney::SLC16A10,intraorgan,1,+
+organ::kidney,gene::kidney::SLC7A5,intraorgan,1,+
+organ::kidney,gene::kidney::SLC3A2,intraorgan,1,+
+organ::kidney,gene::kidney::HPD,intraorgan,1,+
+organ::kidney,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::SLC43A2,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::GSTZ1,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::HGD,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::TAT,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::FAH,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::SLC16A10,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::SLC7A5,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::SLC3A2,pathway::kidney::Tyr catabolism,intraorgan,1,+
+gene::kidney::HPD,pathway::kidney::Tyr catabolism,intraorgan,1,+
+organ::kidney,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::SLC43A2,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::GSTZ1,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::HGD,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::TAT,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::FAH,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::SLC16A10,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::SLC7A5,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::SLC3A2,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::kidney::HPD,pathway::kidney::Urinary metabolite clearance,intraorgan,1,+
+gene::liver::FAH,gene::kidney::FAH,interorgan,2,+
+gene::liver::GSTZ1,gene::kidney::GSTZ1,interorgan,2,+
+gene::liver::HGD,gene::kidney::HGD,interorgan,2,+
+gene::liver::HPD,gene::kidney::HPD,interorgan,2,+
+gene::gut::SLC16A10,gene::kidney::SLC16A10,interorgan,2,+
+gene::gut::SLC3A2,gene::kidney::SLC3A2,interorgan,2,+
+gene::gut::SLC43A2,gene::kidney::SLC43A2,interorgan,2,+
+gene::gut::SLC7A5,gene::kidney::SLC7A5,interorgan,2,+
+gene::liver::TAT,gene::kidney::TAT,interorgan,2,+
+organ::gut,genus::Blautia,intraorgan,1,+
+organ::gut,genus::Granulicatella,intraorgan,1,+
+organ::gut,genus::Rothia,intraorgan,1,+
+organ::gut,genus::Dethiosulfatibacter,intraorgan,1,+
+organ::gut,genus::cc_115,intraorgan,1,+
+organ::gut,genus::Scardovia,intraorgan,1,+
+organ::gut,genus::Stenotrophomonas,intraorgan,1,+
+organ::gut,genus::Eggerthella,intraorgan,1,+
+organ::gut,genus::Collinsella,intraorgan,1,+
+organ::gut,genus::Anaerostipes,intraorgan,1,+
+organ::gut,genus::Sulfurimonas,intraorgan,1,+
+organ::gut,genus::Gemmata,intraorgan,1,+

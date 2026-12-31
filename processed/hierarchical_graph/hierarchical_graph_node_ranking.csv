@@ -1,0 +1,61 @@
+node_id,node_type,name,organ,node_score
+gene::kidney::SLC43A2,gene,SLC43A2,kidney,0.07475392336010518
+gene::kidney::SLC16A10,gene,SLC16A10,kidney,0.07475392336010518
+gene::kidney::SLC7A5,gene,SLC7A5,kidney,0.07475392336010518
+gene::kidney::SLC3A2,gene,SLC3A2,kidney,0.07475392336010518
+gene::gut::SLC43A2,gene,SLC43A2,gut,0.018688480840026295
+gene::gut::SLC3A2,gene,SLC3A2,gut,0.018688480840026295
+gene::gut::SLC7A5,gene,SLC7A5,gut,0.018688480840026295
+gene::gut::SLC16A10,gene,SLC16A10,gut,0.018688480840026295
+gene::gut::SLC7A8,gene,SLC7A8,gut,0.018688480840026295
+gene::liver::TAT,gene,TAT,liver,0.0
+gene::liver::HGD,gene,HGD,liver,0.0
+gene::liver::FAH,gene,FAH,liver,0.0
+gene::liver::GSTZ1,gene,GSTZ1,liver,0.0
+gene::liver::QDPR,gene,QDPR,liver,0.0
+gene::liver::GCH1,gene,GCH1,liver,0.0
+gene::liver::DHFR,gene,DHFR,liver,0.0
+gene::liver::PCBD1,gene,PCBD1,liver,0.0
+gene::liver::PAH,gene,PAH,liver,0.0
+gene::liver::SPR,gene,SPR,liver,0.0
+gene::liver::PTS,gene,PTS,liver,0.0
+gene::liver::HPD,gene,HPD,liver,0.0
+gene::brain::TPH1,gene,TPH1,brain,0.0
+gene::brain::SLC6A3,gene,SLC6A3,brain,0.0
+gene::brain::SLC6A4,gene,SLC6A4,brain,0.0
+gene::brain::MAOA,gene,MAOA,brain,0.0
+gene::brain::TPH2,gene,TPH2,brain,0.0
+gene::brain::MAOB,gene,MAOB,brain,0.0
+gene::brain::COMT,gene,COMT,brain,0.0
+gene::brain::DBH,gene,DBH,brain,0.0
+gene::brain::TH,gene,TH,brain,0.0
+gene::brain::DDC,gene,DDC,brain,0.0
+gene::kidney::GSTZ1,gene,GSTZ1,kidney,0.0
+gene::kidney::HGD,gene,HGD,kidney,0.0
+gene::kidney::TAT,gene,TAT,kidney,0.0
+gene::kidney::FAH,gene,FAH,kidney,0.0
+gene::kidney::HPD,gene,HPD,kidney,0.0
+genus::Blautia,genus,Blautia,gut,0.0669172026917646
+genus::Collinsella,genus,Collinsella,gut,0.06245091048532983
+genus::Eggerthella,genus,Eggerthella,gut,0.06111677874751441
+genus::Rothia,genus,Rothia,gut,0.05942628618058789
+genus::Stenotrophomonas,genus,Stenotrophomonas,gut,0.058812249943211437
+genus::cc_115,genus,cc_115,gut,0.058181331372815115
+genus::Granulicatella,genus,Granulicatella,gut,0.057503321032679904
+genus::Anaerostipes,genus,Anaerostipes,gut,0.05711672353738243
+genus::Sulfurimonas,genus,Sulfurimonas,gut,0.05611942799148611
+genus::Dethiosulfatibacter,genus,Dethiosulfatibacter,gut,0.05610491613327116
+genus::Scardovia,genus,Scardovia,gut,0.05610491613327116
+genus::Gemmata,genus,Gemmata,gut,0.05610491613327116
+organ::gut,organ,gut,,0.01978780324238079
+organ::liver,organ,liver,,0.0
+organ::brain,organ,brain,,0.0
+organ::kidney,organ,kidney,,0.0
+pathway::gut::Phe metabolism,pathway,Phe metabolism,gut,0.009344240420013148
+pathway::gut::Gut-bacteria Phe handling,pathway,Gut-bacteria Phe handling,gut,0.009344240420013148
+pathway::liver::Phe metabolism,pathway,Phe metabolism,liver,0.0
+pathway::liver::BH4 synthesis,pathway,BH4 synthesis,liver,0.0
+pathway::brain::Tryptophan metabolism,pathway,Tryptophan metabolism,brain,0.0
+pathway::brain::Serotonin/dopamine,pathway,Serotonin/dopamine,brain,0.0
+pathway::kidney::Tyr catabolism,pathway,Tyr catabolism,kidney,0.0
+pathway::kidney::Urinary metabolite clearance,pathway,Urinary metabolite clearance,kidney,0.0

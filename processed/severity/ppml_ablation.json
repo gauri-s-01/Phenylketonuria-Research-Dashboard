@@ -1,0 +1,90 @@
+{
+  "sequence_only": {
+    "n_samples": 647,
+    "accuracy": 0.5425038639876353,
+    "classes": [
+      "CPKU",
+      "MHP",
+      "MPKU"
+    ],
+    "confusion_matrix": [
+      [
+        174,
+        53,
+        30
+      ],
+      [
+        53,
+        149,
+        41
+      ],
+      [
+        68,
+        51,
+        28
+      ]
+    ]
+  },
+  "graph_only": {
+    "n_samples": 647,
+    "accuracy": 0.5316846986089645,
+    "classes": [
+      "CPKU",
+      "MHP",
+      "MPKU"
+    ],
+    "confusion_matrix": [
+      [
+        168,
+        47,
+        42
+      ],
+      [
+        55,
+        148,
+        40
+      ],
+      [
+        62,
+        57,
+        28
+      ]
+    ]
+  },
+  "sequence_and_graph": {
+    "n_samples": 647,
+    "accuracy": 0.5332302936630603,
+    "classes": [
+      "CPKU",
+      "MHP",
+      "MPKU"
+    ],
+    "confusion_matrix": [
+      [
+        162,
+        52,
+        43
+      ],
+      [
+        54,
+        149,
+        40
+      ],
+      [
+        49,
+        64,
+        34
+      ]
+    ]
+  },
+  "grouped_cv": "5-fold GroupKFold by reconstructed allele pair",
+  "excluded_features": [
+    "feature_11",
+    "feature_12",
+    "feature_13"
+  ],
+  "named_permutation_importance_accuracy_drop": {
+    "sequence": 0.11381812760882526,
+    "graph": 0.061620751341681566
+  }
+}

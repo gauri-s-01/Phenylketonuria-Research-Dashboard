@@ -1,0 +1,102 @@
+[
+  {
+    "source_files":{
+      "MPKU":{
+        "path":"D:\\OneDrive\\Data\\Gauri\\5th Sem\\GE PBL\\data\\severity\\MPKU_train_dataset.zip",
+        "sha256":"20ec2d21d1a36f74e434a1fb359702b801d28a328271deb2baac2a462758dbac",
+        "rows":1392,
+        "columns_including_label":31,
+        "positive_label_count":307
+      },
+      "MHP":{
+        "path":"D:\\OneDrive\\Data\\Gauri\\5th Sem\\GE PBL\\data\\severity\\MHP_train_dataset.zip",
+        "sha256":"670a4831bb922c299e30e40d02e7ead79a41100abfeaf89bd0d713f0e7cf7944",
+        "rows":1392,
+        "columns_including_label":31,
+        "positive_label_count":416
+      },
+      "CPKU":{
+        "path":"D:\\OneDrive\\Data\\Gauri\\5th Sem\\GE PBL\\data\\severity\\CPKU_train_dataset.zip",
+        "sha256":"cbee1a2eba9b444298bb64f36ce32880a2d68cb70b9cb32acfc711aa86d1bda3",
+        "rows":1392,
+        "columns_including_label":31,
+        "positive_label_count":669
+      }
+    },
+    "raw_rows":1392,
+    "raw_feature_columns":30,
+    "unique_feature_patterns":767,
+    "duplicate_rows_removed":625,
+    "ambiguous_feature_patterns_excluded":80,
+    "rows_in_ambiguous_patterns_excluded":506,
+    "model_rows":687,
+    "class_counts_after_cleaning":{
+      "CPKU":279,
+      "MHP":254,
+      "MPKU":154
+    },
+    "constant_features_removed":[
+      "feature_12",
+      "feature_13"
+    ],
+    "dictionary_features_dropped":[
+      "feature_11",
+      "feature_12",
+      "feature_13"
+    ],
+    "model_feature_columns":[
+      "feature_01",
+      "feature_02",
+      "feature_03",
+      "feature_04",
+      "feature_05",
+      "feature_06",
+      "feature_07",
+      "feature_08",
+      "feature_09",
+      "feature_10",
+      "feature_14",
+      "feature_15",
+      "feature_16",
+      "feature_17",
+      "feature_18",
+      "feature_19",
+      "feature_20",
+      "feature_21",
+      "feature_22",
+      "feature_23",
+      "feature_24",
+      "feature_25",
+      "feature_26",
+      "feature_27",
+      "feature_28",
+      "feature_29",
+      "feature_30"
+    ],
+    "feature_names_provided_by_source":false,
+    "patient_or_sample_ids_provided_by_source":false,
+    "severity_expansions_provided_by_source":false,
+    "ppml_documentation_context":{
+      "provided_raw_fields":[
+        "ID",
+        "Allele 1",
+        "Allele 2",
+        "Blood Phe",
+        "Phenotype"
+      ],
+      "phenotype_categories":[
+        "cPKU",
+        "mPKU",
+        "MHP"
+      ],
+      "mapping_status":"Documentation context only; the supplied headerless matrices contain no named raw fields or patient identifiers. No one of the 30 numeric columns can be verified as Blood Phe, Allele 1, or Allele 2 from the supplied files alone."
+    },
+    "validation":"stratified 5-fold cross-validation after deduplication",
+    "class_codes":[
+      "MPKU",
+      "MHP",
+      "CPKU"
+    ],
+    "interpretation":"Exploratory classification only. Source feature meanings, patient identifiers and severity definitions were not supplied."
+  }
+]

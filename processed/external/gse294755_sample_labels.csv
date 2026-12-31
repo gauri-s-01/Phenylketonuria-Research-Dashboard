@@ -1,0 +1,20 @@
+gsm,title,phe_condition,slc7a5_group,source,species,sample_type,line_id
+GSM8919027,Noncarrier low Phe 1,low_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_1
+GSM8919028,Noncarrier low Phe 2,low_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_2
+GSM8919029,Noncarrier low Phe 3,low_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_3
+GSM8919030,Noncarrier low Phe 4,low_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_4
+GSM8919031,Noncarrier low Phe 5,low_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_5
+GSM8919032,Carrier low Phe 1,low_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_1
+GSM8919033,Carrier low Phe 2,low_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_2
+GSM8919034,Carrier low Phe 3,low_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_3
+GSM8919035,Carrier low Phe 4,low_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_4
+GSM8919036,Carrier low Phe 5,low_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_5
+GSM8919037,Noncarrier high Phe 1,high_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_1
+GSM8919038,Noncarrier high Phe 2,high_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_2
+GSM8919039,Noncarrier high Phe 3,high_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_3
+GSM8919040,Noncarrier high Phe 4,high_Phe,noncarrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,noncarrier_line_4
+GSM8919041,Carrier high Phe 1,high_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_1
+GSM8919042,Carrier high Phe 2,high_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_2
+GSM8919043,Carrier high Phe 3,high_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_3
+GSM8919044,Carrier high Phe 4,high_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_4
+GSM8919045,Carrier high Phe 5,high_Phe,carrier,GSE294755,Homo sapiens,patient-derived cultured iPSC cells,carrier_line_5

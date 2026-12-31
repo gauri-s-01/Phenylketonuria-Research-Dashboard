@@ -1,0 +1,790 @@
+clinvar_allele_id,variant_name,gene_symbol,clinical_significance,phenotype_list,protein_change,position,wild_type_aa,mutant_aa,blosum62_score
+15616,NM_000277.3(PAH):c.1222C>T (p.Arg408Trp),PAH,Pathogenic,Phenylketonuria|not provided|Inborn genetic diseases|PAH-related disorder|See cases,p.Arg408Trp,408,R,W,-3.0
+15617,NM_000277.3(PAH):c.932T>C (p.Leu311Pro),PAH,Pathogenic,Phenylketonuria|not provided,p.Leu311Pro,311,L,P,-3.0
+15619,NM_000277.3(PAH):c.838G>A (p.Glu280Lys),PAH,Pathogenic,"Phenylketonuria|not provided|Polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis|Inborn genetic diseases|PAH-related disorder",p.Glu280Lys,280,E,K,1.0
+15621,NM_000277.3(PAH):c.782G>A (p.Arg261Gln),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Arg261Gln,261,R,Q,1.0
+15622,NM_000277.3(PAH):c.261C>A (p.Ser87Arg),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria|Inborn genetic diseases|PAH-related disorder,p.Ser87Arg,87,S,R,-1.0
+15623,NM_000277.3(PAH):c.754C>T (p.Arg252Trp),PAH,Pathogenic,"Phenylketonuria|not provided|See cases|Pulmonary hypertension, primary, 1|PAH-related disorder",p.Arg252Trp,252,R,W,-3.0
+15625,NM_000277.3(PAH):c.1A>G (p.Met1Val),PAH,Pathogenic,Hyperphenylalaninemia|Phenylketonuria|not provided|PAH-related disorder,p.Met1Val,1,M,V,1.0
+15626,NM_000277.3(PAH):c.473G>A (p.Arg158Gln),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Arg158Gln,158,R,Q,1.0
+15628,NM_000277.3(PAH):c.842C>T (p.Pro281Leu),PAH,Likely pathogenic,Phenylketonuria|not provided|Inborn genetic diseases|PAH-related disorder,p.Pro281Leu,281,P,L,-3.0
+15629,NM_000277.3(PAH):c.611A>G (p.Tyr204Cys),PAH,Pathogenic,Phenylketonuria|not provided,p.Tyr204Cys,204,Y,C,-2.0
+15630,NM_000277.3(PAH):c.728G>A (p.Arg243Gln),PAH,Pathogenic/Likely pathogenic,Phenylketonuria|not provided|Inborn genetic diseases|PAH-related disorder,p.Arg243Gln,243,R,Q,1.0
+15631,NM_000277.3(PAH):c.1238G>C (p.Arg413Pro),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Arg413Pro,413,R,P,-2.0
+15632,NM_000277.3(PAH):c.1241A>G (p.Tyr414Cys),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria|PAH-related disorder|See cases,p.Tyr414Cys,414,Y,C,-2.0
+15637,NM_000277.3(PAH):c.818C>T (p.Ser273Phe),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Ser273Phe,273,S,F,-2.0
+15639,NM_000277.3(PAH):c.764T>C (p.Leu255Ser),PAH,Pathogenic/Likely pathogenic,Phenylketonuria|not provided,p.Leu255Ser,255,L,S,-2.0
+15641,NM_000277.3(PAH):c.776C>T (p.Ala259Val),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Ala259Val,259,A,V,0.0
+15642,NM_000277.3(PAH):c.829T>G (p.Tyr277Asp),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Tyr277Asp,277,Y,D,-3.0
+15644,NM_000277.3(PAH):c.117C>G (p.Phe39Leu),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder|Inborn genetic diseases,p.Phe39Leu,39,F,L,0.0
+15647,NM_000277.3(PAH):c.143T>C (p.Leu48Ser),PAH,Pathogenic,Phenylketonuria|not provided|Inborn genetic diseases|PAH-related disorder,p.Leu48Ser,48,L,S,-2.0
+15648,NM_000277.3(PAH):c.662A>G (p.Glu221Gly),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Glu221Gly,221,E,G,-2.0
+15651,NM_000277.3(PAH):c.1223G>A (p.Arg408Gln),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder|Hyperphenylalaninemia,p.Arg408Gln,408,R,Q,1.0
+15652,NM_000277.3(PAH):c.896T>G (p.Phe299Cys),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Phe299Cys,299,F,C,-2.0
+15654,NM_000277.3(PAH):c.1045T>C (p.Ser349Pro),PAH,Pathogenic/Likely pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Ser349Pro,349,S,P,-1.0
+15655,NM_000277.3(PAH):c.965C>G (p.Ala322Gly),PAH,Likely pathogenic,Mild non-PKU hyperphenylalanemia|not provided|Phenylketonuria|See cases,p.Ala322Gly,322,A,G,0.0
+15656,NM_000277.3(PAH):c.1243G>A (p.Asp415Asn),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria|PAH-related disorder|Autosomal recessive PAH-related disorders,p.Asp415Asn,415,D,N,1.0
+15657,NM_000277.3(PAH):c.916A>G (p.Ile306Val),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria|PAH-related disorder,p.Ile306Val,306,I,V,3.0
+15658,NM_000277.3(PAH):c.1162G>A (p.Val388Met),PAH,Pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Val388Met,388,V,M,1.0
+15660,NM_000277.3(PAH):c.731C>T (p.Pro244Leu),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Pro244Leu,244,P,L,-3.0
+15661,NM_000277.3(PAH):c.3G>A (p.Met1Ile),PAH,Pathogenic,Phenylketonuria|not provided,p.Met1Ile,1,M,I,1.0
+15663,NM_000277.3(PAH):c.997C>T (p.Leu333Phe),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria,p.Leu333Phe,333,L,F,0.0
+15664,NM_000277.3(PAH):c.1169A>G (p.Glu390Gly),PAH,Pathogenic,Phenylketonuria|Hyperphenylalaninemia|not provided|PAH-related disorder|Mild hyperphenylalaninemia,p.Glu390Gly,390,E,G,-2.0
+15666,NM_000277.3(PAH):c.293T>C (p.Leu98Ser),PAH,Likely pathogenic,Mild non-PKU hyperphenylalanemia|not provided|Phenylketonuria|PAH-related disorder|not specified,p.Leu98Ser,98,L,S,-2.0
+15667,NM_000277.3(PAH):c.1139C>T (p.Thr380Met),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria|Marfanoid habitus and intellectual disability|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency|Inborn genetic diseases|PAH-related disorder,p.Thr380Met,380,T,M,-1.0
+15668,NM_000277.3(PAH):c.136G>A (p.Gly46Ser),PAH,Pathogenic,Phenylketonuria|not provided|Inborn genetic diseases,p.Gly46Ser,46,G,S,0.0
+15669,NM_000277.3(PAH):c.140C>T (p.Ala47Val),PAH,Likely pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria,p.Ala47Val,47,A,V,0.0
+15670,NM_000277.3(PAH):c.527G>T (p.Arg176Leu),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency|See cases|Inborn genetic diseases|PAH-related disorder,p.Arg176Leu,176,R,L,-2.0
+15671,NM_000277.3(PAH):c.734T>C (p.Val245Ala),PAH,Pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria|Inborn genetic diseases|PAH-related disorder,p.Val245Ala,245,V,A,0.0
+15674,NM_000277.3(PAH):c.1220C>T (p.Pro407Leu),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Pro407Leu,407,P,L,-3.0
+15675,NM_000277.3(PAH):c.194T>C (p.Ile65Thr),PAH,Pathogenic,Phenylketonuria|not provided|See cases|PAH-related disorder|Inborn genetic diseases,p.Ile65Thr,65,I,T,-1.0
+15676,NM_000277.1(PAH):c.913_1199del (p.Ile306Leufs),PAH,Pathogenic,Phenylketonuria,p.Ile306Leu,306,I,L,2.0
+15678,NM_000277.3(PAH):c.227A>G (p.Glu76Gly),PAH,Pathogenic/Likely pathogenic,Hyperphenylalaninemia|not provided|Phenylketonuria,p.Glu76Gly,76,E,G,-2.0
+98634,NM_000277.3(PAH):c.1042C>G (p.Leu348Val),PAH,Pathogenic,not provided|Phenylketonuria|See cases|Inborn genetic diseases|PAH-related disorder|Autosomal recessive PAH-related disorders,p.Leu348Val,348,L,V,1.0
+98638,NM_000277.3(PAH):c.1208C>T (p.Ala403Val),PAH,Pathogenic,not provided|Phenylketonuria|Inborn genetic diseases|PAH-related disorder|Autosomal recessive PAH-related disorders,p.Ala403Val,403,A,V,0.0
+98641,NM_000277.3(PAH):c.165T>G (p.Phe55Leu),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria|Hyperphenylalaninemia|See cases|PAH-related disorder,p.Phe55Leu,55,F,L,0.0
+98644,NM_000277.3(PAH):c.169G>A (p.Glu57Lys),PAH,Uncertain significance,not provided|Phenylketonuria,p.Glu57Lys,57,E,K,1.0
+98645,NM_000277.3(PAH):c.204A>T (p.Arg68Ser),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Arg68Ser,68,R,S,-1.0
+98648,NM_000277.3(PAH):c.355C>T (p.Pro119Ser),PAH,Likely pathogenic,Phenylketonuria|not provided|Inborn genetic diseases|PAH-related disorder,p.Pro119Ser,119,P,S,-1.0
+98650,NM_000277.3(PAH):c.500A>T (p.Asn167Ile),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Asn167Ile,167,N,I,-3.0
+98651,NM_000277.3(PAH):c.508C>G (p.His170Asp),PAH,Pathogenic,not provided|Phenylketonuria,p.His170Asp,170,H,D,-1.0
+98653,NM_000277.3(PAH):c.533A>G (p.Glu178Gly),PAH,Pathogenic,not provided|Phenylketonuria|Inborn genetic diseases|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency|PAH-related disorder|Autosomal recessive PAH-related disorders,p.Glu178Gly,178,E,G,-2.0
+98654,NM_000277.3(PAH):c.638T>C (p.Leu213Pro),PAH,Pathogenic,not provided|Phenylketonuria,p.Leu213Pro,213,L,P,-3.0
+98656,NM_000277.3(PAH):c.841C>T (p.Pro281Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Pro281Ser,281,P,S,-1.0
+98657,NM_000277.3(PAH):c.890G>A (p.Arg297His),PAH,Pathogenic,not provided|Phenylketonuria|Hyperphenylalaninemia,p.Arg297His,297,R,H,0.0
+98658,NM_000277.3(PAH):c.898G>T (p.Ala300Ser),PAH,Pathogenic,not provided|Phenylketonuria|Hyperphenylalaninemia|Inborn genetic diseases|Autosomal recessive PAH-related disorders|PAH-related disorder,p.Ala300Ser,300,A,S,1.0
+98660,NM_000277.3(PAH):c.926C>T (p.Ala309Val),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ala309Val,309,A,V,0.0
+98663,NM_000277.3(PAH):c.974A>G (p.Tyr325Cys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr325Cys,325,Y,C,-2.0
+108200,NM_000277.3(PAH):c.1001G>C (p.Cys334Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys334Ser,334,C,S,-1.0
+108202,NM_000277.3(PAH):c.1007A>G (p.Gln336Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gln336Arg,336,Q,R,1.0
+108203,NM_000277.3(PAH):c.1010G>T (p.Gly337Val),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gly337Val,337,G,V,-3.0
+108204,NM_000277.3(PAH):c.1012G>T (p.Asp338Tyr),PAH,Pathogenic,not provided|Phenylketonuria,p.Asp338Tyr,338,D,Y,-3.0
+108205,NM_000277.3(PAH):c.1019T>C (p.Ile340Thr),PAH,Uncertain significance,not provided|Phenylketonuria,p.Ile340Thr,340,I,T,-1.0
+108207,NM_000277.3(PAH):c.1022A>C (p.Lys341Thr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Lys341Thr,341,K,T,-1.0
+108208,NM_000277.3(PAH):c.1022A>G (p.Lys341Arg),PAH,Uncertain significance,not provided|Phenylketonuria,p.Lys341Arg,341,K,R,2.0
+108209,NM_000277.3(PAH):c.1024G>A (p.Ala342Thr),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Ala342Thr,342,A,T,0.0
+108210,NM_000277.3(PAH):c.1024G>C (p.Ala342Pro),PAH,Pathogenic,not provided|Phenylketonuria,p.Ala342Pro,342,A,P,-1.0
+108212,NM_000277.3(PAH):c.1027T>G (p.Tyr343Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr343Asp,343,Y,D,-3.0
+108213,NM_000277.3(PAH):c.1028A>G (p.Tyr343Cys),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Tyr343Cys,343,Y,C,-2.0
+108214,NM_000277.3(PAH):c.1028A>T (p.Tyr343Phe),PAH,not provided,not provided,p.Tyr343Phe,343,Y,F,3.0
+108215,NM_000277.3(PAH):c.1030G>A (p.Gly344Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly344Ser,344,G,S,0.0
+108216,NM_000277.3(PAH):c.1030G>C (p.Gly344Arg),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gly344Arg,344,G,R,-2.0
+108217,NM_000277.3(PAH):c.1031G>A (p.Gly344Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly344Asp,344,G,D,-1.0
+108218,NM_000277.3(PAH):c.1031G>T (p.Gly344Val),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gly344Val,344,G,V,-3.0
+108219,NM_000277.3(PAH):c.1033G>A (p.Ala345Thr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ala345Thr,345,A,T,0.0
+108220,NM_000277.3(PAH):c.1033G>T (p.Ala345Ser),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ala345Ser,345,A,S,1.0
+108221,NM_000277.3(PAH):c.1036G>A (p.Gly346Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly346Arg,346,G,R,-2.0
+108222,NM_000277.3(PAH):c.1036G>C (p.Gly346Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly346Arg,346,G,R,-2.0
+108224,NM_000277.3(PAH):c.1039C>T (p.Leu347Phe),PAH,Likely pathogenic,not provided|Phenylketonuria|not specified,p.Leu347Phe,347,L,F,0.0
+108226,NM_000277.3(PAH):c.1045T>G (p.Ser349Ala),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Ser349Ala,349,S,A,1.0
+108228,NM_000277.3(PAH):c.1046C>T (p.Ser349Leu),PAH,Pathogenic,not provided|Phenylketonuria,p.Ser349Leu,349,S,L,-2.0
+108230,NM_000277.3(PAH):c.1048T>A (p.Ser350Thr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ser350Thr,350,S,T,1.0
+108231,NM_000277.3(PAH):c.1049C>A (p.Ser350Tyr),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Ser350Tyr,350,S,Y,-2.0
+108232,NM_000277.3(PAH):c.1054G>C (p.Gly352Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly352Arg,352,G,R,-2.0
+108233,NM_000277.3(PAH):c.1054G>T (p.Gly352Cys),PAH,Pathogenic,not provided|Phenylketonuria,p.Gly352Cys,352,G,C,-3.0
+108248,NM_000277.3(PAH):c.1066T>C (p.Tyr356His),PAH,Uncertain significance,not provided|Phenylketonuria,p.Tyr356His,356,Y,H,2.0
+108250,NM_000277.3(PAH):c.1069T>G (p.Cys357Gly),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys357Gly,357,C,G,-3.0
+108251,NM_000277.3(PAH):c.1084C>A (p.Pro362Thr),PAH,Pathogenic,not provided|Phenylketonuria,p.Pro362Thr,362,P,T,-1.0
+108253,NM_000277.3(PAH):c.1089G>T (p.Lys363Asn),PAH,Uncertain significance,not provided|Phenylketonuria,p.Lys363Asn,363,K,N,0.0
+108257,NM_000277.3(PAH):c.1097C>A (p.Pro366His),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Pro366His,366,P,H,-2.0
+108261,NM_000277.3(PAH):c.1100T>C (p.Leu367Pro),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,p.Leu367Pro,367,L,P,-3.0
+108263,NM_000277.3(PAH):c.1112A>G (p.Lys371Arg),PAH,Uncertain significance,not provided|Phenylketonuria,p.Lys371Arg,371,K,R,2.0
+108264,NM_000277.3(PAH):c.1114A>T (p.Thr372Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Thr372Ser,372,T,S,1.0
+108265,NM_000277.3(PAH):c.1117G>A (p.Ala373Thr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ala373Thr,373,A,T,0.0
+108270,NM_000277.3(PAH):c.1130A>G (p.Tyr377Cys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr377Cys,377,Y,C,-2.0
+108271,NM_000277.3(PAH):c.1132A>T (p.Thr378Ser),PAH,Uncertain significance,not provided|Phenylketonuria,p.Thr378Ser,378,T,S,1.0
+108273,NM_000277.3(PAH):c.1156T>G (p.Tyr386Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr386Asp,386,Y,D,-3.0
+108274,NM_000277.3(PAH):c.1157A>G (p.Tyr386Cys),PAH,Pathogenic,"not provided|Phenylketonuria|Polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis|PAH-related disorder",p.Tyr386Cys,386,Y,C,-2.0
+108275,NM_000277.3(PAH):c.1159T>C (p.Tyr387His),PAH,Likely pathogenic,not provided|Phenylketonuria|Malignant tumor of breast,p.Tyr387His,387,Y,H,2.0
+108277,NM_000277.3(PAH):c.1162G>C (p.Val388Leu),PAH,Pathogenic,not provided|Phenylketonuria,p.Val388Leu,388,V,L,1.0
+108280,NM_000277.3(PAH):c.1175T>C (p.Phe392Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Phe392Ser,392,F,S,-2.0
+108281,NM_000277.3(PAH):c.1180G>C (p.Asp394His),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asp394His,394,D,H,-1.0
+108282,NM_000277.3(PAH):c.1181A>C (p.Asp394Ala),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asp394Ala,394,D,A,-2.0
+108283,NM_000277.3(PAH):c.1183G>C (p.Ala395Pro),PAH,Pathogenic,not provided|Phenylketonuria,p.Ala395Pro,395,A,P,-1.0
+108284,NM_000277.3(PAH):c.1184C>A (p.Ala395Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ala395Asp,395,A,D,-2.0
+108285,NM_000277.3(PAH):c.1184C>G (p.Ala395Gly),PAH,Pathogenic,not provided|Phenylketonuria,p.Ala395Gly,395,A,G,0.0
+108297,NM_000277.3(PAH):c.1199G>A (p.Arg400Lys),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg400Lys,400,R,K,2.0
+108298,NM_000277.3(PAH):c.1199G>C (p.Arg400Thr),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg400Thr,400,R,T,-1.0
+108299,NM_000277.3(PAH):c.119C>T (p.Ser40Leu),PAH,not provided,not provided,p.Ser40Leu,40,S,L,-2.0
+108302,NM_000277.3(PAH):c.1204T>C (p.Phe402Leu),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Phe402Leu,402,F,L,0.0
+108303,NM_000277.3(PAH):c.1217T>C (p.Ile406Thr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ile406Thr,406,I,T,-1.0
+108304,NM_000277.3(PAH):c.1219C>T (p.Pro407Ser),PAH,Pathogenic,not provided|Phenylketonuria,p.Pro407Ser,407,P,S,-1.0
+108305,NM_000277.3(PAH):c.121C>T (p.Leu41Phe),PAH,Pathogenic,not provided|Phenylketonuria,p.Leu41Phe,41,L,F,0.0
+108307,NM_000277.3(PAH):c.1229T>C (p.Phe410Ser),PAH,Pathogenic,not provided|Phenylketonuria,p.Phe410Ser,410,F,S,-2.0
+108308,NM_000277.3(PAH):c.1229T>G (p.Phe410Cys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Phe410Cys,410,F,C,-2.0
+108309,NM_000277.3(PAH):c.122T>C (p.Leu41Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Leu41Pro,41,L,P,-3.0
+108311,NM_000277.3(PAH):c.1237C>A (p.Arg413Ser),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg413Ser,413,R,S,-1.0
+108312,NM_000277.3(PAH):c.1237C>T (p.Arg413Cys),PAH,Uncertain significance,not provided|Phenylketonuria|PAH-related disorder,p.Arg413Cys,413,R,C,-3.0
+108314,NM_000277.3(PAH):c.1249T>A (p.Tyr417Asn),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr417Asn,417,Y,N,-2.0
+108315,NM_000277.3(PAH):c.1249T>C (p.Tyr417His),PAH,Pathogenic,not provided,p.Tyr417His,417,Y,H,2.0
+108316,NM_000277.3(PAH):c.1252A>C (p.Thr418Pro),PAH,Pathogenic,not provided|Phenylketonuria,p.Thr418Pro,418,T,P,-1.0
+108317,NM_000277.3(PAH):c.125A>T (p.Lys42Ile),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Lys42Ile,42,K,I,-3.0
+108318,NM_000277.3(PAH):c.1262T>C (p.Ile421Thr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ile421Thr,421,I,T,-1.0
+108319,NM_000277.3(PAH):c.1264G>A (p.Glu422Lys),PAH,Uncertain significance,not provided|Phenylketonuria,p.Glu422Lys,422,E,K,1.0
+108320,NM_000277.3(PAH):c.1271T>C (p.Leu424Ser),PAH,Uncertain significance,not provided|Phenylketonuria,p.Leu424Ser,424,L,S,-2.0
+108321,NM_000277.3(PAH):c.1289T>C (p.Leu430Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Leu430Pro,430,L,P,-3.0
+108322,NM_000277.3(PAH):c.1301C>A (p.Ala434Asp),PAH,Pathogenic,not provided|Phenylketonuria,p.Ala434Asp,434,A,D,-2.0
+108331,NM_000277.3(PAH):c.1340C>A (p.Ala447Asp),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ala447Asp,447,A,D,-2.0
+108334,NM_000277.3(PAH):c.140C>A (p.Ala47Glu),PAH,not provided,not provided,p.Ala47Glu,47,A,E,-1.0
+108335,NM_000277.3(PAH):c.155T>C (p.Leu52Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Leu52Ser,52,L,S,-2.0
+108336,NM_000277.3(PAH):c.157C>T (p.Arg53Cys),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Arg53Cys,53,R,C,-3.0
+108337,NM_000277.3(PAH):c.158G>A (p.Arg53His),PAH,Uncertain significance,not provided|Phenylketonuria|not specified|PAH-related disorder|Mild hyperphenylalaninemia,p.Arg53His,53,R,H,0.0
+108338,NM_000277.3(PAH):c.161T>C (p.Leu54Ser),PAH,Likely pathogenic,not provided|Phenylketonuria|not specified,p.Leu54Ser,54,L,S,-2.0
+108346,NM_000277.3(PAH):c.168G>T (p.Glu56Asp),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Glu56Asp,56,E,D,2.0
+108351,NM_000277.3(PAH):c.175G>T (p.Asp59Tyr),PAH,Uncertain significance,not provided|Phenylketonuria,p.Asp59Tyr,59,D,Y,-3.0
+108352,NM_000277.3(PAH):c.176A>G (p.Asp59Gly),PAH,Uncertain significance,not provided|Phenylketonuria,p.Asp59Gly,59,D,G,-1.0
+108353,NM_000277.3(PAH):c.181A>G (p.Asn61Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asn61Asp,61,N,D,1.0
+108354,NM_000277.3(PAH):c.183C>G (p.Asn61Lys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asn61Lys,61,N,K,0.0
+108355,NM_000277.3(PAH):c.187A>C (p.Thr63Pro),PAH,Uncertain significance,not provided|Phenylketonuria,p.Thr63Pro,63,T,P,-1.0
+108356,NM_000277.3(PAH):c.190C>A (p.His64Asn),PAH,Uncertain significance,not provided|Phenylketonuria,p.His64Asn,64,H,N,1.0
+108358,NM_000277.3(PAH):c.193A>G (p.Ile65Val),PAH,Pathogenic,not provided|Phenylketonuria,p.Ile65Val,65,I,V,3.0
+108359,NM_000277.3(PAH):c.194T>A (p.Ile65Asn),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ile65Asn,65,I,N,-3.0
+108360,NM_000277.3(PAH):c.194T>G (p.Ile65Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ile65Ser,65,I,S,-2.0
+108361,NM_000277.3(PAH):c.199T>C (p.Ser67Pro),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ser67Pro,67,S,P,-1.0
+108362,NM_000277.3(PAH):c.1A>T (p.Met1Leu),PAH,Pathogenic,not provided|Phenylketonuria,p.Met1Leu,1,M,L,2.0
+108363,NM_000277.3(PAH):c.202A>G (p.Arg68Gly),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg68Gly,68,R,G,-2.0
+108364,NM_000277.3(PAH):c.205C>T (p.Pro69Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Pro69Ser,69,P,S,-1.0
+108367,NM_000277.3(PAH):c.208T>C (p.Ser70Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ser70Pro,70,S,P,-1.0
+108369,NM_000277.3(PAH):c.212G>A (p.Arg71His),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Arg71His,71,R,H,0.0
+108370,NM_000277.3(PAH):c.227A>C (p.Glu76Ala),PAH,Pathogenic,not provided|Phenylketonuria,p.Glu76Ala,76,E,A,-1.0
+108372,NM_000277.3(PAH):c.232G>A (p.Glu78Lys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Glu78Lys,78,E,K,1.0
+108373,NM_000277.3(PAH):c.241A>C (p.Thr81Pro),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Thr81Pro,81,T,P,-1.0
+108375,NM_000277.3(PAH):c.250G>T (p.Asp84Tyr),PAH,Pathogenic,not provided|Phenylketonuria|Hyperphenylalaninemia,p.Asp84Tyr,84,D,Y,-3.0
+108377,NM_000277.3(PAH):c.265C>T (p.Pro89Ser),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Pro89Ser,89,P,S,-1.0
+108379,NM_000277.3(PAH):c.275C>T (p.Thr92Ile),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Thr92Ile,92,T,I,-1.0
+108380,NM_000277.3(PAH):c.281T>G (p.Ile94Ser),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Ile94Ser,94,I,S,-2.0
+108381,NM_000277.3(PAH):c.283A>T (p.Ile95Phe),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ile95Phe,95,I,F,0.0
+108383,NM_000277.3(PAH):c.2T>G (p.Met1Arg),PAH,Pathogenic,not provided|Phenylketonuria,p.Met1Arg,1,M,R,-1.0
+108384,NM_000277.3(PAH):c.305T>C (p.Ile102Thr),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Ile102Thr,102,I,T,-1.0
+108386,NM_000277.3(PAH):c.311C>A (p.Ala104Asp),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ala104Asp,104,A,D,-2.0
+108387,NM_000277.3(PAH):c.329C>T (p.Ser110Leu),PAH,Likely pathogenic,not provided|Phenylketonuria|not specified,p.Ser110Leu,110,S,L,-2.0
+108393,NM_000277.3(PAH):c.365C>A (p.Pro122Gln),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Pro122Gln,122,P,Q,-1.0
+108394,NM_000277.3(PAH):c.368G>T (p.Arg123Ile),PAH,Uncertain significance,not provided|Phenylketonuria,p.Arg123Ile,123,R,I,-3.0
+108395,NM_000277.3(PAH):c.371C>T (p.Thr124Ile),PAH,not provided,not provided,p.Thr124Ile,124,T,I,-1.0
+108396,NM_000277.3(PAH):c.385G>T (p.Asp129Tyr),PAH,Pathogenic,not provided|Phenylketonuria,p.Asp129Tyr,129,D,Y,-3.0
+108397,NM_000277.3(PAH):c.386A>G (p.Asp129Gly),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asp129Gly,129,D,G,-1.0
+108398,NM_000277.3(PAH):c.386A>T (p.Asp129Val),PAH,Uncertain significance,not provided|Phenylketonuria,p.Asp129Val,129,D,V,-3.0
+108402,NM_000277.3(PAH):c.428A>G (p.Asp143Gly),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Asp143Gly,143,D,G,-1.0
+108403,NM_000277.3(PAH):c.434A>T (p.Asp145Val),PAH,Likely pathogenic,not provided|Phenylketonuria|See cases|PAH-related disorder,p.Asp145Val,145,D,V,-3.0
+108404,NM_000277.3(PAH):c.436C>T (p.His146Tyr),PAH,Pathogenic,not provided,p.His146Tyr,146,H,Y,2.0
+108405,NM_000277.3(PAH):c.439C>T (p.Pro147Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Pro147Ser,147,P,S,-1.0
+108406,NM_000277.3(PAH):c.440C>T (p.Pro147Leu),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Pro147Leu,147,P,L,-3.0
+108416,NM_000277.3(PAH):c.442G>A (p.Gly148Ser),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Gly148Ser,148,G,S,0.0
+108418,NM_000277.3(PAH):c.451G>C (p.Asp151His),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asp151His,151,D,H,-1.0
+108419,NM_000277.3(PAH):c.452A>G (p.Asp151Gly),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asp151Gly,151,D,G,-1.0
+108420,NM_000277.3(PAH):c.460T>A (p.Tyr154Asn),PAH,Uncertain significance,not provided|Phenylketonuria,p.Tyr154Asn,154,Y,N,-2.0
+108421,NM_000277.3(PAH):c.460T>C (p.Tyr154His),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr154His,154,Y,H,2.0
+108422,NM_000277.3(PAH):c.464G>A (p.Arg155His),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg155His,155,R,H,0.0
+108423,NM_000277.3(PAH):c.464G>C (p.Arg155Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Arg155Pro,155,R,P,-2.0
+108424,NM_000277.3(PAH):c.466G>C (p.Ala156Pro),PAH,Pathogenic,not provided|Phenylketonuria,p.Ala156Pro,156,A,P,-1.0
+108425,NM_000277.3(PAH):c.46T>C (p.Ser16Pro),PAH,Uncertain significance,not provided|Phenylketonuria,p.Ser16Pro,16,S,P,-1.0
+108426,NM_000277.3(PAH):c.470G>A (p.Arg157Lys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Arg157Lys,157,R,K,2.0
+108427,NM_000277.3(PAH):c.470G>T (p.Arg157Ile),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Arg157Ile,157,R,I,-3.0
+108428,NM_000277.3(PAH):c.471A>C (p.Arg157Ser),PAH,not provided,not provided,p.Arg157Ser,157,R,S,-1.0
+108429,NM_000277.3(PAH):c.472C>T (p.Arg158Trp),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Arg158Trp,158,R,W,-3.0
+108430,NM_000277.3(PAH):c.473G>C (p.Arg158Pro),PAH,Uncertain significance,not provided|Phenylketonuria|PAH-related disorder,p.Arg158Pro,158,R,P,-2.0
+108431,NM_000277.3(PAH):c.479A>C (p.Gln160Pro),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gln160Pro,160,Q,P,-1.0
+108433,NM_000277.3(PAH):c.482T>C (p.Phe161Ser),PAH,Pathogenic,not provided|Phenylketonuria,p.Phe161Ser,161,F,S,-2.0
+108434,NM_000277.3(PAH):c.490A>G (p.Ile164Val),PAH,Likely pathogenic,not provided|Phenylketonuria|See cases|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency,p.Ile164Val,164,I,V,3.0
+108435,NM_000277.3(PAH):c.491T>C (p.Ile164Thr),PAH,Pathogenic,not provided|Phenylketonuria,p.Ile164Thr,164,I,T,-1.0
+108436,NM_000277.3(PAH):c.493G>A (p.Ala165Thr),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ala165Thr,165,A,T,0.0
+108437,NM_000277.3(PAH):c.493G>C (p.Ala165Pro),PAH,Uncertain significance,not provided|Phenylketonuria,p.Ala165Pro,165,A,P,-1.0
+108439,NM_000277.3(PAH):c.500A>G (p.Asn167Ser),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,p.Asn167Ser,167,N,S,1.0
+108440,NM_000277.3(PAH):c.502T>C (p.Tyr168His),PAH,not provided,not provided,p.Tyr168His,168,Y,H,2.0
+108442,NM_000277.3(PAH):c.506G>A (p.Arg169His),PAH,Likely pathogenic,"not provided|Phenylketonuria|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency|Inborn genetic diseases|Pulmonary hypertension, primary, 1|PAH-related disorder",p.Arg169His,169,R,H,0.0
+108447,NM_000277.3(PAH):c.509A>G (p.His170Arg),PAH,not provided,not provided,p.His170Arg,170,H,R,0.0
+108451,NM_000277.3(PAH):c.510T>A (p.His170Gln),PAH,Pathogenic,not provided|Phenylketonuria,p.His170Gln,170,H,Q,0.0
+108452,NM_000277.3(PAH):c.511G>A (p.Gly171Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly171Arg,171,G,R,-2.0
+108453,NM_000277.3(PAH):c.512G>C (p.Gly171Ala),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly171Ala,171,G,A,0.0
+108455,NM_000277.3(PAH):c.517C>A (p.Pro173Thr),PAH,not provided,not provided,p.Pro173Thr,173,P,T,-1.0
+108456,NM_000277.3(PAH):c.520A>G (p.Ile174Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ile174Val,174,I,V,3.0
+108457,NM_000277.3(PAH):c.521T>C (p.Ile174Thr),PAH,Pathogenic,not provided|Phenylketonuria,p.Ile174Thr,174,I,T,-1.0
+108458,NM_000277.3(PAH):c.523C>G (p.Pro175Ala),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,p.Pro175Ala,175,P,A,-1.0
+108460,NM_000277.3(PAH):c.527G>A (p.Arg176Gln),PAH,Pathogenic,not provided|Phenylketonuria|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency|Autosomal recessive PAH-related disorders,p.Arg176Gln,176,R,Q,1.0
+108461,NM_000277.3(PAH):c.527G>C (p.Arg176Pro),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg176Pro,176,R,P,-2.0
+108462,NM_000277.3(PAH):c.529G>A (p.Val177Met),PAH,Pathogenic,not provided|Phenylketonuria|Hyperphenylalaninemia|PAH-related disorder,p.Val177Met,177,V,M,1.0
+108463,NM_000277.3(PAH):c.529G>C (p.Val177Leu),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Val177Leu,177,V,L,1.0
+108464,NM_000277.3(PAH):c.533A>T (p.Glu178Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Glu178Val,178,E,V,-2.0
+108465,NM_000277.3(PAH):c.535T>A (p.Tyr179Asn),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr179Asn,179,Y,N,-2.0
+108466,NM_000277.3(PAH):c.535T>C (p.Tyr179His),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr179His,179,Y,H,2.0
+108467,NM_000277.3(PAH):c.545A>G (p.Glu182Gly),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Glu182Gly,182,E,G,-2.0
+108468,NM_000277.3(PAH):c.547G>C (p.Glu183Gln),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Glu183Gln,183,E,Q,2.0
+108471,NM_000277.3(PAH):c.559T>C (p.Trp187Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Trp187Arg,187,W,R,-3.0
+108473,NM_000277.3(PAH):c.561G>C (p.Trp187Cys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Trp187Cys,187,W,C,-2.0
+108474,NM_000277.3(PAH):c.563G>A (p.Gly188Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly188Asp,188,G,D,-1.0
+108476,NM_000277.3(PAH):c.569T>C (p.Val190Ala),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Val190Ala,190,V,A,0.0
+108478,NM_000277.3(PAH):c.581T>C (p.Leu194Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Leu194Pro,194,L,P,-3.0
+108485,NM_000277.3(PAH):c.59A>T (p.Gln20Leu),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gln20Leu,20,Q,L,-2.0
+108488,NM_000277.3(PAH):c.601C>T (p.His201Tyr),PAH,Likely pathogenic,not provided|Phenylketonuria|Hyperphenylalaninemia|PAH-related disorder,p.His201Tyr,201,H,Y,2.0
+108489,NM_000277.3(PAH):c.602A>G (p.His201Arg),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.His201Arg,201,H,R,0.0
+108490,NM_000277.3(PAH):c.608G>A (p.Cys203Tyr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys203Tyr,203,C,Y,-2.0
+108491,NM_000277.3(PAH):c.609C>G (p.Cys203Trp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys203Trp,203,C,W,-2.0
+108493,NM_000277.3(PAH):c.60G>C (p.Gln20His),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gln20His,20,Q,H,0.0
+108495,NM_000277.3(PAH):c.613G>A (p.Glu205Lys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Glu205Lys,205,E,K,1.0
+108496,NM_000277.3(PAH):c.614A>C (p.Glu205Ala),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Glu205Ala,205,E,A,-1.0
+108497,NM_000277.3(PAH):c.616T>G (p.Tyr206Asp),PAH,not provided,not provided,p.Tyr206Asp,206,Y,D,-3.0
+108498,NM_000277.3(PAH):c.617A>G (p.Tyr206Cys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr206Cys,206,Y,C,-2.0
+108500,NM_000277.3(PAH):c.619A>G (p.Asn207Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asn207Asp,207,N,D,1.0
+108501,NM_000277.3(PAH):c.620A>G (p.Asn207Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asn207Ser,207,N,S,1.0
+108502,NM_000277.3(PAH):c.631C>A (p.Pro211Thr),PAH,Pathogenic,not provided|Phenylketonuria|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency|Autosomal recessive PAH-related disorders,p.Pro211Thr,211,P,T,-1.0
+108504,NM_000277.3(PAH):c.635T>C (p.Leu212Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Leu212Pro,212,L,P,-3.0
+108506,NM_000277.3(PAH):c.649T>C (p.Cys217Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys217Arg,217,C,R,-3.0
+108507,NM_000277.3(PAH):c.649T>G (p.Cys217Gly),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys217Gly,217,C,G,-3.0
+108508,NM_000277.3(PAH):c.650G>A (p.Cys217Tyr),PAH,Uncertain significance,not provided|Phenylketonuria,p.Cys217Tyr,217,C,Y,-2.0
+108509,NM_000277.3(PAH):c.653G>T (p.Gly218Val),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder|Inborn genetic diseases,p.Gly218Val,218,G,V,-3.0
+108511,NM_000277.3(PAH):c.665A>G (p.Asp222Gly),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asp222Gly,222,D,G,-1.0
+108512,NM_000277.3(PAH):c.665A>T (p.Asp222Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Asp222Val,222,D,V,-3.0
+108513,NM_000277.3(PAH):c.671T>C (p.Ile224Thr),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Ile224Thr,224,I,T,-1.0
+108514,NM_000277.3(PAH):c.672T>G (p.Ile224Met),PAH,not provided,not provided,p.Ile224Met,224,I,M,1.0
+108515,NM_000277.3(PAH):c.673C>A (p.Pro225Thr),PAH,Pathogenic,not provided|Phenylketonuria|Autosomal recessive PAH-related disorders|PAH-related disorder,p.Pro225Thr,225,P,T,-1.0
+108516,NM_000277.3(PAH):c.673C>G (p.Pro225Ala),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Pro225Ala,225,P,A,-1.0
+108517,NM_000277.3(PAH):c.674C>G (p.Pro225Arg),PAH,not provided,not provided,p.Pro225Arg,225,P,R,-2.0
+108519,NM_000277.3(PAH):c.678G>C (p.Gln226His),PAH,Pathogenic,not provided|Phenylketonuria,p.Gln226His,226,Q,H,0.0
+108520,NM_000277.3(PAH):c.688G>A (p.Val230Ile),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Val230Ile,230,V,I,3.0
+108521,NM_000277.3(PAH):c.689T>G (p.Val230Gly),PAH,Uncertain significance,not provided|Phenylketonuria,p.Val230Gly,230,V,G,-3.0
+108522,NM_000277.3(PAH):c.691T>C (p.Ser231Pro),PAH,Pathogenic,not provided|Phenylketonuria,p.Ser231Pro,231,S,P,-1.0
+108523,NM_000277.3(PAH):c.692C>T (p.Ser231Phe),PAH,Pathogenic,not provided|Phenylketonuria,p.Ser231Phe,231,S,F,-2.0
+108526,NM_000277.3(PAH):c.699C>A (p.Phe233Leu),PAH,Pathogenic,not provided|Phenylketonuria,p.Phe233Leu,233,F,L,0.0
+108527,NM_000277.3(PAH):c.704A>C (p.Gln235Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gln235Pro,235,Q,P,-1.0
+108532,NM_000277.3(PAH):c.712A>C (p.Thr238Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Thr238Pro,238,T,P,-1.0
+108533,NM_000277.3(PAH):c.715G>A (p.Gly239Ser),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Gly239Ser,239,G,S,0.0
+108534,NM_000277.3(PAH):c.716G>A (p.Gly239Asp),PAH,Pathogenic,not provided|Phenylketonuria,p.Gly239Asp,239,G,D,-1.0
+108535,NM_000277.3(PAH):c.716G>C (p.Gly239Ala),PAH,Pathogenic,not provided|Phenylketonuria,p.Gly239Ala,239,G,A,0.0
+108536,NM_000277.3(PAH):c.716G>T (p.Gly239Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly239Val,239,G,V,-3.0
+108537,NM_000277.3(PAH):c.718T>G (p.Phe240Val),PAH,Likely pathogenic,not provided|Phenylketonuria|Inborn genetic diseases|PAH-related disorder,p.Phe240Val,240,F,V,-1.0
+108538,NM_000277.3(PAH):c.719T>C (p.Phe240Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Phe240Ser,240,F,S,-2.0
+108539,NM_000277.3(PAH):c.721C>T (p.Arg241Cys),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Arg241Cys,241,R,C,-3.0
+108540,NM_000277.3(PAH):c.722G>A (p.Arg241His),PAH,Pathogenic,not provided|Phenylketonuria|Inborn genetic diseases|PAH-related disorder,p.Arg241His,241,R,H,0.0
+108541,NM_000277.3(PAH):c.722G>T (p.Arg241Leu),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg241Leu,241,R,L,-2.0
+108543,NM_000277.3(PAH):c.724C>T (p.Leu242Phe),PAH,Pathogenic,not provided|Phenylketonuria,p.Leu242Phe,242,L,F,0.0
+108544,NM_000277.3(PAH):c.728G>T (p.Arg243Leu),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Arg243Leu,243,R,L,-2.0
+108545,NM_000277.3(PAH):c.733G>A (p.Val245Met),PAH,Pathogenic,not provided|Phenylketonuria,p.Val245Met,245,V,M,1.0
+108546,NM_000277.3(PAH):c.733G>C (p.Val245Leu),PAH,Pathogenic,not provided|Phenylketonuria,p.Val245Leu,245,V,L,1.0
+108547,NM_000277.3(PAH):c.734T>A (p.Val245Glu),PAH,Pathogenic,not provided|Phenylketonuria,p.Val245Glu,245,V,E,-2.0
+108548,NM_000277.3(PAH):c.737C>A (p.Ala246Asp),PAH,Uncertain significance,not provided|Phenylketonuria,p.Ala246Asp,246,A,D,-2.0
+108549,NM_000277.3(PAH):c.737C>T (p.Ala246Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ala246Val,246,A,V,0.0
+108551,NM_000277.3(PAH):c.739G>A (p.Gly247Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly247Ser,247,G,S,0.0
+108552,NM_000277.3(PAH):c.739G>C (p.Gly247Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly247Arg,247,G,R,-2.0
+108553,NM_000277.3(PAH):c.740G>A (p.Gly247Asp),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gly247Asp,247,G,D,-1.0
+108554,NM_000277.3(PAH):c.740G>T (p.Gly247Val),PAH,Pathogenic,not provided|Phenylketonuria,p.Gly247Val,247,G,V,-3.0
+108555,NM_000277.3(PAH):c.743T>C (p.Leu248Pro),PAH,Uncertain significance,not provided|Phenylketonuria,p.Leu248Pro,248,L,P,-3.0
+108556,NM_000277.3(PAH):c.743T>G (p.Leu248Arg),PAH,Uncertain significance,not provided|Phenylketonuria,p.Leu248Arg,248,L,R,-2.0
+108557,NM_000277.3(PAH):c.745C>T (p.Leu249Phe),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Leu249Phe,249,L,F,0.0
+108558,NM_000277.3(PAH):c.746T>A (p.Leu249His),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Leu249His,249,L,H,-3.0
+108559,NM_000277.3(PAH):c.754C>G (p.Arg252Gly),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg252Gly,252,R,G,-2.0
+108560,NM_000277.3(PAH):c.755G>A (p.Arg252Gln),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg252Gln,252,R,Q,1.0
+108561,NM_000277.3(PAH):c.760T>A (p.Phe254Ile),PAH,not provided,not provided,p.Phe254Ile,254,F,I,0.0
+108562,NM_000277.3(PAH):c.763T>G (p.Leu255Val),PAH,not provided,not provided,p.Leu255Val,255,L,V,1.0
+108563,NM_000277.3(PAH):c.769G>A (p.Gly257Ser),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly257Ser,257,G,S,0.0
+108564,NM_000277.3(PAH):c.769G>T (p.Gly257Cys),PAH,not provided,not provided,p.Gly257Cys,257,G,C,-3.0
+108565,NM_000277.3(PAH):c.770G>A (p.Gly257Asp),PAH,not provided,not provided,p.Gly257Asp,257,G,D,-1.0
+108566,NM_000277.3(PAH):c.770G>T (p.Gly257Val),PAH,Pathogenic,not provided|Phenylketonuria,p.Gly257Val,257,G,V,-3.0
+108567,NM_000277.3(PAH):c.775G>A (p.Ala259Thr),PAH,Pathogenic,not provided|Phenylketonuria,p.Ala259Thr,259,A,T,0.0
+108568,NM_000277.3(PAH):c.782G>C (p.Arg261Pro),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Arg261Pro,261,R,P,-2.0
+108569,NM_000277.3(PAH):c.789C>G (p.Phe263Leu),PAH,Uncertain significance,not provided|Phenylketonuria,p.Phe263Leu,263,F,L,0.0
+108570,NM_000277.3(PAH):c.791A>T (p.His264Leu),PAH,Uncertain significance,not provided|Phenylketonuria,p.His264Leu,264,H,L,-3.0
+108571,NM_000277.3(PAH):c.793T>G (p.Cys265Gly),PAH,Uncertain significance,not provided|Phenylketonuria,p.Cys265Gly,265,C,G,-3.0
+108572,NM_000277.3(PAH):c.794G>A (p.Cys265Tyr),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys265Tyr,265,C,Y,-2.0
+108573,NM_000277.3(PAH):c.796A>G (p.Thr266Ala),PAH,Uncertain significance,not provided|Phenylketonuria,p.Thr266Ala,266,T,A,0.0
+108574,NM_000277.3(PAH):c.797C>A (p.Thr266Lys),PAH,not provided,not provided,p.Thr266Lys,266,T,K,-1.0
+108575,NM_000277.3(PAH):c.799C>G (p.Gln267Glu),PAH,Pathogenic,not provided|Phenylketonuria,p.Gln267Glu,267,Q,E,2.0
+108576,NM_000277.3(PAH):c.801G>C (p.Gln267His),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gln267His,267,Q,H,0.0
+108577,NM_000277.3(PAH):c.802T>C (p.Tyr268His),PAH,Uncertain significance,not provided|Phenylketonuria,p.Tyr268His,268,Y,H,2.0
+108578,NM_000277.3(PAH):c.805A>C (p.Ile269Leu),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ile269Leu,269,I,L,2.0
+108579,NM_000277.3(PAH):c.806T>A (p.Ile269Asn),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ile269Asn,269,I,N,-3.0
+108581,NM_000277.3(PAH):c.808A>G (p.Arg270Gly),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg270Gly,270,R,G,-2.0
+108582,NM_000277.3(PAH):c.809G>A (p.Arg270Lys),PAH,Pathogenic,not provided|Phenylketonuria|Inborn genetic diseases,p.Arg270Lys,270,R,K,2.0
+108583,NM_000277.3(PAH):c.810A>T (p.Arg270Ser),PAH,Pathogenic,not provided|Phenylketonuria,p.Arg270Ser,270,R,S,-1.0
+108585,NM_000277.3(PAH):c.811C>T (p.His271Tyr),PAH,Uncertain significance,not provided|Phenylketonuria|See cases,p.His271Tyr,271,H,Y,2.0
+108586,NM_000277.3(PAH):c.812A>G (p.His271Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.His271Arg,271,H,R,0.0
+108587,NM_000277.3(PAH):c.820A>G (p.Lys274Glu),PAH,Likely benign,not provided|Phenylketonuria,p.Lys274Glu,274,K,E,1.0
+108589,NM_000277.3(PAH):c.823C>T (p.Pro275Ser),PAH,Pathogenic,not provided|Phenylketonuria,p.Pro275Ser,275,P,S,-1.0
+108590,NM_000277.3(PAH):c.824C>G (p.Pro275Arg),PAH,Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Pro275Arg,275,P,R,-2.0
+108591,NM_000277.3(PAH):c.824C>T (p.Pro275Leu),PAH,Pathogenic,not provided|Phenylketonuria,p.Pro275Leu,275,P,L,-3.0
+108592,NM_000277.3(PAH):c.826A>G (p.Met276Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Met276Val,276,M,V,1.0
+108593,NM_000277.3(PAH):c.827T>A (p.Met276Lys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Met276Lys,276,M,K,-1.0
+108594,NM_000277.3(PAH):c.827T>G (p.Met276Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Met276Arg,276,M,R,-1.0
+108595,NM_000277.3(PAH):c.828G>T (p.Met276Ile),PAH,Uncertain significance,not provided|Phenylketonuria,p.Met276Ile,276,M,I,1.0
+108596,NM_000277.3(PAH):c.830A>G (p.Tyr277Cys),PAH,Pathogenic,not provided|Phenylketonuria,p.Tyr277Cys,277,Y,C,-2.0
+108597,NM_000277.3(PAH):c.832A>G (p.Thr278Ala),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Thr278Ala,278,T,A,0.0
+108598,NM_000277.3(PAH):c.833C>A (p.Thr278Asn),PAH,Pathogenic,not provided|Phenylketonuria,p.Thr278Asn,278,T,N,0.0
+108599,NM_000277.3(PAH):c.833C>T (p.Thr278Ile),PAH,Pathogenic,not provided|Phenylketonuria,p.Thr278Ile,278,T,I,-1.0
+108600,NM_000277.3(PAH):c.838G>C (p.Glu280Gln),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria,p.Glu280Gln,280,E,Q,2.0
+108602,NM_000277.3(PAH):c.839A>G (p.Glu280Gly),PAH,Pathogenic,not provided|Phenylketonuria,p.Glu280Gly,280,E,G,-2.0
+108610,NM_000277.3(PAH):c.844G>A (p.Asp282Asn),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Asp282Asn,282,D,N,1.0
+108611,NM_000277.3(PAH):c.845A>G (p.Asp282Gly),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria,p.Asp282Gly,282,D,G,-1.0
+108612,NM_000277.3(PAH):c.847A>T (p.Ile283Phe),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ile283Phe,283,I,F,0.0
+108613,NM_000277.3(PAH):c.848T>A (p.Ile283Asn),PAH,Pathogenic,not provided|Phenylketonuria,p.Ile283Asn,283,I,N,-3.0
+108614,NM_000277.3(PAH):c.850T>C (p.Cys284Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Cys284Arg,284,C,R,-3.0
+108615,NM_000277.3(PAH):c.853C>T (p.His285Tyr),PAH,Uncertain significance,not provided|Phenylketonuria,p.His285Tyr,285,H,Y,2.0
+108616,NM_000277.3(PAH):c.856G>A (p.Glu286Lys),PAH,Pathogenic,not provided|Phenylketonuria,p.Glu286Lys,286,E,K,1.0
+108617,NM_000277.3(PAH):c.864G>C (p.Leu288Phe),PAH,Uncertain significance,not provided|Phenylketonuria,p.Leu288Phe,288,L,F,0.0
+108618,NM_000277.3(PAH):c.865G>C (p.Gly289Arg),PAH,Pathogenic,not provided|Phenylketonuria,p.Gly289Arg,289,G,R,-2.0
+108619,NM_000277.3(PAH):c.869A>G (p.His290Arg),PAH,Uncertain significance,not provided|Phenylketonuria,p.His290Arg,290,H,R,0.0
+108621,NM_000277.3(PAH):c.889C>T (p.Arg297Cys),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Arg297Cys,297,R,C,-3.0
+108623,NM_000277.3(PAH):c.899C>T (p.Ala300Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ala300Val,300,A,V,0.0
+108625,NM_000277.3(PAH):c.907T>C (p.Ser303Pro),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ser303Pro,303,S,P,-1.0
+108626,NM_000277.3(PAH):c.907T>G (p.Ser303Ala),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Ser303Ala,303,S,A,1.0
+108627,NM_000277.3(PAH):c.911A>G (p.Gln304Arg),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gln304Arg,304,Q,R,1.0
+108631,NM_000277.3(PAH):c.922C>G (p.Leu308Val),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Leu308Val,308,L,V,1.0
+108632,NM_000277.3(PAH):c.922C>T (p.Leu308Phe),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Leu308Phe,308,L,F,0.0
+108633,NM_000277.3(PAH):c.926C>A (p.Ala309Asp),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Ala309Asp,309,A,D,-2.0
+108634,NM_000277.3(PAH):c.929C>A (p.Ser310Tyr),PAH,Pathogenic,not provided|Phenylketonuria,p.Ser310Tyr,310,S,Y,-2.0
+108635,NM_000277.3(PAH):c.929C>T (p.Ser310Phe),PAH,Pathogenic,not provided|Phenylketonuria,p.Ser310Phe,310,S,F,-2.0
+108637,NM_000277.3(PAH):c.935G>A (p.Gly312Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Gly312Asp,312,G,D,-1.0
+108638,NM_000277.3(PAH):c.937G>A (p.Ala313Thr),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria,p.Ala313Thr,313,A,T,0.0
+108639,NM_000277.3(PAH):c.938C>T (p.Ala313Val),PAH,Pathogenic,not provided|See cases|Phenylketonuria,p.Ala313Val,313,A,V,0.0
+108640,NM_000277.3(PAH):c.940C>A (p.Pro314Thr),PAH,Pathogenic,not provided|Phenylketonuria|PAH-related disorder,p.Pro314Thr,314,P,T,-1.0
+108641,NM_000277.3(PAH):c.940C>T (p.Pro314Ser),PAH,Pathogenic,not provided|Phenylketonuria,p.Pro314Ser,314,P,S,-1.0
+108643,NM_000277.3(PAH):c.941C>A (p.Pro314His),PAH,Pathogenic,not provided|Phenylketonuria,p.Pro314His,314,P,H,-2.0
+108644,NM_000277.3(PAH):c.943G>T (p.Asp315Tyr),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria|PAH-related disorder,p.Asp315Tyr,315,D,Y,-3.0
+108645,NM_000277.3(PAH):c.953T>C (p.Ile318Thr),PAH,not provided,not provided,p.Ile318Thr,318,I,T,-1.0
+108646,NM_000277.3(PAH):c.960G>C (p.Lys320Asn),PAH,Pathogenic,not provided|Phenylketonuria,p.Lys320Asn,320,K,N,0.0
+108648,NM_000277.3(PAH):c.964G>A (p.Ala322Thr),PAH,Pathogenic,not provided|Phenylketonuria|Inborn genetic diseases|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency|PAH-related disorder,p.Ala322Thr,322,A,T,0.0
+108658,NM_000277.3(PAH):c.981T>G (p.Phe327Leu),PAH,Uncertain significance,not provided|Phenylketonuria,p.Phe327Leu,327,F,L,0.0
+108659,NM_000277.3(PAH):c.982A>G (p.Thr328Ala),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Thr328Ala,328,T,A,0.0
+108660,NM_000277.3(PAH):c.990G>C (p.Glu330Asp),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Glu330Asp,330,E,D,2.0
+108661,NM_000277.3(PAH):c.991T>C (p.Phe331Leu),PAH,not provided,not provided,p.Phe331Leu,331,F,L,0.0
+108662,NM_000277.3(PAH):c.992T>G (p.Phe331Cys),PAH,Pathogenic/Likely pathogenic,not provided|Phenylketonuria,p.Phe331Cys,331,F,C,-2.0
+108663,NM_000277.3(PAH):c.995G>A (p.Gly332Glu),PAH,not provided,not provided,p.Gly332Glu,332,G,E,-2.0
+125851,NM_000277.3(PAH):c.1004A>C (p.Lys335Thr),PAH,Uncertain significance,Phenylketonuria,p.Lys335Thr,335,K,T,-1.0
+125854,NM_000277.3(PAH):c.1163T>C (p.Val388Ala),PAH,Likely pathogenic,Phenylketonuria,p.Val388Ala,388,V,A,0.0
+125855,NM_000277.3(PAH):c.1171A>G (p.Ser391Gly),PAH,Uncertain significance,Phenylketonuria,p.Ser391Gly,391,S,G,0.0
+125856,NM_000277.3(PAH):c.1180G>T (p.Asp394Tyr),PAH,Likely pathogenic,Phenylketonuria,p.Asp394Tyr,394,D,Y,-3.0
+125857,NM_000277.3(PAH):c.1196T>C (p.Val399Ala),PAH,Likely pathogenic,Phenylketonuria|See cases,p.Val399Ala,399,V,A,0.0
+125859,NM_000277.3(PAH):c.1240T>C (p.Tyr414His),PAH,Uncertain significance,Phenylketonuria,p.Tyr414His,414,Y,H,2.0
+125860,NM_000277.3(PAH):c.164T>C (p.Phe55Ser),PAH,Likely pathogenic,Phenylketonuria,p.Phe55Ser,55,F,S,-2.0
+125863,NM_000277.3(PAH):c.183C>A (p.Asn61Lys),PAH,Likely pathogenic,Phenylketonuria,p.Asn61Lys,61,N,K,0.0
+125866,NM_000277.3(PAH):c.284_285delinsCA (p.Ile95Thr),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,p.Ile95Thr,95,I,T,-1.0
+125867,NM_000277.3(PAH):c.350C>T (p.Thr117Ile),PAH,Uncertain significance,Phenylketonuria,p.Thr117Ile,117,T,I,-1.0
+125872,NM_000277.3(PAH):c.547_548delinsTT (p.Glu183Leu),PAH,Likely pathogenic,Phenylketonuria,p.Glu183Leu,183,E,L,-3.0
+125873,NM_000277.3(PAH):c.568G>A (p.Val190Met),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,p.Val190Met,190,V,M,1.0
+125874,NM_000277.3(PAH):c.591G>C (p.Leu197Phe),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Leu197Phe,197,L,F,0.0
+125877,NM_000277.3(PAH):c.632C>T (p.Pro211Leu),PAH,Pathogenic/Likely pathogenic,Phenylketonuria|PAH-related disorder,p.Pro211Leu,211,P,L,-3.0
+125878,NM_000277.3(PAH):c.682G>A (p.Glu228Lys),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,p.Glu228Lys,228,E,K,1.0
+125879,NM_000277.3(PAH):c.785T>G (p.Val262Gly),PAH,Likely pathogenic,Phenylketonuria,p.Val262Gly,262,V,G,-3.0
+125880,NM_000277.3(PAH):c.796A>C (p.Thr266Pro),PAH,Likely pathogenic,Phenylketonuria,p.Thr266Pro,266,T,P,-1.0
+125881,NM_000277.3(PAH):c.812A>T (p.His271Leu),PAH,Uncertain significance,Phenylketonuria,p.His271Leu,271,H,L,-3.0
+125883,NM_000277.3(PAH):c.841C>G (p.Pro281Ala),PAH,Likely pathogenic,Phenylketonuria,p.Pro281Ala,281,P,A,-1.0
+125884,NM_000277.3(PAH):c.869A>T (p.His290Leu),PAH,Uncertain significance,Phenylketonuria,p.His290Leu,290,H,L,-3.0
+125885,NM_000277.3(PAH):c.887A>G (p.Asp296Gly),PAH,Uncertain significance,Phenylketonuria,p.Asp296Gly,296,D,G,-1.0
+130974,NM_000277.3(PAH):c.505C>T (p.Arg169Cys),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Arg169Cys,169,R,C,-3.0
+137051,NM_000277.3(PAH):c.781C>G (p.Arg261Gly),PAH,Uncertain significance,Phenylketonuria,p.Arg261Gly,261,R,G,-2.0
+190968,NM_000277.3(PAH):c.1156T>C (p.Tyr386His),PAH,Uncertain significance,not provided|not specified|Phenylketonuria,p.Tyr386His,386,Y,H,2.0
+191151,NM_000277.3(PAH):c.1286A>C (p.Gln429Pro),PAH,Uncertain significance,not provided,p.Gln429Pro,429,Q,P,-1.0
+200223,NM_000277.3(PAH):c.734_735inv (p.Val245Ala),PAH,Pathogenic,not provided,p.Val245Ala,245,V,A,0.0
+200224,NM_000277.3(PAH):c.615G>C (p.Glu205Asp),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.Glu205Asp,205,E,D,2.0
+200225,NM_000277.3(PAH):c.2T>C (p.Met1Thr),PAH,Likely pathogenic,not provided|Phenylketonuria|Inborn genetic diseases,p.Met1Thr,1,M,T,-1.0
+204453,NM_000277.3(PAH):c.1025C>A (p.Ala342Glu),PAH,Likely pathogenic,Phenylketonuria,p.Ala342Glu,342,A,E,-1.0
+204454,NM_000277.3(PAH):c.895T>C (p.Phe299Leu),PAH,Uncertain significance,Phenylketonuria,p.Phe299Leu,299,F,L,0.0
+204455,NM_000277.3(PAH):c.836C>T (p.Pro279Leu),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.Pro279Leu,279,P,L,-3.0
+204456,NM_000277.3(PAH):c.242C>A (p.Thr81Asn),PAH,Likely pathogenic,Phenylketonuria,p.Thr81Asn,81,T,N,0.0
+227027,NM_000277.3(PAH):c.1172G>C (p.Ser391Thr),PAH,Likely pathogenic,Phenylketonuria,p.Ser391Thr,391,S,T,1.0
+227028,NM_000277.3(PAH):c.800A>T (p.Gln267Leu),PAH,Uncertain significance,Phenylketonuria,p.Gln267Leu,267,Q,L,-2.0
+227029,NM_000277.3(PAH):c.320A>G (p.His107Arg),PAH,Pathogenic,Phenylketonuria,p.His107Arg,107,H,R,0.0
+227030,NM_000277.3(PAH):c.110T>C (p.Leu37Pro),PAH,Likely pathogenic,Phenylketonuria|not specified,p.Leu37Pro,37,L,P,-3.0
+265221,NM_000277.3(PAH):c.1003A>G (p.Lys335Glu),PAH,Uncertain significance,not provided|Phenylketonuria,p.Lys335Glu,335,K,E,1.0
+265254,NM_000277.3(PAH):c.356C>T (p.Pro119Leu),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria,p.Pro119Leu,119,P,L,-3.0
+265261,NM_000277.3(PAH):c.590T>G (p.Leu197Trp),PAH,Uncertain significance,not provided,p.Leu197Trp,197,L,W,-2.0
+265310,NM_000277.3(PAH):c.983C>T (p.Thr328Ile),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,p.Thr328Ile,328,T,I,-1.0
+269601,NM_000277.3(PAH):c.1210G>C (p.Ala404Pro),PAH,Uncertain significance,not provided,p.Ala404Pro,404,A,P,-1.0
+315838,NM_000277.3(PAH):c.299A>G (p.His100Arg),PAH,Uncertain significance,Phenylketonuria|not specified|Inborn genetic diseases|not provided,p.His100Arg,100,H,R,0.0
+358086,NM_000277.3(PAH):c.992T>C (p.Phe331Ser),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.Phe331Ser,331,F,S,-2.0
+363815,NM_000277.3(PAH):c.289A>C (p.Ile97Leu),PAH,Uncertain significance,not provided|Phenylketonuria|not specified,p.Ile97Leu,97,I,L,2.0
+371798,NM_000277.3(PAH):c.901C>A (p.Gln301Lys),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria,p.Gln301Lys,301,Q,K,1.0
+408504,NM_000277.3(PAH):c.757G>A (p.Asp253Asn),PAH,Uncertain significance,not provided|Phenylketonuria,p.Asp253Asn,253,D,N,1.0
+421894,NM_000277.3(PAH):c.637C>T (p.Leu213Phe),PAH,Uncertain significance,not provided|Phenylketonuria,p.Leu213Phe,213,L,F,0.0
+440021,NM_000277.3(PAH):c.934G>T (p.Gly312Cys),PAH,Likely pathogenic,Phenylketonuria,p.Gly312Cys,312,G,C,-3.0
+440042,NM_000277.3(PAH):c.506G>C (p.Arg169Pro),PAH,Uncertain significance,Phenylketonuria,p.Arg169Pro,169,R,P,-2.0
+444904,NM_000277.3(PAH):c.566C>G (p.Thr189Arg),PAH,Uncertain significance,not specified,p.Thr189Arg,189,T,R,-1.0
+461793,NM_000277.3(PAH):c.1037G>A (p.Gly346Glu),PAH,Likely pathogenic,Phenylketonuria,p.Gly346Glu,346,G,E,-2.0
+461795,NM_000277.3(PAH):c.71A>G (p.Tyr24Cys),PAH,Uncertain significance,Phenylketonuria,p.Tyr24Cys,24,Y,C,-2.0
+462148,NM_000277.3(PAH):c.865G>A (p.Gly289Arg),PAH,Pathogenic,Phenylketonuria,p.Gly289Arg,289,G,R,-2.0
+462155,NM_000277.3(PAH):c.835C>G (p.Pro279Ala),PAH,Pathogenic,Phenylketonuria,p.Pro279Ala,279,P,A,-1.0
+491086,NM_000277.3(PAH):c.607T>A (p.Cys203Ser),PAH,Uncertain significance,not provided,p.Cys203Ser,203,C,S,-1.0
+546568,NM_000277.3(PAH):c.1330C>T (p.Leu444Phe),PAH,Likely pathogenic,Phenylketonuria|not specified,p.Leu444Phe,444,L,F,0.0
+546570,NM_000277.3(PAH):c.1285C>A (p.Gln429Lys),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Gln429Lys,429,Q,K,1.0
+546573,NM_000277.3(PAH):c.1247C>A (p.Pro416Gln),PAH,Likely pathogenic,Phenylketonuria,p.Pro416Gln,416,P,Q,-1.0
+546577,NM_000277.3(PAH):c.1218A>G (p.Ile406Met),PAH,Likely pathogenic,Phenylketonuria|not provided|PAH-related disorder,p.Ile406Met,406,I,M,1.0
+546590,NM_000277.3(PAH):c.1150C>T (p.Pro384Ser),PAH,Uncertain significance,Phenylketonuria|not specified,p.Pro384Ser,384,P,S,-1.0
+546596,NM_000277.3(PAH):c.1144T>C (p.Phe382Leu),PAH,Pathogenic,Phenylketonuria,p.Phe382Leu,382,F,L,0.0
+546598,NM_000277.3(PAH):c.1074A>T (p.Leu358Phe),PAH,Likely pathogenic,Phenylketonuria|not provided|Hepatocellular carcinoma,p.Leu358Phe,358,L,F,0.0
+546604,NM_000277.3(PAH):c.1069T>C (p.Cys357Arg),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.Cys357Arg,357,C,R,-3.0
+546605,NM_000277.3(PAH):c.523C>T (p.Pro175Ser),PAH,Likely pathogenic,Phenylketonuria,p.Pro175Ser,175,P,S,-1.0
+546629,NM_000277.3(PAH):c.301G>A (p.Asp101Asn),PAH,Likely pathogenic,Phenylketonuria,p.Asp101Asn,101,D,N,1.0
+546819,NM_000277.3(PAH):c.587C>A (p.Ser196Tyr),PAH,Uncertain significance,Phenylketonuria,p.Ser196Tyr,196,S,Y,-2.0
+546821,NM_000277.3(PAH):c.443G>T (p.Gly148Val),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Gly148Val,148,G,V,-3.0
+546823,NM_000277.3(PAH):c.307G>T (p.Gly103Cys),PAH,Uncertain significance,Phenylketonuria|not specified|PAH-related disorder,p.Gly103Cys,103,G,C,-3.0
+546837,NM_000277.3(PAH):c.65C>A (p.Thr22Lys),PAH,Uncertain significance,Phenylketonuria|not specified,p.Thr22Lys,22,T,K,-1.0
+546907,NM_000277.3(PAH):c.800A>G (p.Gln267Arg),PAH,Pathogenic,Phenylketonuria,p.Gln267Arg,267,Q,R,1.0
+546913,NM_000277.3(PAH):c.689T>C (p.Val230Ala),PAH,Likely pathogenic,Phenylketonuria,p.Val230Ala,230,V,A,0.0
+546923,NM_000277.3(PAH):c.463C>T (p.Arg155Cys),PAH,Likely pathogenic,Phenylketonuria|PAH-related disorder,p.Arg155Cys,155,R,C,-3.0
+546931,NM_000277.3(PAH):c.307G>A (p.Gly103Ser),PAH,Likely pathogenic,Phenylketonuria,p.Gly103Ser,103,G,S,0.0
+547131,NM_000277.3(PAH):c.1256A>G (p.Gln419Arg),PAH,Pathogenic,Phenylketonuria,p.Gln419Arg,419,Q,R,1.0
+547142,NM_000277.3(PAH):c.1089G>C (p.Lys363Asn),PAH,Uncertain significance,Phenylketonuria|not specified|not provided,p.Lys363Asn,363,K,N,0.0
+547146,NM_000277.3(PAH):c.870T>G (p.His290Gln),PAH,Likely pathogenic,Phenylketonuria,p.His290Gln,290,H,Q,0.0
+547151,NM_000277.3(PAH):c.828G>A (p.Met276Ile),PAH,Likely pathogenic,Phenylketonuria,p.Met276Ile,276,M,I,1.0
+547154,NM_000277.3(PAH):c.668A>T (p.Asn223Ile),PAH,Likely pathogenic,Phenylketonuria|PAH-related disorder|not specified,p.Asn223Ile,223,N,I,-3.0
+547160,NM_000277.3(PAH):c.505C>G (p.Arg169Gly),PAH,Pathogenic,Phenylketonuria,p.Arg169Gly,169,R,G,-2.0
+547165,NM_000277.3(PAH):c.379G>A (p.Glu127Lys),PAH,Uncertain significance,Phenylketonuria,p.Glu127Lys,127,E,K,1.0
+566303,NM_000277.3(PAH):c.880T>A (p.Phe294Ile),PAH,Uncertain significance,Phenylketonuria|Inborn genetic diseases,p.Phe294Ile,294,F,I,0.0
+576255,NM_000277.3(PAH):c.782G>T (p.Arg261Leu),PAH,Likely pathogenic,Phenylketonuria,p.Arg261Leu,261,R,L,-2.0
+576257,NM_000277.3(PAH):c.3G>C (p.Met1Ile),PAH,Likely pathogenic,Phenylketonuria,p.Met1Ile,1,M,I,1.0
+581708,NM_000277.3(PAH):c.470_471delinsAC (p.Arg157Asn),PAH,Uncertain significance,Phenylketonuria|PAH-related disorder,p.Arg157Asn,157,R,N,0.0
+610543,NM_000277.3(PAH):c.1216A>G (p.Ile406Val),PAH,Likely pathogenic,Phenylketonuria,p.Ile406Val,406,I,V,3.0
+610544,NM_000277.3(PAH):c.1100T>G (p.Leu367Arg),PAH,Uncertain significance,Phenylketonuria,p.Leu367Arg,367,L,R,-2.0
+610545,NM_000277.3(PAH):c.1099C>G (p.Leu367Val),PAH,Uncertain significance,Phenylketonuria,p.Leu367Val,367,L,V,1.0
+610546,NM_000277.3(PAH):c.934G>C (p.Gly312Arg),PAH,Uncertain significance,Phenylketonuria|not specified,p.Gly312Arg,312,G,R,-2.0
+610547,NM_000277.3(PAH):c.859C>G (p.Leu287Val),PAH,Likely pathogenic,Phenylketonuria,p.Leu287Val,287,L,V,1.0
+610548,NM_000277.3(PAH):c.817T>C (p.Ser273Pro),PAH,Uncertain significance,Phenylketonuria,p.Ser273Pro,273,S,P,-1.0
+610549,NM_000277.3(PAH):c.813T>G (p.His271Gln),PAH,Likely pathogenic,Phenylketonuria,p.His271Gln,271,H,Q,0.0
+610550,NM_000277.3(PAH):c.803A>G (p.Tyr268Cys),PAH,Likely pathogenic,Phenylketonuria,p.Tyr268Cys,268,Y,C,-2.0
+610551,NM_000277.3(PAH):c.788T>C (p.Phe263Ser),PAH,Pathogenic,Phenylketonuria,p.Phe263Ser,263,F,S,-2.0
+610552,NM_000277.3(PAH):c.773T>C (p.Leu258Pro),PAH,Likely pathogenic,Phenylketonuria,p.Leu258Pro,258,L,P,-3.0
+610553,NM_000277.3(PAH):c.712A>G (p.Thr238Ala),PAH,Likely pathogenic,Phenylketonuria,p.Thr238Ala,238,T,A,0.0
+610554,NM_000277.3(PAH):c.697T>A (p.Phe233Ile),PAH,Pathogenic,Phenylketonuria,p.Phe233Ile,233,F,I,0.0
+610555,NM_000277.3(PAH):c.694C>G (p.Gln232Glu),PAH,Likely pathogenic,Phenylketonuria,p.Gln232Glu,232,Q,E,2.0
+610556,NM_000277.3(PAH):c.470G>C (p.Arg157Thr),PAH,Uncertain significance,Phenylketonuria,p.Arg157Thr,157,R,T,-1.0
+610557,NM_000277.3(PAH):c.362T>C (p.Phe121Ser),PAH,Uncertain significance,Phenylketonuria,p.Phe121Ser,121,F,S,-2.0
+610558,NM_000277.3(PAH):c.224A>T (p.Asp75Val),PAH,Likely pathogenic,Phenylketonuria,p.Asp75Val,75,D,V,-3.0
+610559,NM_000277.3(PAH):c.224A>G (p.Asp75Gly),PAH,Likely pathogenic,Phenylketonuria,p.Asp75Gly,75,D,G,-1.0
+610560,NM_000277.3(PAH):c.184C>G (p.Leu62Val),PAH,Uncertain significance,Phenylketonuria,p.Leu62Val,62,L,V,1.0
+610561,NM_000277.3(PAH):c.176A>T (p.Asp59Val),PAH,Uncertain significance,Phenylketonuria,p.Asp59Val,59,D,V,-3.0
+610562,NM_000277.3(PAH):c.136G>C (p.Gly46Arg),PAH,Likely pathogenic,Phenylketonuria,p.Gly46Arg,46,G,R,-2.0
+611103,NM_000277.3(PAH):c.461A>T (p.Tyr154Phe),PAH,Likely pathogenic,not provided|Phenylketonuria,p.Tyr154Phe,154,Y,F,3.0
+613618,NM_000277.3(PAH):c.1304A>T (p.Asp435Val),PAH,Likely pathogenic,Phenylketonuria,p.Asp435Val,435,D,V,-3.0
+613619,NM_000277.3(PAH):c.1109A>G (p.Glu370Gly),PAH,Likely pathogenic,Phenylketonuria,p.Glu370Gly,370,E,G,-2.0
+613620,NM_000277.3(PAH):c.1102G>A (p.Glu368Lys),PAH,Likely pathogenic,Phenylketonuria|not specified,p.Glu368Lys,368,E,K,1.0
+614606,NM_000277.3(PAH):c.875C>T (p.Pro292Leu),PAH,Likely pathogenic,Phenylketonuria,p.Pro292Leu,292,P,L,-3.0
+640584,NM_000277.3(PAH):c.1262T>G (p.Ile421Ser),PAH,Likely pathogenic,Phenylketonuria|not specified,p.Ile421Ser,421,I,S,-2.0
+640585,NM_000277.3(PAH):c.1123C>G (p.Gln375Glu),PAH,Likely pathogenic,Phenylketonuria,p.Gln375Glu,375,Q,E,2.0
+640587,NM_000277.3(PAH):c.516G>T (p.Gln172His),PAH,Likely pathogenic,Phenylketonuria|not provided|Inborn genetic diseases|PAH-related disorder,p.Gln172His,172,Q,H,0.0
+640588,NM_000277.3(PAH):c.223G>A (p.Asp75Asn),PAH,Likely pathogenic,Phenylketonuria,p.Asp75Asn,75,D,N,1.0
+768865,NM_000277.3(PAH):c.1010G>A (p.Gly337Glu),PAH,Conflicting classifications of pathogenicity,Phenylketonuria|Inborn genetic diseases,p.Gly337Glu,337,G,E,-2.0
+791188,NM_000277.3(PAH):c.1085C>G (p.Pro362Arg),PAH,Likely pathogenic,Phenylketonuria,p.Pro362Arg,362,P,R,-2.0
+794119,NM_000277.3(PAH):c.903G>T (p.Gln301His),PAH,Likely pathogenic,Phenylketonuria,p.Gln301His,301,Q,H,0.0
+794120,NM_000277.3(PAH):c.902A>C (p.Gln301Pro),PAH,Pathogenic,Phenylketonuria,p.Gln301Pro,301,Q,P,-1.0
+794122,NM_000277.3(PAH):c.890G>T (p.Arg297Leu),PAH,Likely pathogenic,Phenylketonuria,p.Arg297Leu,297,R,L,-2.0
+794123,NM_000277.3(PAH):c.886G>C (p.Asp296His),PAH,Uncertain significance,Phenylketonuria,p.Asp296His,296,D,H,-1.0
+794124,NM_000277.3(PAH):c.868C>T (p.His290Tyr),PAH,Likely pathogenic,Phenylketonuria,p.His290Tyr,290,H,Y,2.0
+794128,NM_000277.3(PAH):c.494C>A (p.Ala165Asp),PAH,Likely pathogenic,Phenylketonuria,p.Ala165Asp,165,A,D,-2.0
+794129,NM_000277.3(PAH):c.292T>G (p.Leu98Val),PAH,Likely pathogenic,Phenylketonuria,p.Leu98Val,98,L,V,1.0
+794139,NM_000277.3(PAH):c.134T>C (p.Val45Ala),PAH,Uncertain significance,Phenylketonuria,p.Val45Ala,45,V,A,0.0
+794142,NM_000277.3(PAH):c.59A>C (p.Gln20Pro),PAH,Uncertain significance,Phenylketonuria,p.Gln20Pro,20,Q,P,-1.0
+794145,NM_000277.3(PAH):c.47C>A (p.Ser16Tyr),PAH,Uncertain significance,Phenylketonuria,p.Ser16Tyr,16,S,Y,-2.0
+796676,NM_000277.3(PAH):c.956A>G (p.Glu319Gly),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria,p.Glu319Gly,319,E,G,-2.0
+839250,NM_000277.3(PAH):c.1339G>A (p.Ala447Thr),PAH,Pathogenic,Phenylketonuria,p.Ala447Thr,447,A,T,0.0
+839251,NM_000277.3(PAH):c.1174T>A (p.Phe392Ile),PAH,Pathogenic,Phenylketonuria|PAH-related disorder|not provided,p.Phe392Ile,392,F,I,0.0
+839252,NM_000277.3(PAH):c.516G>C (p.Gln172His),PAH,Likely pathogenic,Phenylketonuria|RASopathy,p.Gln172His,172,Q,H,0.0
+859925,NM_000277.3(PAH):c.146C>A (p.Ala49Asp),PAH,Uncertain significance,not provided,p.Ala49Asp,49,A,D,-2.0
+860994,NM_000277.3(PAH):c.1146C>G (p.Phe382Leu),PAH,Likely pathogenic,Phenylketonuria,p.Phe382Leu,382,F,L,0.0
+860995,NM_000277.3(PAH):c.1066T>G (p.Tyr356Asp),PAH,Uncertain significance,Phenylketonuria,p.Tyr356Asp,356,Y,D,-3.0
+861000,NM_000277.3(PAH):c.443G>A (p.Gly148Asp),PAH,Likely pathogenic,Phenylketonuria,p.Gly148Asp,148,G,D,-1.0
+861001,NM_000277.3(PAH):c.442G>C (p.Gly148Arg),PAH,Likely pathogenic,Phenylketonuria,p.Gly148Arg,148,G,R,-2.0
+861002,NM_000277.3(PAH):c.380A>G (p.Glu127Gly),PAH,Uncertain significance,Phenylketonuria,p.Glu127Gly,127,E,G,-2.0
+861003,NM_000277.3(PAH):c.361T>G (p.Phe121Val),PAH,Likely pathogenic,Phenylketonuria,p.Phe121Val,121,F,V,-1.0
+861005,NM_000277.3(PAH):c.233A>T (p.Glu78Val),PAH,Uncertain significance,Phenylketonuria,p.Glu78Val,78,E,V,-2.0
+861006,NM_000277.3(PAH):c.232G>C (p.Glu78Gln),PAH,Uncertain significance,Phenylketonuria,p.Glu78Gln,78,E,Q,2.0
+861007,NM_000277.3(PAH):c.185T>C (p.Leu62Pro),PAH,Likely pathogenic,Phenylketonuria|not specified,p.Leu62Pro,62,L,P,-3.0
+869145,NM_000277.3(PAH):c.280A>G (p.Ile94Val),PAH,Uncertain significance,Phenylketonuria|not specified|PAH-related disorder,p.Ile94Val,94,I,V,3.0
+869146,NM_000277.3(PAH):c.44T>A (p.Leu15His),PAH,Uncertain significance,Phenylketonuria,p.Leu15His,15,L,H,-3.0
+869147,NM_000277.3(PAH):c.23A>C (p.Asn8Thr),PAH,Uncertain significance,Phenylketonuria,p.Asn8Thr,8,N,T,0.0
+915039,NM_000277.3(PAH):c.302A>G (p.Asp101Gly),PAH,Uncertain significance,not specified,p.Asp101Gly,101,D,G,-1.0
+917099,NM_000277.3(PAH):c.532G>A (p.Glu178Lys),PAH,Pathogenic,Phenylketonuria|PAH-related disorder,p.Glu178Lys,178,E,K,1.0
+920557,NM_000277.3(PAH):c.1312A>G (p.Asn438Asp),PAH,Uncertain significance,Phenylketonuria,p.Asn438Asp,438,N,D,1.0
+920559,NM_000277.3(PAH):c.1259G>T (p.Arg420Met),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Arg420Met,420,R,M,-1.0
+920560,NM_000277.3(PAH):c.1235T>G (p.Val412Gly),PAH,Uncertain significance,Phenylketonuria,p.Val412Gly,412,V,G,-3.0
+920561,NM_000277.3(PAH):c.1228T>A (p.Phe410Ile),PAH,Likely pathogenic,Phenylketonuria,p.Phe410Ile,410,F,I,0.0
+920563,NM_000277.3(PAH):c.1129T>G (p.Tyr377Asp),PAH,Likely pathogenic,Phenylketonuria,p.Tyr377Asp,377,Y,D,-3.0
+920564,NM_000277.3(PAH):c.1124A>G (p.Gln375Arg),PAH,Uncertain significance,Phenylketonuria,p.Gln375Arg,375,Q,R,1.0
+920565,NM_000277.3(PAH):c.1118C>A (p.Ala373Asp),PAH,Likely pathogenic,Phenylketonuria,p.Ala373Asp,373,A,D,-2.0
+920566,NM_000277.3(PAH):c.1043T>C (p.Leu348Pro),PAH,Likely pathogenic,Phenylketonuria,p.Leu348Pro,348,L,P,-3.0
+920567,NM_000277.3(PAH):c.1027T>A (p.Tyr343Asn),PAH,Likely pathogenic,Phenylketonuria,p.Tyr343Asn,343,Y,N,-2.0
+920571,NM_000277.3(PAH):c.968C>T (p.Thr323Ile),PAH,Uncertain significance,Phenylketonuria,p.Thr323Ile,323,T,I,-1.0
+920572,NM_000277.3(PAH):c.896T>C (p.Phe299Ser),PAH,Uncertain significance,Phenylketonuria,p.Phe299Ser,299,F,S,-2.0
+920573,NM_000277.3(PAH):c.871G>T (p.Val291Leu),PAH,Uncertain significance,Phenylketonuria,p.Val291Leu,291,V,L,1.0
+920574,NM_000277.3(PAH):c.833C>G (p.Thr278Ser),PAH,Likely pathogenic,Phenylketonuria,p.Thr278Ser,278,T,S,1.0
+920576,NM_000277.3(PAH):c.755G>C (p.Arg252Pro),PAH,Likely pathogenic,Phenylketonuria,p.Arg252Pro,252,R,P,-2.0
+920577,NM_000277.3(PAH):c.676C>A (p.Gln226Lys),PAH,Likely pathogenic,Phenylketonuria,p.Gln226Lys,226,Q,K,1.0
+920578,NM_000277.3(PAH):c.674C>T (p.Pro225Leu),PAH,Likely pathogenic,Phenylketonuria,p.Pro225Leu,225,P,L,-3.0
+920579,NM_000277.3(PAH):c.659A>C (p.His220Pro),PAH,Likely pathogenic,Phenylketonuria,p.His220Pro,220,H,P,-2.0
+920580,NM_000277.3(PAH):c.656T>C (p.Phe219Ser),PAH,Uncertain significance,Phenylketonuria,p.Phe219Ser,219,F,S,-2.0
+920581,NM_000277.3(PAH):c.505C>A (p.Arg169Ser),PAH,Pathogenic,Phenylketonuria,p.Arg169Ser,169,R,S,-1.0
+926448,NM_000277.3(PAH):c.791A>G (p.His264Arg),PAH,Uncertain significance,Phenylketonuria,p.His264Arg,264,H,R,0.0
+926450,NM_000277.3(PAH):c.510T>G (p.His170Gln),PAH,Pathogenic,Phenylketonuria,p.His170Gln,170,H,Q,0.0
+935899,NM_000277.3(PAH):c.1253C>T (p.Thr418Ile),PAH,Likely pathogenic,Phenylketonuria,p.Thr418Ile,418,T,I,-1.0
+935900,NM_000277.3(PAH):c.1238G>A (p.Arg413His),PAH,Conflicting classifications of pathogenicity,Phenylketonuria,p.Arg413His,413,R,H,0.0
+947770,NM_000277.3(PAH):c.1187A>G (p.Lys396Arg),PAH,Likely pathogenic,Phenylketonuria|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency,p.Lys396Arg,396,K,R,2.0
+956738,NM_000277.3(PAH):c.133G>T (p.Val45Phe),PAH,Pathogenic,Phenylketonuria,p.Val45Phe,45,V,F,-1.0
+963737,NM_000277.3(PAH):c.821A>G (p.Lys274Arg),PAH,Uncertain significance,Intellectual disability|Inborn genetic diseases,p.Lys274Arg,274,K,R,2.0
+975726,NM_000277.3(PAH):c.1166C>G (p.Ala389Gly),PAH,Uncertain significance,Phenylketonuria,p.Ala389Gly,389,A,G,0.0
+975728,NM_000277.3(PAH):c.1205T>G (p.Phe402Cys),PAH,Likely pathogenic,Phenylketonuria,p.Phe402Cys,402,F,C,-2.0
+975729,NM_000277.3(PAH):c.1204T>G (p.Phe402Val),PAH,Likely pathogenic,Phenylketonuria,p.Phe402Val,402,F,V,-1.0
+975740,NM_000277.3(PAH):c.209C>T (p.Ser70Phe),PAH,Likely pathogenic,Phenylketonuria,p.Ser70Phe,70,S,F,-2.0
+975742,NM_000277.3(PAH):c.223G>C (p.Asp75His),PAH,Likely pathogenic,Phenylketonuria|Propionic acidemia|6-Pyruvoyl-tetrahydrobiopterin synthase deficiency,p.Asp75His,75,D,H,-1.0
+975879,NM_000277.3(PAH):c.364C>T (p.Pro122Ser),PAH,Likely pathogenic,Phenylketonuria,p.Pro122Ser,122,P,S,-1.0
+975880,NM_000277.3(PAH):c.1200G>T (p.Arg400Ser),PAH,Likely pathogenic,Phenylketonuria,p.Arg400Ser,400,R,S,-1.0
+975882,NM_000277.3(PAH):c.970A>G (p.Ile324Val),PAH,Uncertain significance,Phenylketonuria,p.Ile324Val,324,I,V,3.0
+975884,NM_000277.3(PAH):c.949T>C (p.Tyr317His),PAH,Uncertain significance,Phenylketonuria,p.Tyr317His,317,Y,H,2.0
+975885,NM_000277.3(PAH):c.1237C>G (p.Arg413Gly),PAH,Uncertain significance,Phenylketonuria,p.Arg413Gly,413,R,G,-2.0
+975886,NM_000277.3(PAH):c.1246C>A (p.Pro416Thr),PAH,Likely pathogenic,Phenylketonuria,p.Pro416Thr,416,P,T,-1.0
+979255,NM_000277.3(PAH):c.1334G>T (p.Cys445Phe),PAH,Uncertain significance,Phenylketonuria,p.Cys445Phe,445,C,F,-2.0
+979256,NM_000277.3(PAH):c.1120A>G (p.Ile374Val),PAH,Uncertain significance,Phenylketonuria,p.Ile374Val,374,I,V,3.0
+979261,NM_000277.3(PAH):c.538A>G (p.Met180Val),PAH,Uncertain significance,Phenylketonuria,p.Met180Val,180,M,V,1.0
+979265,NM_000277.3(PAH):c.105A>G (p.Ile35Met),PAH,Uncertain significance,Phenylketonuria,p.Ile35Met,35,I,M,1.0
+981070,NM_000277.3(PAH):c.1097C>T (p.Pro366Leu),PAH,Conflicting classifications of pathogenicity,not provided|Phenylketonuria,p.Pro366Leu,366,P,L,-3.0
+1030631,NM_000277.3(PAH):c.947A>T (p.Glu316Val),PAH,Uncertain significance,Phenylketonuria,p.Glu316Val,316,E,V,-2.0
+1047644,NM_000277.3(PAH):c.200C>G (p.Ser67Cys),PAH,Uncertain significance,Phenylketonuria|not provided,p.Ser67Cys,67,S,C,-1.0
+1053675,NM_000277.3(PAH):c.847A>G (p.Ile283Val),PAH,Likely pathogenic,Phenylketonuria,p.Ile283Val,283,I,V,3.0
+1053680,NM_000277.3(PAH):c.684A>C (p.Glu228Asp),PAH,Likely pathogenic,Phenylketonuria,p.Glu228Asp,228,E,D,2.0
+1053681,NM_000277.3(PAH):c.679C>G (p.Leu227Val),PAH,Likely pathogenic,Phenylketonuria,p.Leu227Val,227,L,V,1.0
+1053683,NM_000277.3(PAH):c.563G>T (p.Gly188Val),PAH,Likely pathogenic,Phenylketonuria,p.Gly188Val,188,G,V,-3.0
+1053686,NM_000277.3(PAH):c.499A>T (p.Asn167Tyr),PAH,Uncertain significance,Phenylketonuria,p.Asn167Tyr,167,N,Y,-2.0
+1056074,NM_000277.3(PAH):c.1096C>T (p.Pro366Ser),PAH,Likely pathogenic,Phenylketonuria,p.Pro366Ser,366,P,S,-1.0
+1056075,NM_000277.3(PAH):c.859C>A (p.Leu287Met),PAH,Likely pathogenic,Phenylketonuria,p.Leu287Met,287,L,M,2.0
+1056076,NM_000277.3(PAH):c.789C>A (p.Phe263Leu),PAH,Likely pathogenic,Phenylketonuria,p.Phe263Leu,263,F,L,0.0
+1062568,NM_000277.3(PAH):c.544G>A (p.Glu182Lys),PAH,Pathogenic,Phenylketonuria,p.Glu182Lys,182,E,K,1.0
+1174951,NM_000277.3(PAH):c.1103A>G (p.Glu368Gly),PAH,Uncertain significance,Phenylketonuria|not provided,p.Glu368Gly,368,E,G,-2.0
+1174952,NM_000277.3(PAH):c.910C>A (p.Gln304Lys),PAH,Likely pathogenic,Phenylketonuria,p.Gln304Lys,304,Q,K,1.0
+1174953,NM_000277.3(PAH):c.461A>G (p.Tyr154Cys),PAH,Likely pathogenic,Phenylketonuria,p.Tyr154Cys,154,Y,C,-2.0
+1318151,NM_000277.3(PAH):c.1243G>T (p.Asp415Tyr),PAH,Pathogenic,Phenylketonuria,p.Asp415Tyr,415,D,Y,-3.0
+1318152,NM_000277.3(PAH):c.605C>T (p.Ala202Val),PAH,Likely pathogenic,Phenylketonuria,p.Ala202Val,202,A,V,0.0
+1318154,NM_000277.3(PAH):c.1301C>T (p.Ala434Val),PAH,Likely pathogenic,Phenylketonuria,p.Ala434Val,434,A,V,0.0
+1318155,NM_000277.3(PAH):c.1250A>G (p.Tyr417Cys),PAH,Likely pathogenic,Phenylketonuria,p.Tyr417Cys,417,Y,C,-2.0
+1318156,NM_000277.3(PAH):c.1249T>G (p.Tyr417Asp),PAH,Likely pathogenic,Phenylketonuria,p.Tyr417Asp,417,Y,D,-3.0
+1318157,NM_000277.3(PAH):c.1159T>G (p.Tyr387Asp),PAH,Likely pathogenic,Phenylketonuria,p.Tyr387Asp,387,Y,D,-3.0
+1318158,NM_000277.3(PAH):c.1115C>G (p.Thr372Arg),PAH,Likely pathogenic,Phenylketonuria,p.Thr372Arg,372,T,R,-1.0
+1318160,NM_000277.3(PAH):c.983C>A (p.Thr328Asn),PAH,Uncertain significance,Phenylketonuria,p.Thr328Asn,328,T,N,0.0
+1318161,NM_000277.3(PAH):c.730C>T (p.Pro244Ser),PAH,Likely pathogenic,Phenylketonuria,p.Pro244Ser,244,P,S,-1.0
+1318162,NM_000277.3(PAH):c.699C>G (p.Phe233Leu),PAH,Pathogenic,Phenylketonuria,p.Phe233Leu,233,F,L,0.0
+1318163,NM_000277.3(PAH):c.680T>A (p.Leu227Gln),PAH,Likely pathogenic,Phenylketonuria,p.Leu227Gln,227,L,Q,-2.0
+1318164,NM_000277.3(PAH):c.977G>C (p.Trp326Ser),PAH,Likely pathogenic,Phenylketonuria,p.Trp326Ser,326,W,S,-3.0
+1318165,NM_000277.3(PAH):c.1076C>T (p.Ser359Leu),PAH,Likely pathogenic,Phenylketonuria,p.Ser359Leu,359,S,L,-2.0
+1318166,NM_000277.3(PAH):c.1204T>A (p.Phe402Ile),PAH,Uncertain significance,Phenylketonuria,p.Phe402Ile,402,F,I,0.0
+1318168,NM_000277.3(PAH):c.1105C>G (p.Leu369Val),PAH,Likely pathogenic,Phenylketonuria,p.Leu369Val,369,L,V,1.0
+1318169,NM_000277.3(PAH):c.1081A>C (p.Lys361Gln),PAH,Likely pathogenic,Phenylketonuria,p.Lys361Gln,361,K,Q,1.0
+1318170,NM_000277.3(PAH):c.1166C>A (p.Ala389Glu),PAH,Uncertain significance,Phenylketonuria,p.Ala389Glu,389,A,E,-1.0
+1318171,NM_000277.3(PAH):c.925G>A (p.Ala309Thr),PAH,Likely pathogenic,Phenylketonuria,p.Ala309Thr,309,A,T,0.0
+1325533,NM_000277.3(PAH):c.842C>A (p.Pro281His),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.Pro281His,281,P,H,-2.0
+1342216,NM_000277.3(PAH):c.295A>G (p.Arg99Gly),PAH,Uncertain significance,Phenylketonuria,p.Arg99Gly,99,R,G,-2.0
+1343028,NM_000277.3(PAH):c.1259G>C (p.Arg420Thr),PAH,Conflicting classifications of pathogenicity,Phenylketonuria|not specified,p.Arg420Thr,420,R,T,-1.0
+1345509,NM_000277.3(PAH):c.703C>A (p.Gln235Lys),PAH,Uncertain significance,Phenylketonuria,p.Gln235Lys,235,Q,K,1.0
+1345681,NM_000277.3(PAH):c.511G>C (p.Gly171Arg),PAH,Pathogenic,Phenylketonuria,p.Gly171Arg,171,G,R,-2.0
+1349679,NM_000277.3(PAH):c.661G>A (p.Glu221Lys),PAH,Uncertain significance,Phenylketonuria,p.Glu221Lys,221,E,K,1.0
+1350579,NM_000277.3(PAH):c.320A>C (p.His107Pro),PAH,Likely pathogenic,Phenylketonuria,p.His107Pro,107,H,P,-2.0
+1355582,NM_000277.3(PAH):c.886G>A (p.Asp296Asn),PAH,Likely pathogenic,Phenylketonuria,p.Asp296Asn,296,D,N,1.0
+1367239,NM_000277.3(PAH):c.1013A>C (p.Asp338Ala),PAH,Conflicting classifications of pathogenicity,Phenylketonuria|not specified,p.Asp338Ala,338,D,A,-2.0
+1377895,NM_000277.3(PAH):c.938C>A (p.Ala313Glu),PAH,Likely pathogenic,Phenylketonuria,p.Ala313Glu,313,A,E,-1.0
+1379549,NM_000277.3(PAH):c.392T>C (p.Phe131Ser),PAH,Uncertain significance,Phenylketonuria,p.Phe131Ser,131,F,S,-2.0
+1382119,NM_000277.3(PAH):c.666T>G (p.Asp222Glu),PAH,Likely pathogenic,Phenylketonuria,p.Asp222Glu,222,D,E,2.0
+1382761,NM_000277.3(PAH):c.805A>G (p.Ile269Val),PAH,Likely pathogenic,Phenylketonuria,p.Ile269Val,269,I,V,3.0
+1388005,NM_000277.3(PAH):c.945T>A (p.Asp315Glu),PAH,Uncertain significance,Phenylketonuria,p.Asp315Glu,315,D,E,2.0
+1395005,NM_000277.3(PAH):c.1155_1156delinsGC (p.Tyr386His),PAH,Likely pathogenic,Phenylketonuria,p.Tyr386His,386,Y,H,2.0
+1395373,NM_000277.3(PAH):c.125A>G (p.Lys42Arg),PAH,Likely pathogenic,Phenylketonuria,p.Lys42Arg,42,K,R,2.0
+1399741,NM_000277.3(PAH):c.1093C>T (p.Leu365Phe),PAH,Uncertain significance,Phenylketonuria,p.Leu365Phe,365,L,F,0.0
+1404682,NM_000277.3(PAH):c.435C>A (p.Asp145Glu),PAH,Likely pathogenic,Phenylketonuria,p.Asp145Glu,145,D,E,2.0
+1417311,NM_000277.3(PAH):c.557C>T (p.Thr186Ile),PAH,Likely pathogenic,Phenylketonuria,p.Thr186Ile,186,T,I,-1.0
+1423914,NM_000277.3(PAH):c.146C>T (p.Ala49Val),PAH,Uncertain significance,Phenylketonuria,p.Ala49Val,49,A,V,0.0
+1429155,NM_000277.3(PAH):c.212G>C (p.Arg71Pro),PAH,Uncertain significance,Phenylketonuria,p.Arg71Pro,71,R,P,-2.0
+1429994,NM_000277.3(PAH):c.157C>A (p.Arg53Ser),PAH,Conflicting classifications of pathogenicity,Phenylketonuria|Inborn genetic diseases,p.Arg53Ser,53,R,S,-1.0
+1432493,NM_000277.3(PAH):c.632C>A (p.Pro211Gln),PAH,Likely pathogenic,Phenylketonuria,p.Pro211Gln,211,P,Q,-1.0
+1451384,NM_000277.3(PAH):c.308G>A (p.Gly103Asp),PAH,Pathogenic,Phenylketonuria,p.Gly103Asp,103,G,D,-1.0
+1455347,NM_000277.3(PAH):c.721C>A (p.Arg241Ser),PAH,Likely pathogenic,Phenylketonuria,p.Arg241Ser,241,R,S,-1.0
+1459797,NM_000277.3(PAH):c.509A>C (p.His170Pro),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.His170Pro,170,H,P,-2.0
+1462394,NM_000277.3(PAH):c.925G>T (p.Ala309Ser),PAH,Likely pathogenic,Phenylketonuria,p.Ala309Ser,309,A,S,1.0
+1465482,NM_000277.3(PAH):c.428A>T (p.Asp143Val),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.Asp143Val,143,D,V,-3.0
+1467979,NM_000277.3(PAH):c.935G>T (p.Gly312Val),PAH,Pathogenic,Phenylketonuria,p.Gly312Val,312,G,V,-3.0
+1467984,NM_000277.3(PAH):c.842C>G (p.Pro281Arg),PAH,Pathogenic,Phenylketonuria|not provided,p.Pro281Arg,281,P,R,-2.0
+1468749,NM_000277.3(PAH):c.562G>A (p.Gly188Ser),PAH,Conflicting classifications of pathogenicity,Phenylketonuria|not specified,p.Gly188Ser,188,G,S,0.0
+1476999,NM_000277.3(PAH):c.63A>C (p.Glu21Asp),PAH,Uncertain significance,Phenylketonuria,p.Glu21Asp,21,E,D,2.0
+1481440,NM_000277.3(PAH):c.603T>G (p.His201Gln),PAH,Likely pathogenic,Phenylketonuria,p.His201Gln,201,H,Q,0.0
+1482090,NM_000277.3(PAH):c.182A>G (p.Asn61Ser),PAH,Uncertain significance,Phenylketonuria,p.Asn61Ser,61,N,S,1.0
+1487942,NM_000277.3(PAH):c.234A>T (p.Glu78Asp),PAH,Uncertain significance,Phenylketonuria,p.Glu78Asp,78,E,D,2.0
+1497131,NM_000277.3(PAH):c.950A>G (p.Tyr317Cys),PAH,Uncertain significance,Phenylketonuria,p.Tyr317Cys,317,Y,C,-2.0
+1498670,NM_000277.3(PAH):c.74T>C (p.Ile25Thr),PAH,Uncertain significance,Phenylketonuria,p.Ile25Thr,25,I,T,-1.0
+1504707,NM_000277.3(PAH):c.467C>G (p.Ala156Gly),PAH,Likely pathogenic,Phenylketonuria,p.Ala156Gly,156,A,G,0.0
+1508575,NM_000277.3(PAH):c.614A>G (p.Glu205Gly),PAH,Likely pathogenic,Phenylketonuria,p.Glu205Gly,205,E,G,-2.0
+1511027,NM_000277.3(PAH):c.467C>T (p.Ala156Val),PAH,Likely pathogenic,Phenylketonuria,p.Ala156Val,156,A,V,0.0
+1685663,NM_000277.3(PAH):c.1136T>C (p.Val379Ala),PAH,Uncertain significance,Phenylketonuria|not provided,p.Val379Ala,379,V,A,0.0
+1685664,NM_000277.3(PAH):c.835_836delinsTG (p.Pro279Cys),PAH,Likely pathogenic,Phenylketonuria,p.Pro279Cys,279,P,C,-3.0
+1685665,NM_000277.3(PAH):c.1194A>C (p.Lys398Asn),PAH,Uncertain significance,Phenylketonuria,p.Lys398Asn,398,K,N,0.0
+1685666,NM_000277.3(PAH):c.599C>A (p.Thr200Asn),PAH,Uncertain significance,Phenylketonuria,p.Thr200Asn,200,T,N,0.0
+1685670,NM_000277.3(PAH):c.667A>T (p.Asn223Tyr),PAH,Uncertain significance,Phenylketonuria,p.Asn223Tyr,223,N,Y,-2.0
+1685672,NM_000277.3(PAH):c.920G>A (p.Gly307Asp),PAH,Likely pathogenic,Phenylketonuria,p.Gly307Asp,307,G,D,-1.0
+1685675,NM_000277.3(PAH):c.793T>C (p.Cys265Arg),PAH,Uncertain significance,Phenylketonuria,p.Cys265Arg,265,C,R,-3.0
+1685676,NM_000277.3(PAH):c.998T>C (p.Leu333Pro),PAH,Likely pathogenic,Phenylketonuria,p.Leu333Pro,333,L,P,-3.0
+1685680,NM_000277.3(PAH):c.196G>A (p.Glu66Lys),PAH,Likely pathogenic,Phenylketonuria,p.Glu66Lys,66,E,K,1.0
+1685682,NM_000277.3(PAH):c.1244A>T (p.Asp415Val),PAH,Pathogenic,Phenylketonuria,p.Asp415Val,415,D,V,-3.0
+1770810,NM_000277.3(PAH):c.1127A>G (p.Asn376Ser),PAH,Uncertain significance,Phenylketonuria,p.Asn376Ser,376,N,S,1.0
+1772447,NM_000277.3(PAH):c.148A>G (p.Lys50Glu),PAH,Uncertain significance,Phenylketonuria,p.Lys50Glu,50,K,E,1.0
+1804793,NM_000277.3(PAH):c.656T>A (p.Phe219Tyr),PAH,Uncertain significance,Inborn genetic diseases|Phenylketonuria,p.Phe219Tyr,219,F,Y,3.0
+1821611,NM_000277.3(PAH):c.952A>G (p.Ile318Val),PAH,Uncertain significance,Inborn genetic diseases|Phenylketonuria,p.Ile318Val,318,I,V,3.0
+1867394,NM_000277.3(PAH):c.1084C>T (p.Pro362Ser),PAH,Likely pathogenic,Phenylketonuria,p.Pro362Ser,362,P,S,-1.0
+1867397,NM_000277.3(PAH):c.311C>T (p.Ala104Val),PAH,Likely pathogenic,Phenylketonuria,p.Ala104Val,104,A,V,0.0
+1867400,NM_000277.3(PAH):c.1016C>T (p.Ser339Phe),PAH,Likely pathogenic,Phenylketonuria,p.Ser339Phe,339,S,F,-2.0
+1867401,NM_000277.3(PAH):c.1023G>C (p.Lys341Asn),PAH,Likely pathogenic,Phenylketonuria,p.Lys341Asn,341,K,N,0.0
+1867402,NM_000277.3(PAH):c.1096C>G (p.Pro366Ala),PAH,Uncertain significance,Phenylketonuria,p.Pro366Ala,366,P,A,-1.0
+1871964,NM_000277.3(PAH):c.670A>C (p.Ile224Leu),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Ile224Leu,224,I,L,2.0
+1874533,NM_000277.3(PAH):c.1172G>T (p.Ser391Ile),PAH,Pathogenic/Likely pathogenic,Phenylketonuria,p.Ser391Ile,391,S,I,-2.0
+1874535,NM_000277.3(PAH):c.839A>C (p.Glu280Ala),PAH,Pathogenic,Phenylketonuria|not provided,p.Glu280Ala,280,E,A,-1.0
+1874537,NM_000277.3(PAH):c.521T>A (p.Ile174Asn),PAH,Likely pathogenic,Phenylketonuria,p.Ile174Asn,174,I,N,-3.0
+1874540,NM_000277.3(PAH):c.361T>C (p.Phe121Leu),PAH,Pathogenic,Phenylketonuria,p.Phe121Leu,121,F,L,0.0
+1874542,NM_000277.3(PAH):c.211C>T (p.Arg71Cys),PAH,Uncertain significance,Phenylketonuria,p.Arg71Cys,71,R,C,-3.0
+1892235,NM_000277.3(PAH):c.827T>C (p.Met276Thr),PAH,Pathogenic/Likely pathogenic,Phenylketonuria|not provided,p.Met276Thr,276,M,T,-1.0
+1892236,NM_000277.3(PAH):c.641A>G (p.Glu214Gly),PAH,Likely pathogenic,Phenylketonuria,p.Glu214Gly,214,E,G,-2.0
+1892628,NM_000277.3(PAH):c.670A>G (p.Ile224Val),PAH,Likely pathogenic,Phenylketonuria,p.Ile224Val,224,I,V,3.0
+1900743,NM_000277.3(PAH):c.419C>T (p.Ala140Val),PAH,Uncertain significance,Phenylketonuria,p.Ala140Val,140,A,V,0.0
+1906484,NM_000277.3(PAH):c.22A>G (p.Asn8Asp),PAH,Uncertain significance,Phenylketonuria,p.Asn8Asp,8,N,D,1.0
+1930988,NM_000277.3(PAH):c.752C>T (p.Ser251Phe),PAH,Uncertain significance,Phenylketonuria,p.Ser251Phe,251,S,F,-2.0
+1931745,NM_000277.3(PAH):c.626T>C (p.Ile209Thr),PAH,Uncertain significance,Phenylketonuria,p.Ile209Thr,209,I,T,-1.0
+1941584,NM_000277.3(PAH):c.780C>G (p.Phe260Leu),PAH,Likely pathogenic,Phenylketonuria,p.Phe260Leu,260,F,L,0.0
+1945098,NM_000277.3(PAH):c.1258A>G (p.Arg420Gly),PAH,Pathogenic/Likely pathogenic,Phenylketonuria|Inborn genetic diseases|PAH-related disorder,p.Arg420Gly,420,R,G,-2.0
+1951078,NM_000277.3(PAH):c.1210G>T (p.Ala404Ser),PAH,Uncertain significance,Phenylketonuria,p.Ala404Ser,404,A,S,1.0
+1966053,NM_000277.3(PAH):c.458T>C (p.Val153Ala),PAH,Uncertain significance,Phenylketonuria,p.Val153Ala,153,V,A,0.0
+1966611,NM_000277.3(PAH):c.1342C>T (p.Leu448Phe),PAH,Uncertain significance,Phenylketonuria|Inborn genetic diseases,p.Leu448Phe,448,L,F,0.0
+1968222,NM_000277.3(PAH):c.650G>T (p.Cys217Phe),PAH,Likely pathogenic,Phenylketonuria,p.Cys217Phe,217,C,F,-2.0
+1992621,NM_000277.3(PAH):c.214T>G (p.Leu72Val),PAH,Uncertain significance,Phenylketonuria,p.Leu72Val,72,L,V,1.0
+1998018,NM_000277.3(PAH):c.371C>A (p.Thr124Asn),PAH,Uncertain significance,Phenylketonuria,p.Thr124Asn,124,T,N,0.0
+2007720,NM_000277.3(PAH):c.1282C>G (p.Gln428Glu),PAH,Uncertain significance,Phenylketonuria|Inborn genetic diseases,p.Gln428Glu,428,Q,E,2.0
+2046170,NM_000277.3(PAH):c.515A>G (p.Gln172Arg),PAH,Likely pathogenic,Phenylketonuria,p.Gln172Arg,172,Q,R,1.0
+2047884,NM_000277.3(PAH):c.257G>A (p.Arg86His),PAH,Uncertain significance,Phenylketonuria,p.Arg86His,86,R,H,0.0
+2068546,NM_000277.3(PAH):c.44T>G (p.Leu15Arg),PAH,Uncertain significance,Phenylketonuria,p.Leu15Arg,15,L,R,-2.0
+2075706,NM_000277.3(PAH):c.920G>T (p.Gly307Val),PAH,Likely pathogenic,Phenylketonuria,p.Gly307Val,307,G,V,-3.0
+2093942,NM_000277.3(PAH):c.870T>A (p.His290Gln),PAH,Pathogenic,Phenylketonuria,p.His290Gln,290,H,Q,0.0
+2130123,NM_000277.3(PAH):c.899C>G (p.Ala300Gly),PAH,Likely pathogenic,Phenylketonuria,p.Ala300Gly,300,A,G,0.0
+2141230,NM_000277.3(PAH):c.98G>T (p.Gly33Val),PAH,Uncertain significance,Phenylketonuria,p.Gly33Val,33,G,V,-3.0
+2149286,NM_000277.3(PAH):c.574A>G (p.Lys192Glu),PAH,Uncertain significance,Phenylketonuria|not provided,p.Lys192Glu,192,K,E,1.0
+2163322,NM_000277.3(PAH):c.200C>A (p.Ser67Tyr),PAH,Likely pathogenic,Phenylketonuria,p.Ser67Tyr,67,S,Y,-2.0
+2164518,NM_000277.3(PAH):c.556A>G (p.Thr186Ala),PAH,Pathogenic,Phenylketonuria,p.Thr186Ala,186,T,A,0.0
+2169466,NM_000277.3(PAH):c.1049C>G (p.Ser350Cys),PAH,Likely pathogenic,Phenylketonuria,p.Ser350Cys,350,S,C,-1.0
+2208821,NM_000277.3(PAH):c.826A>T (p.Met276Leu),PAH,Uncertain significance,Inborn genetic diseases,p.Met276Leu,276,M,L,2.0
+2376758,NM_000277.3(PAH):c.668A>G (p.Asn223Ser),PAH,Uncertain significance,Inborn genetic diseases,p.Asn223Ser,223,N,S,1.0
+2418804,NM_000277.3(PAH):c.1315A>G (p.Ser439Gly),PAH,Uncertain significance,not specified,p.Ser439Gly,439,S,G,0.0
+2668820,NM_000277.3(PAH):c.733_735delinsCTA (p.Val245Leu),PAH,Pathogenic,Phenylketonuria|not provided,p.Val245Leu,245,V,L,1.0
+2671131,NM_000277.3(PAH):c.332G>A (p.Arg111Gln),PAH,Conflicting classifications of pathogenicity,not specified|Phenylketonuria,p.Arg111Gln,111,R,Q,1.0
+2738160,NM_000277.3(PAH):c.586T>A (p.Ser196Thr),PAH,Uncertain significance,Phenylketonuria,p.Ser196Thr,196,S,T,1.0
+2738161,NM_000277.3(PAH):c.994G>A (p.Gly332Arg),PAH,Likely pathogenic,Phenylketonuria,p.Gly332Arg,332,G,R,-2.0
+2738162,NM_000277.3(PAH):c.604G>A (p.Ala202Thr),PAH,Likely pathogenic,Phenylketonuria,p.Ala202Thr,202,A,T,0.0
+2738163,NM_000277.3(PAH):c.229T>C (p.Tyr77His),PAH,Uncertain significance,Phenylketonuria,p.Tyr77His,77,Y,H,2.0
+2742157,NM_000277.3(PAH):c.467C>A (p.Ala156Glu),PAH,Uncertain significance,not specified,p.Ala156Glu,156,A,E,-1.0
+2747264,NM_000277.3(PAH):c.199T>G (p.Ser67Ala),PAH,Pathogenic,Phenylketonuria,p.Ser67Ala,67,S,A,1.0
+2749096,NM_000277.3(PAH):c.385G>C (p.Asp129His),PAH,Uncertain significance,not specified,p.Asp129His,129,D,H,-1.0
+2749176,NM_000277.3(PAH):c.679C>A (p.Leu227Met),PAH,Uncertain significance,not specified,p.Leu227Met,227,L,M,2.0
+2804930,NM_000277.3(PAH):c.961C>A (p.Leu321Ile),PAH,Uncertain significance,not specified,p.Leu321Ile,321,L,I,2.0
+2816786,NM_000277.3(PAH):c.419C>A (p.Ala140Glu),PAH,Uncertain significance,not provided,p.Ala140Glu,140,A,E,-1.0
+2836305,NM_000277.3(PAH):c.797C>T (p.Thr266Ile),PAH,Likely pathogenic,Phenylketonuria,p.Thr266Ile,266,T,I,-1.0
+2836306,NM_000277.3(PAH):c.506G>T (p.Arg169Leu),PAH,Pathogenic,Phenylketonuria,p.Arg169Leu,169,R,L,-2.0
+2836311,NM_000277.3(PAH):c.578C>T (p.Thr193Ile),PAH,Conflicting classifications of pathogenicity,Phenylketonuria,p.Thr193Ile,193,T,I,-1.0
+2836312,NM_000277.3(PAH):c.929C>G (p.Ser310Cys),PAH,Likely pathogenic,Phenylketonuria,p.Ser310Cys,310,S,C,-1.0
+2843065,NM_000277.3(PAH):c.1273G>A (p.Asp425Asn),PAH,Uncertain significance,not provided,p.Asp425Asn,425,D,N,1.0
+2843066,NM_000277.3(PAH):c.374T>C (p.Ile125Thr),PAH,Uncertain significance,not provided,p.Ile125Thr,125,I,T,-1.0
+2843198,NM_000277.3(PAH):c.1154T>C (p.Leu385Pro),PAH,Likely pathogenic,Phenylketonuria,p.Leu385Pro,385,L,P,-3.0
+2843201,NM_000277.3(PAH):c.971T>A (p.Ile324Asn),PAH,Pathogenic,Phenylketonuria,p.Ile324Asn,324,I,N,-3.0
+2852867,NM_000277.3(PAH):c.776C>G (p.Ala259Gly),PAH,Uncertain significance,Phenylketonuria,p.Ala259Gly,259,A,G,0.0
+2856647,NM_000277.3(PAH):c.206C>T (p.Pro69Leu),PAH,Uncertain significance,Phenylketonuria,p.Pro69Leu,69,P,L,-3.0
+2898923,NM_000277.3(PAH):c.1253C>A (p.Thr418Asn),PAH,Pathogenic,Phenylketonuria,p.Thr418Asn,418,T,N,0.0
+2898928,NM_000277.3(PAH):c.1085C>T (p.Pro362Leu),PAH,Pathogenic,Phenylketonuria,p.Pro362Leu,362,P,L,-3.0
+2928778,NM_000277.3(PAH):c.553A>G (p.Lys185Glu),PAH,Uncertain significance,Phenylketonuria,p.Lys185Glu,185,K,E,1.0
+2943995,NM_000277.3(PAH):c.472C>G (p.Arg158Gly),PAH,Pathogenic,Phenylketonuria,p.Arg158Gly,158,R,G,-2.0
+2957896,NM_000277.3(PAH):c.1013A>T (p.Asp338Val),PAH,Pathogenic,Phenylketonuria,p.Asp338Val,338,D,V,-3.0
+2976158,NM_000277.3(PAH):c.713C>T (p.Thr238Ile),PAH,Pathogenic,Phenylketonuria,p.Thr238Ile,238,T,I,-1.0
+2976795,NM_000277.3(PAH):c.811C>A (p.His271Asn),PAH,Pathogenic,Phenylketonuria,p.His271Asn,271,H,N,1.0
+2980270,NM_000277.3(PAH):c.250G>A (p.Asp84Asn),PAH,Likely pathogenic,Phenylketonuria,p.Asp84Asn,84,D,N,1.0
+3051928,NM_000277.3(PAH):c.835C>A (p.Pro279Thr),PAH,Pathogenic,Phenylketonuria,p.Pro279Thr,279,P,T,-1.0
+3062582,NM_000277.3(PAH):c.265C>A (p.Pro89Thr),PAH,Likely pathogenic,Phenylketonuria|not provided,p.Pro89Thr,89,P,T,-1.0
+3367615,NM_000277.3(PAH):c.1347G>T (p.Gln449His),PAH,Uncertain significance,Inborn genetic diseases,p.Gln449His,449,Q,H,0.0
+3410247,NM_000277.3(PAH):c.964G>T (p.Ala322Ser),PAH,Uncertain significance,not specified,p.Ala322Ser,322,A,S,1.0
+3410503,NM_000277.3(PAH):c.500_504delinsGCTAT (p.Asn167Ser),PAH,Uncertain significance,not specified,p.Asn167Ser,167,N,S,1.0
+3410584,NM_000277.3(PAH):c.157C>G (p.Arg53Gly),PAH,Uncertain significance,not specified,p.Arg53Gly,53,R,G,-2.0
+3410585,NM_000277.3(PAH):c.1192A>G (p.Lys398Glu),PAH,Uncertain significance,not specified,p.Lys398Glu,398,K,E,1.0
+3410653,NM_000277.3(PAH):c.922C>A (p.Leu308Ile),PAH,Uncertain significance,not specified,p.Leu308Ile,308,L,I,2.0
+3410705,NM_000277.3(PAH):c.695A>T (p.Gln232Leu),PAH,Uncertain significance,not specified,p.Gln232Leu,232,Q,L,-2.0
+3495245,NM_000277.3(PAH):c.965C>T (p.Ala322Val),PAH,Uncertain significance,not specified,p.Ala322Val,322,A,V,0.0
+3498412,NM_000277.3(PAH):c.790C>T (p.His264Tyr),PAH,Uncertain significance,not specified,p.His264Tyr,264,H,Y,2.0
+3520185,NM_000277.3(PAH):c.908C>T (p.Ser303Phe),PAH,Likely pathogenic,not provided,p.Ser303Phe,303,S,F,-2.0
+3526021,NM_000277.3(PAH):c.126A>C (p.Lys42Asn),PAH,Uncertain significance,not specified,p.Lys42Asn,42,K,N,0.0
+3542032,NM_000277.3(PAH):c.257G>C (p.Arg86Pro),PAH,Likely pathogenic,Phenylketonuria,p.Arg86Pro,86,R,P,-2.0
+3544080,NM_000277.3(PAH):c.1108G>C (p.Glu370Gln),PAH,Uncertain significance,not specified,p.Glu370Gln,370,E,Q,2.0
+3544287,NM_000277.3(PAH):c.696G>C (p.Gln232His),PAH,Uncertain significance,not specified,p.Gln232His,232,Q,H,0.0
+3544291,NM_000277.3(PAH):c.1303G>A (p.Asp435Asn),PAH,Uncertain significance,not specified,p.Asp435Asn,435,D,N,1.0
+3552540,NM_000277.3(PAH):c.317T>C (p.Val106Ala),PAH,Uncertain significance,Phenylketonuria,p.Val106Ala,106,V,A,0.0
+3552541,NM_000277.3(PAH):c.453T>A (p.Asp151Glu),PAH,Likely pathogenic,Phenylketonuria|not specified,p.Asp151Glu,151,D,E,2.0
+3552542,NM_000277.3(PAH):c.607T>G (p.Cys203Gly),PAH,Likely pathogenic,Phenylketonuria,p.Cys203Gly,203,C,G,-3.0
+3552543,NM_000277.3(PAH):c.552G>T (p.Lys184Asn),PAH,Likely pathogenic,Phenylketonuria,p.Lys184Asn,184,K,N,0.0
+3552544,NM_000277.3(PAH):c.686A>G (p.Asp229Gly),PAH,Likely pathogenic,Phenylketonuria,p.Asp229Gly,229,D,G,-1.0
+3552545,NM_000277.3(PAH):c.548A>G (p.Glu183Gly),PAH,Pathogenic,Phenylketonuria,p.Glu183Gly,183,E,G,-2.0
+3552546,NM_000277.3(PAH):c.395C>T (p.Ala132Val),PAH,Likely pathogenic,Phenylketonuria,p.Ala132Val,132,A,V,0.0
+3578433,NM_000277.3(PAH):c.55G>C (p.Gly19Arg),PAH,Uncertain significance,Inborn genetic diseases,p.Gly19Arg,19,G,R,-2.0
+3578435,NM_000277.3(PAH):c.1315A>T (p.Ser439Cys),PAH,Uncertain significance,Inborn genetic diseases,p.Ser439Cys,439,S,C,-1.0
+3762429,NM_000277.3(PAH):c.1125A>C (p.Gln375His),PAH,Likely pathogenic,Phenylketonuria,p.Gln375His,375,Q,H,0.0
+3762507,NM_000277.3(PAH):c.581T>G (p.Leu194Arg),PAH,Likely pathogenic,Phenylketonuria,p.Leu194Arg,194,L,R,-2.0
+3780742,NM_000277.3(PAH):c.386A>C (p.Asp129Ala),PAH,Uncertain significance,Phenylketonuria,p.Asp129Ala,129,D,A,-2.0
+3787612,NM_000277.3(PAH):c.1276A>C (p.Asn426His),PAH,Uncertain significance,Phenylketonuria,p.Asn426His,426,N,H,1.0
+3835961,NM_000277.3(PAH):c.152T>C (p.Val51Ala),PAH,Uncertain significance,Phenylketonuria,p.Val51Ala,51,V,A,0.0
+3837254,NM_000277.3(PAH):c.866G>A (p.Gly289Glu),PAH,Pathogenic,Phenylketonuria,p.Gly289Glu,289,G,E,-2.0
+3885599,NM_000277.3(PAH):c.502T>A (p.Tyr168Asn),PAH,Conflicting classifications of pathogenicity,not specified|not provided,p.Tyr168Asn,168,Y,N,-2.0
+3887347,NM_000277.3(PAH):c.511G>T (p.Gly171Trp),PAH,Uncertain significance,not provided|Phenylketonuria,p.Gly171Trp,171,G,W,-2.0
+3893767,NM_000277.3(PAH):c.1247C>T (p.Pro416Leu),PAH,Pathogenic,Phenylketonuria,p.Pro416Leu,416,P,L,-3.0
+4005452,NM_000277.3(PAH):c.413A>G (p.Tyr138Cys),PAH,Uncertain significance,Inborn genetic diseases,p.Tyr138Cys,138,Y,C,-2.0
+4007782,NM_000277.3(PAH):c.1120A>C (p.Ile374Leu),PAH,Uncertain significance,Phenylketonuria,p.Ile374Leu,374,I,L,2.0
+4007783,NM_000277.3(PAH):c.419C>G (p.Ala140Gly),PAH,Uncertain significance,Phenylketonuria,p.Ala140Gly,140,A,G,0.0
+4012417,NM_000277.3(PAH):c.1073T>C (p.Leu358Ser),PAH,Uncertain significance,not specified,p.Leu358Ser,358,L,S,-2.0
+4018375,NM_000277.3(PAH):c.934G>A (p.Gly312Ser),PAH,Uncertain significance,not specified,p.Gly312Ser,312,G,S,0.0
+4018634,NM_000277.3(PAH):c.137G>A (p.Gly46Asp),PAH,Uncertain significance,not specified,p.Gly46Asp,46,G,D,-1.0
+4023103,NM_000277.3(PAH):c.139G>T (p.Ala47Ser),PAH,Uncertain significance,not specified,p.Ala47Ser,47,A,S,1.0
+4023324,NM_000277.3(PAH):c.1108G>A (p.Glu370Lys),PAH,Uncertain significance,not specified,p.Glu370Lys,370,E,K,1.0
+4177596,NM_000277.3(PAH):c.1333T>C (p.Cys445Arg),PAH,Uncertain significance,Phenylketonuria,p.Cys445Arg,445,C,R,-3.0
+4177598,NM_000277.3(PAH):c.331C>G (p.Arg111Gly),PAH,Uncertain significance,Phenylketonuria,p.Arg111Gly,111,R,G,-2.0
+4177600,NM_000277.3(PAH):c.855T>G (p.His285Gln),PAH,Uncertain significance,Phenylketonuria,p.His285Gln,285,H,Q,0.0
+4177602,NM_000277.3(PAH):c.851G>A (p.Cys284Tyr),PAH,Likely pathogenic,Phenylketonuria,p.Cys284Tyr,284,C,Y,-2.0
+4177604,NM_000277.3(PAH):c.1325G>T (p.Gly442Val),PAH,Uncertain significance,Phenylketonuria,p.Gly442Val,442,G,V,-3.0
+4177605,NM_000277.3(PAH):c.337A>G (p.Lys113Glu),PAH,Uncertain significance,Phenylketonuria,p.Lys113Glu,113,K,E,1.0
+4177607,NM_000277.3(PAH):c.949T>A (p.Tyr317Asn),PAH,Uncertain significance,Phenylketonuria,p.Tyr317Asn,317,Y,N,-2.0
+4177608,NM_000277.3(PAH):c.308G>T (p.Gly103Val),PAH,Uncertain significance,Phenylketonuria,p.Gly103Val,103,G,V,-3.0
+4177609,NM_000277.3(PAH):c.11C>A (p.Ala4Glu),PAH,Uncertain significance,Phenylketonuria,p.Ala4Glu,4,A,E,-1.0
+4177610,NM_000277.3(PAH):c.1346A>G (p.Gln449Arg),PAH,Uncertain significance,Phenylketonuria,p.Gln449Arg,449,Q,R,1.0
+4177611,NM_000277.3(PAH):c.1300G>A (p.Ala434Thr),PAH,Uncertain significance,Phenylketonuria,p.Ala434Thr,434,A,T,0.0
+4177613,NM_000277.3(PAH):c.1054G>A (p.Gly352Ser),PAH,Uncertain significance,Phenylketonuria,p.Gly352Ser,352,G,S,0.0
+4196889,NM_000277.3(PAH):c.957A>C (p.Glu319Asp),PAH,Uncertain significance,not provided|Inborn genetic diseases,p.Glu319Asp,319,E,D,2.0
+4242331,NM_000277.3(PAH):c.517C>T (p.Pro173Ser),PAH,Uncertain significance,Inborn genetic diseases,p.Pro173Ser,173,P,S,-1.0
+4493375,NM_000277.3(PAH):c.696G>T (p.Gln232His),PAH,Likely pathogenic,"Thyroid cancer, nonmedullary, 1|Phenylketonuria",p.Gln232His,232,Q,H,0.0
+4642853,NM_000277.3(PAH):c.446T>C (p.Phe149Ser),PAH,Uncertain significance,Phenylketonuria,p.Phe149Ser,149,F,S,-2.0
+4644407,NM_000277.3(PAH):c.427G>A (p.Asp143Asn),PAH,Uncertain significance,not provided,p.Asp143Asn,143,D,N,1.0
+4646990,NM_000277.3(PAH):c.1037G>T (p.Gly346Val),PAH,Uncertain significance,not specified,p.Gly346Val,346,G,V,-3.0
+4647623,NM_000277.3(PAH):c.188C>A (p.Thr63Asn),PAH,Uncertain significance,not specified,p.Thr63Asn,63,T,N,0.0
+4648771,NM_000277.3(PAH):c.912G>C (p.Gln304His),PAH,Uncertain significance,not specified,p.Gln304His,304,Q,H,0.0
+4652093,NM_000277.3(PAH):c.911A>C (p.Gln304Pro),PAH,Likely pathogenic,Phenylketonuria,p.Gln304Pro,304,Q,P,-1.0
+4652094,NM_000277.3(PAH):c.512G>A (p.Gly171Glu),PAH,Likely pathogenic,Phenylketonuria,p.Gly171Glu,171,G,E,-2.0
+4652095,NM_000277.3(PAH):c.228G>C (p.Glu76Asp),PAH,Uncertain significance,Phenylketonuria,p.Glu76Asp,76,E,D,2.0
+4652096,NM_000277.3(PAH):c.877T>A (p.Leu293Met),PAH,Likely pathogenic,Phenylketonuria,p.Leu293Met,293,L,M,2.0
+4740530,NM_000277.3(PAH):c.575A>C (p.Lys192Thr),PAH,Uncertain significance,Inborn genetic diseases,p.Lys192Thr,192,K,T,-1.0
+4799741,NM_000277.3(PAH):c.1223G>C (p.Arg408Pro),PAH,Uncertain significance,not specified,p.Arg408Pro,408,R,P,-2.0
+4800026,NM_000277.3(PAH):c.743T>A (p.Leu248Gln),PAH,Uncertain significance,not specified,p.Leu248Gln,248,L,Q,-2.0
+4800656,NM_000277.3(PAH):c.266C>G (p.Pro89Arg),PAH,Uncertain significance,not specified,p.Pro89Arg,89,P,R,-2.0
+4803540,NM_000277.3(PAH):c.394G>A (p.Ala132Thr),PAH,Uncertain significance,Phenylketonuria,p.Ala132Thr,132,A,T,0.0
+4824201,NM_000277.3(PAH):c.530T>C (p.Val177Ala),PAH,Likely pathogenic,Phenylketonuria,p.Val177Ala,177,V,A,0.0
+4853764,NM_000277.3(PAH):c.884C>T (p.Ser295Leu),PAH,Uncertain significance,Phenylketonuria,p.Ser295Leu,295,S,L,-2.0
+4854955,NM_000277.3(PAH):c.1181A>G (p.Asp394Gly),PAH,Pathogenic,Phenylketonuria,p.Asp394Gly,394,D,G,-1.0
+4855860,NM_000277.3(PAH):c.593A>G (p.Tyr198Cys),PAH,Uncertain significance,Phenylketonuria,p.Tyr198Cys,198,Y,C,-2.0
+4862354,NM_000277.3(PAH):c.230A>G (p.Tyr77Cys),PAH,Uncertain significance,Phenylketonuria,p.Tyr77Cys,77,Y,C,-2.0
+4928919,NM_000277.3(PAH):c.1217T>G (p.Ile406Arg),PAH,Likely pathogenic,Phenylketonuria,p.Ile406Arg,406,I,R,-3.0
+4928920,NM_000277.3(PAH):c.1219C>A (p.Pro407Thr),PAH,Likely pathogenic,Phenylketonuria,p.Pro407Thr,407,P,T,-1.0
+4928925,NM_000277.3(PAH):c.451G>A (p.Asp151Asn),PAH,Likely pathogenic,Phenylketonuria,p.Asp151Asn,151,D,N,1.0
+4928929,NM_000277.3(PAH):c.965C>A (p.Ala322Asp),PAH,Pathogenic,Phenylketonuria,p.Ala322Asp,322,A,D,-2.0
+4933250,NM_000277.3(PAH):c.757G>T (p.Asp253Tyr),PAH,Likely pathogenic,not provided,p.Asp253Tyr,253,D,Y,-3.0
+4934935,NM_000277.3(PAH):c.384_385delinsAA (p.Asp129Asn),PAH,Likely pathogenic,not provided,p.Asp129Asn,129,D,N,1.0
+4958737,NM_000277.3(PAH):c.1198A>G (p.Arg400Gly),PAH,Uncertain significance,not specified,p.Arg400Gly,400,R,G,-2.0
+4962301,NM_000277.3(PAH):c.829T>C (p.Tyr277His),PAH,Likely pathogenic,Phenylketonuria,p.Tyr277His,277,Y,H,2.0
+4968252,NM_000277.3(PAH):c.749C>T (p.Ser250Phe),PAH,Likely pathogenic,Phenylketonuria,p.Ser250Phe,250,S,F,-2.0
+4968253,NM_000277.3(PAH):c.878T>C (p.Leu293Ser),PAH,Likely pathogenic,Phenylketonuria,p.Leu293Ser,293,L,S,-2.0
+5029204,NM_000277.3(PAH):c.1309A>G (p.Ile437Val),PAH,Uncertain significance,not provided,p.Ile437Val,437,I,V,3.0
+5029207,NM_000277.3(PAH):c.387C>A (p.Asp129Glu),PAH,Likely pathogenic,PAH-related disorder,p.Asp129Glu,129,D,E,2.0
+5029208,NM_000277.3(PAH):c.260G>A (p.Ser87Asn),PAH,Uncertain significance,not provided|Phenylketonuria,p.Ser87Asn,87,S,N,1.0
+5113658,NM_000277.3(PAH):c.1013A>G (p.Asp338Gly),PAH,Uncertain significance,Phenylketonuria,p.Asp338Gly,338,D,G,-1.0
+5113885,NM_000277.3(PAH):c.454C>A (p.Pro152Thr),PAH,Uncertain significance,Phenylketonuria,p.Pro152Thr,152,P,T,-1.0
+5114063,NM_000277.3(PAH):c.310G>T (p.Ala104Ser),PAH,Uncertain significance,Phenylketonuria,p.Ala104Ser,104,A,S,1.0
+5114132,NM_000277.3(PAH):c.974A>C (p.Tyr325Ser),PAH,Uncertain significance,Phenylketonuria,p.Tyr325Ser,325,Y,S,-2.0
+5115337,NM_000277.3(PAH):c.1336A>G (p.Ser446Gly),PAH,Uncertain significance,Phenylketonuria,p.Ser446Gly,446,S,G,0.0
+5115340,NM_000277.3(PAH):c.433G>C (p.Asp145His),PAH,Likely pathogenic,Phenylketonuria,p.Asp145His,145,D,H,-1.0
+5129933,NM_000277.3(PAH):c.874C>T (p.Pro292Ser),PAH,Likely pathogenic,Phenylketonuria,p.Pro292Ser,292,P,S,-1.0
+5151282,NM_000277.3(PAH):c.762C>A (p.Phe254Leu),PAH,Pathogenic,not provided,p.Phe254Leu,254,F,L,0.0
